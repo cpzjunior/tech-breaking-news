@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 
 const news = JSON.parse(readFileSync(new URL('../src/data/news.json', import.meta.url), 'utf8'));
-const FIELDS = ['date', 'time', 'summary', 'source', 'url'];
+const FIELDS = ['date', 'time', 'summary', 'summary_pt', 'source', 'url'];
 
 test('news.json is a non-empty array', () => {
   assert.ok(Array.isArray(news));
@@ -20,6 +20,7 @@ test('every item has the required fields with valid values', () => {
     assert.ok(!Number.isNaN(Date.parse(`${item.date}T00:00:00Z`)), `item ${i}: invalid date`);
     assert.match(item.time, /^([01]\d|2[0-3]):[0-5]\d$/, `item ${i}: time must be HH:MM`);
     assert.ok(!item.summary.includes('\n'), `item ${i}: summary must be one line`);
+    assert.ok(!item.summary_pt.includes('\n'), `item ${i}: summary_pt must be one line`);
     const url = new URL(item.url);
     assert.equal(url.protocol, 'https:', `item ${i}: url must be https`);
   }

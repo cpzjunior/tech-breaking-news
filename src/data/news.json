@@ -3,6 +3,7 @@
     "date": "2026-12-18",
     "time": "17:12",
     "summary": "Cyberattacks hit Polish energy companies Orlen and Tauron, disrupting card payments at Orlen fuel stations and taking Tauron's customer service offline.",
+    "summary_pt": "Ataques hackers atingem as empresas de energia polonesas Orlen e Tauron, interrompem pagamentos com cartão nos postos da Orlen e tiram do ar o atendimento da Tauron.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
   },
@@ -10,6 +11,7 @@
     "date": "2026-12-18",
     "time": "08:43",
     "summary": "A vishing-driven breach at Abbott's cancer diagnostics division reportedly affected about 14.5 million people; ShinyHunters claimed the attack.",
+    "summary_pt": "Vazamento causado por golpe de phishing por voz na divisão de diagnóstico de câncer da Abbott teria afetado cerca de 14,5 milhões de pessoas; o grupo ShinyHunters assumiu o ataque.",
     "source": "GBHackers",
     "url": "https://gbhackers.com/abbott-data-breach/"
   },
@@ -17,6 +19,7 @@
     "date": "2026-12-18",
     "time": "08:04",
     "summary": "Drupal warns a JSON:API zero-day found by Anthropic's scanner is exploited in the wild to read non-public data; patches are out for Drupal 10, 11 and 12.",
+    "summary_pt": "Drupal alerta que uma falha zero-day no JSON:API, encontrada pelo scanner da Anthropic, está sendo explorada para ler dados não públicos; há correções para o Drupal 10, 11 e 12.",
     "source": "SecurityWeek",
     "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/"
   },
@@ -24,6 +27,7 @@
     "date": "2026-12-18",
     "time": "06:12",
     "summary": "Barracuda discloses a critical unauthenticated command injection flaw in Email Security Gateway, exploited as a zero-day for root access; the third since November.",
+    "summary_pt": "Barracuda revela falha crítica de injeção de comandos sem autenticação no Email Security Gateway, explorada como zero-day para obter acesso root; é a terceira desde novembro.",
     "source": "SecurityWeek",
     "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
   },
@@ -31,6 +35,7 @@
     "date": "2026-12-18",
     "time": "05:13",
     "summary": "1Password says its November breach began with a fake job interview that compromised a developer's PC; customer names and emails were stolen, but no vault data.",
+    "summary_pt": "1Password diz que o vazamento de novembro começou com uma entrevista de emprego falsa que comprometeu o PC de um desenvolvedor; nomes e e-mails de clientes foram roubados, mas não os dados dos cofres.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
   },
@@ -38,6 +43,7 @@
     "date": "2026-12-17",
     "time": "17:58",
     "summary": "AI data-labeling startup Mercor confirms a security incident hit parts of its infrastructure and led some customers to pause projects.",
+    "summary_pt": "A Mercor, startup de rotulagem de dados para IA, confirma um incidente de segurança em parte da sua infraestrutura que levou alguns clientes a pausar projetos.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
   },
@@ -45,6 +51,7 @@
     "date": "2026-12-17",
     "time": "14:07",
     "summary": "US regulators approve a gas pipeline to power Oracle's Project Jupiter data center for OpenAI in New Mexico.",
+    "summary_pt": "Reguladores dos EUA aprovam um gasoduto para abastecer o data center Project Jupiter, da Oracle para a OpenAI, no Novo México.",
     "source": "TNW",
     "url": "https://thenextweb.com/news/ferc-approves-green-chile-pipeline-oracle-openai-project-jupiter"
   },
@@ -52,6 +59,7 @@
     "date": "2026-12-17",
     "time": "14:00",
     "summary": "Google releases EmbeddingGemma for Biomedicine, an open model that embeds medical images, clinical text and cell data for private, offline search.",
+    "summary_pt": "Google lança o EmbeddingGemma for Biomedicine, modelo aberto que representa imagens médicas, textos clínicos e dados de células para buscas privadas e offline.",
     "source": "Google Blog",
     "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
   },
@@ -59,6 +67,7 @@
     "date": "2026-12-17",
     "time": "08:19",
     "summary": "Microsoft says the Windows HTTP.sys flaw nicknamed IIS2Bleed, patched on December 8, is now exploited and can leak ASP.NET machine keys.",
+    "summary_pt": "Microsoft diz que a falha no HTTP.sys do Windows apelidada de IIS2Bleed, corrigida em 8 de dezembro, já está sendo explorada e pode vazar as machine keys do ASP.NET.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited"
   },
@@ -66,6 +75,7 @@
     "date": "2026-12-16",
     "time": "22:34",
     "summary": "The US Justice Department confirms attackers breached a legacy emergency notification system through the NemesIIS flaw in Microsoft IIS.",
+    "summary_pt": "O Departamento de Justiça dos EUA confirma que invasores acessaram um sistema antigo de notificações de emergência pela falha NemesIIS no Microsoft IIS.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave"
   }

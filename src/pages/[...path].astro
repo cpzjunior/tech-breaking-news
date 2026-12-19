@@ -1,6 +1,15 @@
 ---
+// One route builds the page in every language: English at the root, pt-BR in /pt-br/.
 import Base from '../layouts/Base.astro';
 import news from '../data/news.json';
+import { LANGS, T, routePath } from '../i18n.js';
+
+export function getStaticPaths() {
+  return LANGS.map((lang) => ({ params: { path: routePath(lang) }, props: { lang } }));
+}
+
+const { lang } = Astro.props;
+const t = T[lang];
 
 // Group by date (newest first), then by time inside each day (newest first).
 const byDate = new Map();
@@ -13,15 +22,9 @@ const days = [...byDate.entries()]
   .map(([date, items]) => [date, items.toSorted((a, b) => b.time.localeCompare(a.time))]);
 ---
 
-<Base
-  title="Tech Breaking News"
-  description="Tech breaking news focused on cybersecurity and data breaches. One-line summaries, newest first, linked to the original source."
->
-  <h1>Tech Breaking News</h1>
-  <p class="muted">
-    Cybersecurity, data breaches and other tech news. One-line summaries, newest first, linked to the original source.
-    Times are Brasília time (UTC−3).
-  </p>
+<Base lang={lang} title={t.title} description={t.intro}>
+  <h1>{t.title}</h1>
+  <p class="muted">{t.intro} {t.timeNote}</p>
 
   {days.map(([date, items]) => (
     <section>
@@ -30,8 +33,8 @@ const days = [...byDate.entries()]
         {items.map((item) => (
           <li>
             <time class="time" datetime={`${item.date}T${item.time}-03:00`}>{item.time}</time>
-            {' - '}{item.summary}{' '}
-            <span class="source">Source: <a href={item.url} target="_blank" rel="noopener noreferrer">{item.source}</a></span>
+            {' - '}{t.summary(item)}{' '}
+            <span class="source">{t.source} <a href={item.url} target="_blank" rel="noopener noreferrer">{item.source}</a></span>
           </li>
         ))}
       </ul>
