@@ -89,6 +89,14 @@
   },
   {
     "date": "2026-12-18",
+    "time": "21:00",
+    "summary": "Meta adds an Interests feature that lets its Muse AI agent share users' interests and shopping preferences with Facebook and Instagram, on by default for some new users.",
+    "summary_pt": "A Meta lança o recurso Interesses, que deixa o agente de IA Muse compartilhar interesses e preferências de compra dos usuários com o Facebook e o Instagram, ativado por padrão para alguns novos usuários.",
+    "source": "Axios",
+    "url": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy"
+  },
+  {
+    "date": "2026-12-18",
     "time": "19:41",
     "summary": "Quest Diagnostics says an attacker accessed its Quanum lab ordering system, exposing data of about 2.45 million patients, including Social Security numbers and test results.",
     "summary_pt": "A Quest Diagnostics diz que um invasor acessou seu sistema Quanum de pedidos de exames e expôs dados de cerca de 2,45 milhões de pacientes, incluindo números de Seguro Social e resultados de exames.",
