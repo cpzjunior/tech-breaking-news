@@ -1,6 +1,14 @@
 [
   {
     "date": "2026-12-19",
+    "time": "14:31",
+    "summary": "Indian drugmaker Wockhardt confirms a ransomware attack on its IT systems, detected on December 7, and says it is working with outside specialists.",
+    "summary_pt": "A farmacêutica indiana Wockhardt confirma um ataque de ransomware aos seus sistemas de TI, detectado em 7 de dezembro, e diz que trabalha com especialistas externos.",
+    "source": "Medical Dialogues",
+    "url": "https://medicaldialogues.in/news/industry/pharma/wockhardt-confirms-ransomware-attack-on-it-infrastructure-185656"
+  },
+  {
+    "date": "2026-12-19",
     "time": "09:50",
     "summary": "Five fake Meta Muse apps passed Apple's App Store review and hijacked Facebook accounts despite two-factor authentication; they have been removed.",
     "summary_pt": "Cinco apps falsos do Meta Muse passaram pela revisão da App Store da Apple e sequestraram contas do Facebook mesmo com verificação em duas etapas; os apps já foram removidos.",
@@ -86,6 +94,14 @@
     "summary_pt": "A Quest Diagnostics diz que um invasor acessou seu sistema Quanum de pedidos de exames e expôs dados de cerca de 2,45 milhões de pacientes, incluindo números de Seguro Social e resultados de exames.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
+  },
+  {
+    "date": "2026-12-18",
+    "time": "18:33",
+    "summary": "OhioHealth is notifying about 3 million patients and providers that a July intrusion copied data including Social Security and medical record numbers.",
+    "summary_pt": "A OhioHealth está avisando cerca de 3 milhões de pacientes e médicos que uma invasão em julho copiou dados como números de Seguro Social e de prontuário.",
+    "source": "Becker's Hospital Review",
+    "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/ohiohealth-notifies-3-million-patients-providers-of-data-breach/"
   },
   {
     "date": "2026-12-18",
