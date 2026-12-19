@@ -1,5 +1,61 @@
 [
   {
+    "date": "2026-12-19",
+    "time": "09:50",
+    "summary": "Five fake Meta Muse apps passed Apple's App Store review and hijacked Facebook accounts despite two-factor authentication; they have been removed.",
+    "summary_pt": "Cinco apps falsos do Meta Muse passaram pela revisão da App Store da Apple e sequestraram contas do Facebook mesmo com verificação em duas etapas; os apps já foram removidos.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
+  },
+  {
+    "date": "2026-12-19",
+    "time": "09:50",
+    "summary": "CISA flags two exploited privilege escalation flaws in the Acronis Backup plugin for cPanel and WHM on Linux hosting servers.",
+    "summary_pt": "A CISA aponta duas falhas de elevação de privilégio exploradas no plugin Acronis Backup para cPanel e WHM em servidores de hospedagem Linux.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+  },
+  {
+    "date": "2026-12-19",
+    "time": "09:50",
+    "summary": "Google Project Zero shows a critical Linux kernel TCP flaw can be triggered over a plain IPv4 connection, even with Multipath TCP off; a fix exists since October.",
+    "summary_pt": "O Project Zero do Google mostra que uma falha crítica no TCP do kernel Linux pode ser acionada por uma conexão IPv4 comum, mesmo sem Multipath TCP; há correção desde outubro.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
+  },
+  {
+    "date": "2026-12-19",
+    "time": "03:46",
+    "summary": "Apache Traffic Server 9.2.17 and 10.2.2 fix 39 vulnerabilities, including request smuggling and access control bypass.",
+    "summary_pt": "O Apache Traffic Server 9.2.17 e 10.2.2 corrigem 39 vulnerabilidades, incluindo request smuggling e desvio de controle de acesso.",
+    "source": "GBHackers",
+    "url": "https://gbhackers.com/apache-traffic-server-hit"
+  },
+  {
+    "date": "2026-12-19",
+    "time": "03:15",
+    "summary": "A critical LiteLLM proxy flaw lets anyone with a valid virtual key steal AI provider API keys and cloud credentials; patched versions are out.",
+    "summary_pt": "Falha crítica no proxy do LiteLLM permite que qualquer pessoa com uma chave virtual válida roube chaves de API de provedores de IA e credenciais de nuvem; já há versões corrigidas.",
+    "source": "GBHackers",
+    "url": "https://gbhackers.com/critical-litellm-proxy-vulnerability"
+  },
+  {
+    "date": "2026-12-18",
+    "time": "22:15",
+    "summary": "A researcher found flaws in the Govee smart home app, including a hard-coded signing key that let him control other people's devices; Govee has shipped most of the fix.",
+    "summary_pt": "Um pesquisador encontrou falhas no app de casa inteligente da Govee, incluindo uma chave de assinatura fixa no código que permitia controlar dispositivos de outras pessoas; a Govee já liberou a maior parte da correção.",
+    "source": "MacRumors",
+    "url": "https://www.macrumors.com/2026/12/18/govee-security-flaws"
+  },
+  {
+    "date": "2026-12-18",
+    "time": "19:41",
+    "summary": "Quest Diagnostics says an attacker accessed its Quanum lab ordering system, exposing data of about 2.45 million patients, including Social Security numbers and test results.",
+    "summary_pt": "A Quest Diagnostics diz que um invasor acessou seu sistema Quanum de pedidos de exames e expôs dados de cerca de 2,45 milhões de pacientes, incluindo números de Seguro Social e resultados de exames.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
+  },
+  {
     "date": "2026-12-18",
     "time": "17:12",
     "summary": "Cyberattacks hit Polish energy companies Orlen and Tauron, disrupting card payments at Orlen fuel stations and taking Tauron's customer service offline.",
