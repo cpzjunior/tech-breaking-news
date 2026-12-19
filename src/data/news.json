@@ -33,11 +33,43 @@
   },
   {
     "date": "2026-12-19",
+    "time": "03:30",
+    "summary": "Suspected Iranian spies use lookalike CBS News and Atlantic Council sites with fake verification prompts to install backdoors on Windows and macOS.",
+    "summary_pt": "Supostos espiões iranianos usam sites falsos da CBS News e do Atlantic Council, com verificações falsas, para instalar backdoors no Windows e no macOS.",
+    "source": "GBHackers",
+    "url": "https://gbhackers.com/iran-linked-fake-cbs-news-websites/"
+  },
+  {
+    "date": "2026-12-19",
     "time": "03:15",
     "summary": "A critical LiteLLM proxy flaw lets anyone with a valid virtual key steal AI provider API keys and cloud credentials; patched versions are out.",
     "summary_pt": "Falha crítica no proxy do LiteLLM permite que qualquer pessoa com uma chave virtual válida roube chaves de API de provedores de IA e credenciais de nuvem; já há versões corrigidas.",
     "source": "GBHackers",
     "url": "https://gbhackers.com/critical-litellm-proxy-vulnerability"
+  },
+  {
+    "date": "2026-12-19",
+    "time": "03:08",
+    "summary": "SUOMIRAT, a new Rust backdoor with a worm module, spreads through ClickFix lures in what researchers see as opportunistic attacks.",
+    "summary_pt": "O SUOMIRAT, um novo backdoor em Rust com módulo de worm, se espalha por golpes ClickFix em ataques que os pesquisadores consideram oportunistas.",
+    "source": "GBHackers",
+    "url": "https://gbhackers.com/new-suomirat-rust-based-backdoor/"
+  },
+  {
+    "date": "2026-12-19",
+    "time": "02:54",
+    "summary": "A macOS securityd bug let any local process extract the System keychain master key, exposing Wi-Fi passwords and VPN credentials; macOS 27.3 fixes it.",
+    "summary_pt": "Uma falha no securityd do macOS permitia que qualquer processo local extraísse a chave mestra do chaveiro do sistema, expondo senhas de Wi-Fi e credenciais de VPN; o macOS 27.3 corrige.",
+    "source": "GBHackers",
+    "url": "https://gbhackers.com/macos-security-flaw/"
+  },
+  {
+    "date": "2026-12-19",
+    "time": "02:40",
+    "summary": "Microsoft says one of its own security scans caused the multi-region Azure Storage outage of December 13 and 14, with no sign of an attack.",
+    "summary_pt": "A Microsoft diz que uma varredura de segurança feita por ela mesma causou a queda do Azure Storage em várias regiões em 13 e 14 de dezembro, sem sinal de ataque.",
+    "source": "GBHackers",
+    "url": "https://gbhackers.com/microsoft-azure-outage/"
   },
   {
     "date": "2026-12-18",
