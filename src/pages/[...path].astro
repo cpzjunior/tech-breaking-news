@@ -2,6 +2,7 @@
 // One route builds the page in every language: English at the root, pt-BR in /pt-br/.
 import Base from '../layouts/Base.astro';
 import news from '../data/news.json';
+import { CONFIG } from '../config.js';
 import { LANGS, T, routePath } from '../i18n.js';
 
 export function getStaticPaths() {
@@ -22,8 +23,8 @@ const days = [...byDate.entries()]
   .map(([date, items]) => [date, items.toSorted((a, b) => b.time.localeCompare(a.time))]);
 ---
 
-<Base lang={lang} title={t.title} description={t.intro}>
-  <h1>{t.title}</h1>
+<Base lang={lang} title={CONFIG.name} description={t.intro}>
+  <h1>{CONFIG.name}</h1>
   <p class="muted">{t.intro} {t.timeNote}</p>
 
   {days.map(([date, items]) => (

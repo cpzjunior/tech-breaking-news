@@ -19,8 +19,9 @@ test('every item has the required fields with valid values', () => {
     assert.match(item.date, /^\d{4}-\d{2}-\d{2}$/, `item ${i}: date must be YYYY-MM-DD`);
     assert.ok(!Number.isNaN(Date.parse(`${item.date}T00:00:00Z`)), `item ${i}: invalid date`);
     assert.match(item.time, /^([01]\d|2[0-3]):[0-5]\d$/, `item ${i}: time must be HH:MM`);
-    assert.ok(!item.summary.includes('\n'), `item ${i}: summary must be one line`);
-    assert.ok(!item.summary_pt.includes('\n'), `item ${i}: summary_pt must be one line`);
+    for (const field of FIELDS.filter((f) => f.startsWith('summary'))) {
+      assert.ok(!item[field].includes('\n'), `item ${i}: ${field} must be one line`);
+    }
     const url = new URL(item.url);
     assert.equal(url.protocol, 'https:', `item ${i}: url must be https`);
   }

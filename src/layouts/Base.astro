@@ -1,12 +1,12 @@
 ---
-import { DEFAULT_LANG, LANGS, T, pageUrl } from '../i18n.js';
+import { ADDRESS, CONFIG, ORIGIN } from '../config.js';
+import { DEFAULT_LANG, LANGS, T, homeUrl, pageUrl, withBase } from '../i18n.js';
 
 const { lang, title, description } = Astro.props;
 const t = T[lang];
-const base = import.meta.env.BASE_URL;
+const home = homeUrl(lang);
 const absolute = (l) => new URL(pageUrl(l), Astro.site).href;
 const canonical = absolute(lang);
-const repo = 'https://github.com/cpzjunior/tech-breaking-news';
 
 // Strict CSP: scripts, styles and images only from the site itself; no network requests from the page.
 const csp = [
@@ -32,7 +32,7 @@ const csp = [
     <meta name="theme-color" content="#141416" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <meta name="author" content="Carlos Zanoveli" />
+    <meta name="author" content={CONFIG.author} />
     <link rel="canonical" href={canonical} />
     {LANGS.map((l) => <link rel="alternate" hreflang={l} href={absolute(l)} />)}
     <link rel="alternate" hreflang="x-default" href={absolute(DEFAULT_LANG)} />
@@ -41,11 +41,11 @@ const csp = [
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content={lang.replace('-', '_')} />
-    <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
+    <link rel="icon" href={withBase('favicon.svg')} type="image/svg+xml" />
   </head>
   <body>
     <header>
-      <a href={t.home}>← Carlos Zanoveli</a>
+      {home ? <a href={home}>← {CONFIG.author}</a> : <span />}
       <nav aria-label="Idioma / Language">
         {LANGS.map((l, i) => (
           <>
@@ -63,7 +63,8 @@ const csp = [
       <slot />
     </main>
     <footer>
-      © {new Date().getFullYear()} Carlos Zanoveli · {t.license} · <a href={repo}>{t.sourceCode}</a>
+      © {new Date().getFullYear()} {CONFIG.author} · {t.license} · <a href={ADDRESS.repo}>{t.sourceCode}</a>
+      {ADDRESS.isFork && <p class="origin">{t.basedOn} <a href={ORIGIN.repo}>{ORIGIN.name}</a>, {t.by} {ORIGIN.author}</p>}
     </footer>
   </body>
 </html>
@@ -110,6 +111,7 @@ const csp = [
     font-size: 0.9rem;
     margin-bottom: 2rem;
   }
+  .origin { margin: 0.25rem 0 0; }
   nav { display: flex; gap: 0.4rem; color: var(--muted); }
   .current { color: var(--fg); font-weight: 600; }
   .sep { opacity: 0.5; }
