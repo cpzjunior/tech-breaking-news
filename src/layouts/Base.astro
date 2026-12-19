@@ -1,0 +1,95 @@
+---
+const { title, description } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const canonical = new URL(base, Astro.site).href;
+const repo = 'https://github.com/cpzjunior/tech-breaking-news';
+
+// Strict CSP: scripts, styles and images only from the site itself; no network requests from the page.
+const csp = [
+  "default-src 'none'",
+  "script-src 'self'",
+  "style-src 'self'",
+  "img-src 'self'",
+  "connect-src 'none'",
+  "form-action 'none'",
+  "base-uri 'none'",
+].join('; ');
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    {/* Build only: the Astro dev server uses inline scripts and a WebSocket. */}
+    {import.meta.env.PROD && <meta http-equiv="Content-Security-Policy" content={csp} />}
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#141416" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="author" content="Carlos Zanoveli" />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
+  </head>
+  <body>
+    <header>
+      <a href="https://cpzjunior.github.io/">← Carlos Zanoveli</a>
+    </header>
+    <main>
+      <slot />
+    </main>
+    <footer>
+      © {new Date().getFullYear()} Carlos Zanoveli · MIT License · <a href={repo}>Source code</a>
+    </footer>
+  </body>
+</html>
+
+<style is:global>
+  :root {
+    color-scheme: dark;
+    --bg: #141416;
+    --fg: #e6e6e8;
+    --muted: #9a9aa2;
+    --faint: #2a2a2f;
+    --accent: #7aa7ff;
+    --max: 720px;
+    --gutter: clamp(1.25rem, 4vw, 3rem);
+    --font: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    --mono: ui-monospace, 'Cascadia Mono', Consolas, Menlo, monospace;
+  }
+  @media (min-width: 1024px) { :root { --max: 880px; } }
+
+  * { box-sizing: border-box; }
+  html { background: var(--bg); }
+  body {
+    margin: 0 auto;
+    max-width: calc(var(--max) + 2 * var(--gutter));
+    padding: clamp(1.5rem, 4vw, 3rem) var(--gutter) 4rem;
+    color: var(--fg);
+    font: 1.0625rem/1.7 var(--font);
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  h1 { font-size: 2rem; line-height: 1.25; font-weight: 650; letter-spacing: -0.01em; margin: 0 0 0.75rem; }
+  p { margin: 0 0 1rem; }
+  .muted { color: var(--muted); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+</style>
+
+<style>
+  header { font-size: 0.9rem; margin-bottom: 2rem; }
+  footer {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--faint);
+    font-size: 0.85rem;
+    color: var(--muted);
+    text-align: center;
+  }
+</style>

@@ -1,0 +1,72 @@
+[
+  {
+    "date": "2026-12-18",
+    "time": "17:12",
+    "summary": "Cyberattacks hit Polish energy companies Orlen and Tauron, disrupting card payments at Orlen fuel stations and taking Tauron's customer service offline.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
+  },
+  {
+    "date": "2026-12-18",
+    "time": "08:43",
+    "summary": "A vishing-driven breach at Abbott's cancer diagnostics division reportedly affected about 14.5 million people; ShinyHunters claimed the attack.",
+    "source": "GBHackers",
+    "url": "https://gbhackers.com/abbott-data-breach/"
+  },
+  {
+    "date": "2026-12-18",
+    "time": "08:04",
+    "summary": "Drupal warns a JSON:API zero-day found by Anthropic's scanner is exploited in the wild to read non-public data; patches are out for Drupal 10, 11 and 12.",
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/"
+  },
+  {
+    "date": "2026-12-18",
+    "time": "06:12",
+    "summary": "Barracuda discloses a critical unauthenticated command injection flaw in Email Security Gateway, exploited as a zero-day for root access; the third since November.",
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
+  },
+  {
+    "date": "2026-12-18",
+    "time": "05:13",
+    "summary": "1Password says its November breach began with a fake job interview that compromised a developer's PC; customer names and emails were stolen, but no vault data.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
+  },
+  {
+    "date": "2026-12-17",
+    "time": "17:58",
+    "summary": "AI data-labeling startup Mercor confirms a security incident hit parts of its infrastructure and led some customers to pause projects.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
+  },
+  {
+    "date": "2026-12-17",
+    "time": "14:07",
+    "summary": "US regulators approve a gas pipeline to power Oracle's Project Jupiter data center for OpenAI in New Mexico.",
+    "source": "TNW",
+    "url": "https://thenextweb.com/news/ferc-approves-green-chile-pipeline-oracle-openai-project-jupiter"
+  },
+  {
+    "date": "2026-12-17",
+    "time": "14:00",
+    "summary": "Google releases EmbeddingGemma for Biomedicine, an open model that embeds medical images, clinical text and cell data for private, offline search.",
+    "source": "Google Blog",
+    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+  },
+  {
+    "date": "2026-12-17",
+    "time": "08:19",
+    "summary": "Microsoft says the Windows HTTP.sys flaw nicknamed IIS2Bleed, patched on December 8, is now exploited and can leak ASP.NET machine keys.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited"
+  },
+  {
+    "date": "2026-12-16",
+    "time": "22:34",
+    "summary": "The US Justice Department confirms attackers breached a legacy emergency notification system through the NemesIIS flaw in Microsoft IIS.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave"
+  }
+]

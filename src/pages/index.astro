@@ -1,0 +1,49 @@
+---
+import Base from '../layouts/Base.astro';
+import news from '../data/news.json';
+
+// Group by date (newest first), then by time inside each day (newest first).
+const byDate = new Map();
+for (const item of news) {
+  if (!byDate.has(item.date)) byDate.set(item.date, []);
+  byDate.get(item.date).push(item);
+}
+const days = [...byDate.entries()]
+  .sort(([a], [b]) => b.localeCompare(a))
+  .map(([date, items]) => [date, items.toSorted((a, b) => b.time.localeCompare(a.time))]);
+---
+
+<Base
+  title="Tech Breaking News"
+  description="Tech breaking news focused on cybersecurity and data breaches. One-line summaries, newest first, linked to the original source."
+>
+  <h1>Tech Breaking News</h1>
+  <p class="muted">
+    Cybersecurity, data breaches and other tech news. One-line summaries, newest first, linked to the original source.
+    Times are Brasília time (UTC−3).
+  </p>
+
+  {days.map(([date, items]) => (
+    <section>
+      <h2><time datetime={date}>{date}</time></h2>
+      <ul>
+        {items.map((item) => (
+          <li>
+            <time class="time" datetime={`${item.date}T${item.time}-03:00`}>{item.time}</time>
+            {' - '}{item.summary}{' '}
+            <span class="source">Source: <a href={item.url} target="_blank" rel="noopener noreferrer">{item.source}</a></span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</Base>
+
+<style>
+  section { margin-top: 2rem; }
+  h2 { font-size: 1.2rem; font-weight: 650; margin: 0 0 0.5rem; padding-bottom: 0.25rem; border-bottom: 1px solid var(--faint); }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li { padding: 0.4rem 0; }
+  .time { font-family: var(--mono); color: var(--muted); }
+  .source { color: var(--muted); white-space: nowrap; }
+</style>
