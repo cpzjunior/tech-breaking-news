@@ -240,6 +240,54 @@
     "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave"
   },
   {
+    "date": "2026-12-16",
+    "time": "19:01",
+    "summary": "Google launches Titanium, its first frontier AI model dedicated to cybersecurity, for a small group of partner organizations.",
+    "summary_pt": "O Google lança o Titanium, seu primeiro modelo de IA de fronteira dedicado à cibersegurança, para um pequeno grupo de organizações parceiras.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+  },
+  {
+    "date": "2026-12-16",
+    "time": "13:03",
+    "summary": "North Korean hackers stole a record $7.4 billion in cryptocurrency in 2026, over 83% of all crypto thefts in the year, TRM Labs says.",
+    "summary_pt": "Hackers norte-coreanos roubaram o recorde de US$ 7,4 bilhões em criptomoedas em 2026, mais de 83% de todos os roubos de cripto do ano, segundo a TRM Labs.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/"
+  },
+  {
+    "date": "2026-12-16",
+    "time": "11:00",
+    "summary": "Adobe rolls out a setting that turns off all generative AI features in Photoshop and Lightroom, after complaints from photographers.",
+    "summary_pt": "A Adobe libera uma opção que desliga todos os recursos de IA generativa no Photoshop e no Lightroom, após reclamações de fotógrafos.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+  },
+  {
+    "date": "2026-12-15",
+    "time": "20:48",
+    "summary": "Allstate says in an SEC filing that what it believes were AI-driven cyberattacks forced it to take applications offline.",
+    "summary_pt": "A Allstate informa à SEC que ataques cibernéticos que acredita terem sido conduzidos por IA a obrigaram a tirar aplicações do ar.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+  },
+  {
+    "date": "2026-12-15",
+    "time": "17:49",
+    "summary": "AI-Hulud, a self-replicating virus, spreads by poisoning the configuration files of AI coding agents and has reached 385 repositories, Air Security reports.",
+    "summary_pt": "O AI-Hulud, vírus que se autorreplica, se espalha ao contaminar arquivos de configuração de agentes de IA para programação e já atingiu 385 repositórios, segundo a Air Security.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+  },
+  {
+    "date": "2026-12-15",
+    "time": "12:11",
+    "summary": "Nvidia pauses shipments of four AI chips to China, including the L20, even though US export rules allow the sales, Reuters reports.",
+    "summary_pt": "A Nvidia suspende o envio de quatro chips de IA à China, incluindo o L20, embora as regras de exportação dos EUA permitam as vendas, segundo a Reuters.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+  },
+  {
     "date": "2026-12-14",
     "time": "08:46",
     "summary": "Microsoft investigates reports that the December 2026 security updates repeatedly fail to install on some Windows 11 24H2 and later PCs.",
@@ -254,6 +302,54 @@
     "summary_pt": "A Deloitte avisa funcionários que invasores acessaram registros da folha de pagamento em setembro, incluindo números de Social Security e dados bancários.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info"
+  },
+  {
+    "date": "2026-12-13",
+    "time": "18:51",
+    "summary": "Apple plans a large wave of launches for 2027 and could unveil its first smart glasses, according to Bloomberg's Mark Gurman.",
+    "summary_pt": "A Apple planeja uma grande leva de lançamentos para 2027 e pode apresentar seus primeiros óculos inteligentes, segundo Mark Gurman, da Bloomberg.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+  },
+  {
+    "date": "2026-12-13",
+    "time": "12:00",
+    "summary": "Decoy games based on classics like Tetris cut the objectives completed by offensive AI agents by 21% in tests by security firm Tracebit.",
+    "summary_pt": "Jogos-isca baseados em clássicos como Tetris reduziram em 21% os objetivos concluídos por agentes de IA ofensivos em testes da empresa de segurança Tracebit.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+  },
+  {
+    "date": "2026-12-12",
+    "time": "17:50",
+    "summary": "Google has paused its work with AI data-labeling startup Mercor, Forbes reports, amid accusations that Mercor helped Chinese AI companies, which it denies.",
+    "summary_pt": "O Google suspendeu o trabalho com a Mercor, startup de rotulagem de dados para IA, segundo a Forbes, em meio a acusações, negadas por ela, de ajudar empresas chinesas de IA.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+  },
+  {
+    "date": "2026-12-12",
+    "time": "14:27",
+    "summary": "OpenAI missed most of its November revenue targets, with enterprise sales about 42% below goal, The Wall Street Journal reports.",
+    "summary_pt": "A OpenAI não atingiu a maioria das metas de receita de novembro, com vendas corporativas cerca de 42% abaixo do objetivo, segundo o Wall Street Journal.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+  },
+  {
+    "date": "2026-12-11",
+    "time": "14:45",
+    "summary": "Threads adds Threads Friends, a feature that lets users share posts with a circle of up to 50 people.",
+    "summary_pt": "O Threads ganha o Threads Friends, recurso que permite compartilhar posts com um círculo de até 50 pessoas.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/"
+  },
+  {
+    "date": "2026-12-11",
+    "time": "13:10",
+    "summary": "Heat pump startup Karman Industries raises $320 million at a $1.6 billion valuation to cool data centers.",
+    "summary_pt": "A Karman Industries, startup de bombas de calor, capta US$ 320 milhões, com valor de mercado de US$ 1,6 bilhão, para resfriar data centers.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
   },
   {
     "date": "2026-12-10",
@@ -406,5 +502,237 @@
     "summary_pt": "A AGCO diz que um incidente cibernético em sua unidade de agricultura de precisão PTx afetou a produção e atrasou pedidos de clientes.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/"
+  },
+  {
+    "date": "2026-12-07",
+    "time": "11:33",
+    "summary": "Data stolen from DoorDash in November affects more than 273 million customers, including addresses and phone numbers, Have I Been Pwned says.",
+    "summary_pt": "Dados roubados da DoorDash em novembro afetam mais de 273 milhões de clientes e incluem endereços e telefones, segundo o Have I Been Pwned.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+  },
+  {
+    "date": "2026-12-07",
+    "time": "11:09",
+    "summary": "Tesla and SpaceX end merger talks after failing to agree on terms, including valuation.",
+    "summary_pt": "Tesla e SpaceX encerram as negociações de fusão por falta de acordo sobre os termos, incluindo o valor das empresas.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+  },
+  {
+    "date": "2026-12-07",
+    "time": "08:18",
+    "summary": "NRG Energy discloses a breach in which attackers stole personal information from an unknown number of customers.",
+    "summary_pt": "A NRG Energy revela uma invasão em que foram roubados dados pessoais de um número ainda desconhecido de clientes.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/"
+  },
+  {
+    "date": "2026-12-07",
+    "time": "06:34",
+    "summary": "CISA orders US federal agencies to mitigate an Azure API Management flaw (CVE-2026-139934) that attackers used to steal API credentials.",
+    "summary_pt": "A CISA ordena que agências federais dos EUA mitiguem uma falha no Azure API Management (CVE-2026-139934) usada por invasores para roubar credenciais de API.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"
+  },
+  {
+    "date": "2026-12-07",
+    "time": "05:30",
+    "summary": "Microsoft shares mitigations for a critical Exchange Server zero-day exploited in attacks on Outlook Web Access users.",
+    "summary_pt": "A Microsoft divulga medidas de mitigação para uma falha zero-day crítica do Exchange Server explorada em ataques a usuários do Outlook Web Access.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
+  },
+  {
+    "date": "2026-12-06",
+    "time": "18:27",
+    "summary": "ArtexPot, an open-source honeypot, exploits a flaw in the ARTEX AI pentesting framework to compromise the attacker's own environment.",
+    "summary_pt": "O ArtexPot, honeypot de código aberto, explora uma falha no framework de pentest ARTEX AI para comprometer o ambiente do próprio invasor.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/"
+  },
+  {
+    "date": "2026-12-06",
+    "time": "18:01",
+    "summary": "Liberty Mutual investigates a breach at a third-party vendor after the extortion group Redwire emailed customers claiming to have their data.",
+    "summary_pt": "A Liberty Mutual investiga uma invasão em um fornecedor depois que o grupo de extorsão Redwire enviou e-mails a clientes dizendo ter seus dados.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
+  },
+  {
+    "date": "2026-12-06",
+    "time": "15:36",
+    "summary": "Principal Financial Group takes all its systems offline after a security breach, disrupting customer service for several days.",
+    "summary_pt": "O Principal Financial Group tira todos os seus sistemas do ar após uma invasão, o que afeta o atendimento a clientes por vários dias.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
+  },
+  {
+    "date": "2026-12-06",
+    "time": "14:23",
+    "summary": "The FBI warns that hackers are using AI to automate attacks and urges organizations to automate incident response.",
+    "summary_pt": "O FBI alerta que hackers usam IA para automatizar ataques e recomenda que organizações automatizem a resposta a incidentes.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+  },
+  {
+    "date": "2026-12-06",
+    "time": "12:13",
+    "summary": "Australian fertility company Monash IVF says hackers breached its network and stole treatment information from some patients.",
+    "summary_pt": "A empresa australiana de fertilidade Monash IVF diz que hackers invadiram sua rede e roubaram informações de tratamento de alguns pacientes.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
+  },
+  {
+    "date": "2026-12-05",
+    "time": "17:33",
+    "summary": "Analytics platform Mixpanel discloses a new breach in which attackers exploited a flaw in third-party software to access its systems.",
+    "summary_pt": "A plataforma de análise Mixpanel revela nova invasão, em que uma falha em software de terceiros foi explorada para acessar seus sistemas.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
+  },
+  {
+    "date": "2026-12-05",
+    "time": "16:29",
+    "summary": "Anthropic and OpenAI say their researchers independently found weaknesses in cryptography used to secure the internet.",
+    "summary_pt": "Anthropic e OpenAI dizem que seus pesquisadores encontraram, de forma independente, fraquezas na criptografia usada para proteger a internet.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+  },
+  {
+    "date": "2026-12-05",
+    "time": "12:05",
+    "summary": "GL.iNet confirms that it opened reverse-shell connections to customers' routers during its response to a November breach.",
+    "summary_pt": "A GL.iNet confirma que abriu conexões de shell reverso em roteadores de clientes durante a resposta a uma invasão em novembro.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
+  },
+  {
+    "date": "2026-12-04",
+    "time": "18:56",
+    "summary": "Hackers alter software download links on G.SKILL's website to install a backdoor on Windows devices.",
+    "summary_pt": "Hackers alteram links de download de software no site da G.SKILL para instalar um backdoor em dispositivos Windows.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
+  },
+  {
+    "date": "2026-12-04",
+    "time": "16:18",
+    "summary": "Hackers exploit a critical flaw in JetBrains TeamCity On-Premises (CVE-2026-136858) to hijack build agents.",
+    "summary_pt": "Hackers exploram uma falha crítica no JetBrains TeamCity On-Premises (CVE-2026-136858) para sequestrar agentes de build.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+  },
+  {
+    "date": "2026-12-04",
+    "time": "15:09",
+    "summary": "Chrome will stop trusting certificates from authorities that use ECDSA P-256 keys in March 2027, as Google speeds up its post-quantum transition.",
+    "summary_pt": "O Chrome deixará de confiar em certificados de autoridades que usam chaves ECDSA P-256 em março de 2027, com o Google acelerando sua transição pós-quântica.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
+  },
+  {
+    "date": "2026-12-04",
+    "time": "11:15",
+    "summary": "A campaign uses 820 YouTube videos aimed at Roblox players to promote malicious Chrome extensions that install data-stealing malware.",
+    "summary_pt": "Uma campanha usa 820 vídeos do YouTube voltados a jogadores de Roblox para promover extensões maliciosas do Chrome que instalam malware ladrão de dados.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/"
+  },
+  {
+    "date": "2026-12-04",
+    "time": "10:05",
+    "summary": "Attackers begin exploiting flaws in the open-source OpenEMR health records system within 24 hours of their disclosure.",
+    "summary_pt": "Invasores começam a explorar falhas do OpenEMR, sistema de prontuários de código aberto, em menos de 24 horas após a divulgação.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
+  },
+  {
+    "date": "2026-12-04",
+    "time": "07:50",
+    "summary": "Two critical Veeam flaws patched in August are now being exploited, the Canadian Centre for Cyber Security says.",
+    "summary_pt": "Duas falhas críticas do Veeam corrigidas em agosto agora são exploradas em ataques, diz o Centro Canadense de Cibersegurança.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/"
+  },
+  {
+    "date": "2026-12-04",
+    "time": "06:44",
+    "summary": "The European Commission warns Meta that it could be fined up to 6% of its annual worldwide turnover over scam ads on Facebook and Instagram.",
+    "summary_pt": "A Comissão Europeia avisa a Meta que ela pode ser multada em até 6% do faturamento anual global por anúncios fraudulentos no Facebook e no Instagram.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/"
+  },
+  {
+    "date": "2026-12-03",
+    "time": "19:10",
+    "summary": "More than half a dozen US banks send applicants' personal data, including Social Security numbers, to companies like Reddit and X, researchers find.",
+    "summary_pt": "Mais de seis bancos dos EUA enviam dados pessoais de candidatos a clientes, incluindo números de Social Security, a empresas como Reddit e X, apontam pesquisadores.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/"
+  },
+  {
+    "date": "2026-12-03",
+    "time": "16:52",
+    "summary": "Nvidia CEO Jensen Huang tells a US Senate hearing that complex supply chain leakages make it hard to track chips that reach China.",
+    "summary_pt": "Jensen Huang, CEO da Nvidia, diz em audiência no Senado dos EUA que vazamentos na complexa cadeia de suprimentos dificultam rastrear chips que chegam à China.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
+  },
+  {
+    "date": "2026-12-03",
+    "time": "09:13",
+    "summary": "Cloudflare moves its target for full post-quantum security from 2029 to 2027, citing AI-accelerated research and a joint statement from US agencies.",
+    "summary_pt": "A Cloudflare antecipa de 2029 para 2027 a meta de segurança pós-quântica completa, citando pesquisas aceleradas por IA e um comunicado conjunto de agências dos EUA.",
+    "source": "Cloudflare Blog",
+    "url": "https://blog.cloudflare.com/project-quantum-leap/"
+  },
+  {
+    "date": "2026-12-02",
+    "time": "16:29",
+    "summary": "Perplexity says it fended off an AI-powered cyberattack in early November that used an open-source tool called Cairn.",
+    "summary_pt": "A Perplexity diz que barrou, no início de novembro, um ataque cibernético com IA que usava a ferramenta de código aberto Cairn.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+  },
+  {
+    "date": "2026-12-02",
+    "time": "13:00",
+    "summary": "Instagram will require disclosure of realistic AI-generated content and limit the reach of posts that don't comply.",
+    "summary_pt": "O Instagram vai exigir a identificação de conteúdo realista gerado por IA e limitar o alcance de posts que não cumprirem a regra.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+  },
+  {
+    "date": "2026-12-02",
+    "time": "11:00",
+    "summary": "AWS and Anthropic let enterprises run Claude in their own data centers for the first time, through AWS AI Factories and Amazon Bedrock.",
+    "summary_pt": "AWS e Anthropic permitem que empresas rodem o Claude em seus próprios data centers pela primeira vez, por meio do AWS AI Factories e do Amazon Bedrock.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+  },
+  {
+    "date": "2026-12-01",
+    "time": "14:45",
+    "summary": "Amazon releases Ergo, its first open-weight AI model, with 1.1 trillion parameters and a focus on long tasks such as AI agents.",
+    "summary_pt": "A Amazon lança o Ergo, seu primeiro modelo de IA de pesos abertos, com 1,1 trilhão de parâmetros e foco em tarefas longas, como agentes de IA.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+  },
+  {
+    "date": "2026-12-01",
+    "time": "13:00",
+    "summary": "Disney+ and Hulu merge into a single streaming app, while the standalone Hulu app remains available to existing subscribers.",
+    "summary_pt": "Disney+ e Hulu se unem em um único aplicativo de streaming, e o app separado do Hulu continua disponível para assinantes atuais.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app/"
+  },
+  {
+    "date": "2026-12-01",
+    "time": "12:18",
+    "summary": "Canada may take some public web systems offline to fix security flaws after finding hackers, aided by AI tools, in several government departments' networks.",
+    "summary_pt": "O Canadá pode tirar do ar alguns sistemas públicos para corrigir falhas após encontrar hackers, auxiliados por ferramentas de IA, nas redes de vários departamentos do governo.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/"
   }
 ]
