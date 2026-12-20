@@ -238,5 +238,173 @@
     "summary_pt": "O Departamento de Justiça dos EUA confirma que invasores acessaram um sistema antigo de notificações de emergência pela falha NemesIIS no Microsoft IIS.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave"
+  },
+  {
+    "date": "2026-12-14",
+    "time": "08:46",
+    "summary": "Microsoft investigates reports that the December 2026 security updates repeatedly fail to install on some Windows 11 24H2 and later PCs.",
+    "summary_pt": "A Microsoft investiga relatos de que as atualizações de segurança de dezembro de 2026 falham repetidamente ao instalar em alguns PCs com Windows 11 24H2 ou posterior.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/"
+  },
+  {
+    "date": "2026-12-14",
+    "time": "07:40",
+    "summary": "Deloitte notifies employees that attackers accessed payroll records in September, including Social Security numbers and bank account details.",
+    "summary_pt": "A Deloitte avisa funcionários que invasores acessaram registros da folha de pagamento em setembro, incluindo números de Social Security e dados bancários.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info"
+  },
+  {
+    "date": "2026-12-10",
+    "time": "09:15",
+    "summary": "ChatGPT on the web and Codex suffer an outage, with errors loading conversations, and OpenAI begins rolling out a fix.",
+    "summary_pt": "O ChatGPT na web e o Codex ficam instáveis, com erros ao carregar conversas, e a OpenAI começa a liberar uma correção.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/"
+  },
+  {
+    "date": "2026-12-10",
+    "time": "07:52",
+    "summary": "Microsoft fixes a bug introduced by the November 2026 Windows security updates that broke printing of complex documents.",
+    "summary_pt": "A Microsoft corrige uma falha causada pelas atualizações de segurança do Windows de novembro de 2026 que impedia a impressão de documentos complexos.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/"
+  },
+  {
+    "date": "2026-12-10",
+    "time": "06:44",
+    "summary": "Cisco urges customers to patch an AsyncOS zero-day in Secure Email Gateway that attackers are exploiting to run commands as root.",
+    "summary_pt": "A Cisco pede que clientes corrijam uma falha zero-day do AsyncOS no Secure Email Gateway, já explorada para executar comandos como root.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/"
+  },
+  {
+    "date": "2026-12-10",
+    "time": "05:40",
+    "summary": "Microsoft confirms that the December Windows 11 update KB5135566 prevents hands-free calling over Bluetooth.",
+    "summary_pt": "A Microsoft confirma que a atualização KB5135566 do Windows 11, de dezembro, impede chamadas em viva-voz por Bluetooth.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/"
+  },
+  {
+    "date": "2026-12-10",
+    "time": "05:01",
+    "summary": "Texas and Maryland confirm cyber incidents as unemployment sites go offline, and the US Labor Department opens a criminal probe into attacks in at least 17 states.",
+    "summary_pt": "Texas e Maryland confirmam incidentes cibernéticos enquanto sites de seguro-desemprego saem do ar, e o Departamento do Trabalho dos EUA abre investigação criminal sobre ataques em ao menos 17 estados.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/"
+  },
+  {
+    "date": "2026-12-10",
+    "time": "04:35",
+    "summary": "Attackers widely exploit NemesIIS, a critical ASP.NET flaw, with the first attacks starting hours after Microsoft released its patches.",
+    "summary_pt": "Invasores exploram em larga escala a NemesIIS, falha crítica do ASP.NET, com os primeiros ataques poucas horas após a Microsoft liberar as correções.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/"
+  },
+  {
+    "date": "2026-12-09",
+    "time": "20:05",
+    "summary": "HashiCorp, owned by IBM, suspends its HCP Terraform cloud services after confirming unauthorized access by attackers.",
+    "summary_pt": "A HashiCorp, da IBM, suspende os serviços de nuvem do HCP Terraform após confirmar acesso não autorizado de invasores.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
+  },
+  {
+    "date": "2026-12-09",
+    "time": "17:57",
+    "summary": "A breach at bare metal cloud provider Latitude.sh leads to hacks of customer servers and disrupts its management platform and virtual machines.",
+    "summary_pt": "Uma invasão à Latitude.sh, provedora de nuvem bare metal, leva ao comprometimento de servidores de clientes e afeta sua plataforma de gestão e máquinas virtuais.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/"
+  },
+  {
+    "date": "2026-12-09",
+    "time": "17:11",
+    "summary": "A ClickFix campaign aimed at crypto users installs the legitimate OpenCode AI agent on Windows and feeds it malicious instructions to steal data.",
+    "summary_pt": "Uma campanha ClickFix contra usuários de cripto instala no Windows o agente de IA legítimo OpenCode e passa a ele instruções maliciosas para roubar dados.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/"
+  },
+  {
+    "date": "2026-12-09",
+    "time": "12:52",
+    "summary": "The Windows IIS2Bleed flaw (CVE-2026-145705) lets unauthenticated attackers read server memory, steal ASP.NET keys and, in some setups, run code remotely.",
+    "summary_pt": "A falha IIS2Bleed do Windows (CVE-2026-145705) permite que invasores sem autenticação leiam a memória do servidor, roubem chaves do ASP.NET e, em certas configurações, executem código remotamente.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"
+  },
+  {
+    "date": "2026-12-09",
+    "time": "08:56",
+    "summary": "Microsoft fixes SQL Server performance and stability problems caused by Windows updates released since October 2026.",
+    "summary_pt": "A Microsoft corrige problemas de desempenho e estabilidade no SQL Server causados por atualizações do Windows lançadas desde outubro de 2026.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/"
+  },
+  {
+    "date": "2026-12-09",
+    "time": "08:00",
+    "summary": "The Emperador ransomware gang uses SystemKiller, a Microsoft-signed tool, to disable security products from 30 vendors before encrypting files.",
+    "summary_pt": "O grupo de ransomware Emperador usa o SystemKiller, ferramenta assinada pela Microsoft, para desativar produtos de segurança de 30 fornecedores antes de criptografar arquivos.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/"
+  },
+  {
+    "date": "2026-12-09",
+    "time": "07:50",
+    "summary": "Ivanti patches a maximum-severity flaw in its IT service management platforms that allows remote code execution.",
+    "summary_pt": "A Ivanti corrige uma falha de gravidade máxima em suas plataformas de gestão de serviços de TI que permite execução remota de código.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/"
+  },
+  {
+    "date": "2026-12-09",
+    "time": "06:44",
+    "summary": "Microsoft fixes boot problems that Windows 11 updates since October 2026 caused on PCs with outdated PxHlpa64.sys drivers.",
+    "summary_pt": "A Microsoft corrige falhas de inicialização que atualizações do Windows 11 desde outubro de 2026 causavam em PCs com drivers PxHlpa64.sys desatualizados.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/"
+  },
+  {
+    "date": "2026-12-09",
+    "time": "06:00",
+    "summary": "The critical NemesIIS flaw (CVE-2026-142748) lets a single unauthenticated HTTP request breach apps on Microsoft IIS servers, such as Exchange and Citrix portals.",
+    "summary_pt": "A falha crítica NemesIIS (CVE-2026-142748) permite que uma única requisição HTTP sem autenticação comprometa aplicações em servidores Microsoft IIS, como Exchange e portais Citrix.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
+  },
+  {
+    "date": "2026-12-09",
+    "time": "05:25",
+    "summary": "SAP's December updates fix 24 vulnerabilities, including two of maximum severity in Commerce Cloud and Kyma API Gateway.",
+    "summary_pt": "As atualizações de dezembro da SAP corrigem 24 vulnerabilidades, incluindo duas de gravidade máxima no Commerce Cloud e no Kyma API Gateway.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/"
+  },
+  {
+    "date": "2026-12-08",
+    "time": "19:56",
+    "summary": "Anthropic adds safeguards and updates its usage policy to stop Claude models from developing new ways to break widely used cryptography.",
+    "summary_pt": "A Anthropic adiciona proteções e atualiza sua política de uso para impedir que modelos Claude criem novas formas de quebrar criptografia amplamente usada.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/"
+  },
+  {
+    "date": "2026-12-08",
+    "time": "19:26",
+    "summary": "An attacker using an LLM-assisted framework compromises three organizations running the Apereo CAS single sign-on software and steals authentication secrets.",
+    "summary_pt": "Um invasor com uma ferramenta de ataque assistida por LLM compromete três organizações que usam o software de login único Apereo CAS e rouba segredos de autenticação.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/"
+  },
+  {
+    "date": "2026-12-08",
+    "time": "18:55",
+    "summary": "AGCO says a cyber incident at its PTx precision agriculture unit disrupted manufacturing and delayed customer orders.",
+    "summary_pt": "A AGCO diz que um incidente cibernético em sua unidade de agricultura de precisão PTx afetou a produção e atrasou pedidos de clientes.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/"
   }
 ]
