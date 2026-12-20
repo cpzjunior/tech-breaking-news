@@ -16,12 +16,28 @@
     "url": "https://gizmodo.com/some-legitimate-research-will-be-blocked-anthropic-adds-unpopular-new-safegaurd-2000854556"
   },
   {
+    "date": "2026-12-20",
+    "time": "03:07",
+    "summary": "Attackers exploit a critical flaw in the Vite development server, CVE-2026-140097, to install a backdoor that steals Claude Code, Codex and cloud credentials; patched releases are available.",
+    "summary_pt": "Invasores exploram uma falha crítica no servidor de desenvolvimento Vite, a CVE-2026-140097, para instalar um backdoor que rouba credenciais do Claude Code, do Codex e de nuvem; já há versões corrigidas.",
+    "source": "Cyber Security News",
+    "url": "https://cybersecuritynews.com/critical-vite-flaw-exploited/"
+  },
+  {
     "date": "2026-12-19",
     "time": "18:46",
     "summary": "Audited DeFi protocols Panoptic and EVAA lose about $1.5 million combined in two separate exploits and pause their markets.",
     "summary_pt": "Os protocolos DeFi Panoptic e EVAA, ambos auditados, perdem cerca de US$ 1,5 milhão somados em dois ataques separados e pausam seus mercados.",
     "source": "The Block",
     "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225"
+  },
+  {
+    "date": "2026-12-19",
+    "time": "17:43",
+    "summary": "An FAA air traffic controller tells Congress in a whistleblower disclosure that the hasty rollout of the SMART AI tool has left colleagues confused and frustrated.",
+    "summary_pt": "Um controlador de tráfego aéreo da FAA diz ao Congresso dos EUA, em uma denúncia, que a implantação apressada da ferramenta de IA SMART deixou colegas confusos e frustrados.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
   },
   {
     "date": "2026-12-19",
