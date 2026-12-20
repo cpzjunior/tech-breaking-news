@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-12-20",
+    "time": "08:40",
+    "summary": "Australia's Home Affairs department investigates a cyber incident and takes some online forms and portals offline, amid a December wave of attacks on Australian organizations.",
+    "summary_pt": "O Departamento de Assuntos Internos da Austrália investiga um incidente cibernético e tira do ar alguns formulários e portais, em meio a uma onda de ataques a organizações australianas em dezembro.",
+    "source": "Gulf News",
+    "url": "https://gulfnews.com/world/oceania/australia-investigates-cyber-attack-on-home-affairs-department-1.500790234"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "07:00",
+    "summary": "Anthropic says its next Claude Opus model will block some LLM pretraining research requests, which critics say will also stop legitimate work.",
+    "summary_pt": "A Anthropic diz que o próximo modelo Claude Opus vai bloquear alguns pedidos de pesquisa sobre pré-treino de LLMs, e críticos dizem que isso também vai barrar trabalhos legítimos.",
+    "source": "Gizmodo",
+    "url": "https://gizmodo.com/some-legitimate-research-will-be-blocked-anthropic-adds-unpopular-new-safegaurd-2000854556"
+  },
+  {
+    "date": "2026-12-19",
+    "time": "18:46",
+    "summary": "Audited DeFi protocols Panoptic and EVAA lose about $1.5 million combined in two separate exploits and pause their markets.",
+    "summary_pt": "Os protocolos DeFi Panoptic e EVAA, ambos auditados, perdem cerca de US$ 1,5 milhão somados em dois ataques separados e pausam seus mercados.",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225"
+  },
+  {
+    "date": "2026-12-19",
+    "time": "15:31",
+    "summary": "An attacker exploits Gala Games' Solana and Ethereum bridges and takes about $4.5 million, mostly sent to Tornado Cash.",
+    "summary_pt": "Um invasor explora as pontes Solana e Ethereum da Gala Games e leva cerca de US$ 4,5 milhões, a maior parte enviada ao Tornado Cash.",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215"
+  },
+  {
     "date": "2026-12-19",
     "time": "14:31",
     "summary": "Indian drugmaker Wockhardt confirms a ransomware attack on its IT systems, detected on December 7, and says it is working with outside specialists.",
