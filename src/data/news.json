@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-21",
+    "time": "12:50",
+    "summary": "The FBI says North Korea-linked TraderTraitor used a fake blockchain firm, CITA Lab, to lure crypto DevOps staff into malware-laden interviews, tied to the $6.3 billion Binance heist.",
+    "summary_pt": "O FBI diz que o grupo TraderTraitor, ligado à Coreia do Norte, usou uma falsa empresa de blockchain, a CITA Lab, para atrair equipes de DevOps de cripto a entrevistas com malware, ligado ao roubo de US$ 6,3 bilhões da Binance.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html"
+  },
+  {
+    "date": "2026-12-21",
+    "time": "12:40",
+    "summary": "Attacker-made pull requests that were never merged still ran malicious code in the CI builds of several open-source projects, including Gemini CLI.",
+    "summary_pt": "Pull requests criadas por atacantes e nunca aceitas ainda executaram código malicioso nas builds de CI de vários projetos de código aberto, incluindo o Gemini CLI.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
+  },
+  {
+    "date": "2026-12-21",
+    "time": "12:30",
+    "summary": "Nearly 5,000 fake coding-agent skills with inflated install counts flood skills.sh rankings to spread a Windows infostealer.",
+    "summary_pt": "Cerca de 5.000 skills falsas de agentes de código, com contagens de instalação infladas, tomam os rankings do skills.sh para espalhar um infostealer para Windows.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+  },
+  {
+    "date": "2026-12-21",
+    "time": "12:20",
+    "summary": "A fake investment platform called AuroraEx spreads GhostBroker on Android and DarkSwordBroker on iPhone, targeting over 150 crypto wallet apps.",
+    "summary_pt": "Uma falsa plataforma de investimento chamada AuroraEx distribui o GhostBroker no Android e o DarkSwordBroker no iPhone, mirando mais de 150 apps de carteira cripto.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html"
+  },
+  {
+    "date": "2026-12-21",
+    "time": "12:10",
+    "summary": "Weekly recap: a WeChat zero-click exploit, a Microsoft 365 flaw that let attackers spoof many brands, and a Redis compromise.",
+    "summary_pt": "Resumo semanal: um exploit zero-click no WeChat, uma falha no Microsoft 365 que permitia falsificar várias marcas e uma invasão do Redis.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+  },
+  {
     "date": "2026-12-20",
     "time": "08:40",
     "summary": "Australia's Home Affairs department investigates a cyber incident and takes some online forms and portals offline, amid a December wave of attacks on Australian organizations.",
