@@ -1,5 +1,61 @@
 [
   {
+    "date": "2026-12-22",
+    "time": "03:40",
+    "summary": "Apple fixed a MobileBackup flaw that could allow code execution via a malicious SQLite database, possibly used in highly targeted attacks.",
+    "summary_pt": "A Apple corrigiu uma falha no MobileBackup que permitia execução de código por meio de um banco SQLite malicioso, possivelmente usada em ataques altamente direcionados.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+  },
+  {
+    "date": "2026-12-22",
+    "time": "03:30",
+    "summary": "Microsoft tied misuse of Ivanti-related application credentials in Entra ID to an AI-assisted campaign it tracks as Storm-3429.",
+    "summary_pt": "A Microsoft ligou o uso indevido de credenciais de aplicativos relacionados à Ivanti no Entra ID a uma campanha assistida por IA que ela rastreia como Storm-3429.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
+  },
+  {
+    "date": "2026-12-22",
+    "time": "03:20",
+    "summary": "ClickDimensions took its marketing platform offline while investigating misuse of customer application secrets across 18 tenants, and told customers to remove or change credentials.",
+    "summary_pt": "A ClickDimensions tirou sua plataforma de marketing do ar para investigar o uso indevido de segredos de aplicativos de clientes em 18 tenants e pediu que os clientes removam ou troquem credenciais.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
+  },
+  {
+    "date": "2026-12-21",
+    "time": "13:40",
+    "summary": "Ivanti suspended its hosted ITSM product after attackers took integration credentials and used them to sign in to some customers' Microsoft 365 accounts.",
+    "summary_pt": "A Ivanti suspendeu seu produto ITSM hospedado depois que atacantes roubaram credenciais de integração e as usaram para entrar em contas Microsoft 365 de alguns clientes.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+  },
+  {
+    "date": "2026-12-21",
+    "time": "13:30",
+    "summary": "Dutch prosecutors say a suspected ShinyHunters hacker tried to hire killings of a Google threat researcher and a former group member; the suspect denies it.",
+    "summary_pt": "Promotores holandeses dizem que um suspeito de ser do ShinyHunters tentou contratar o assassinato de um pesquisador de ameaças do Google e de um ex-integrante do grupo; o suspeito nega.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html"
+  },
+  {
+    "date": "2026-12-21",
+    "time": "13:20",
+    "summary": "A researcher chained a path traversal bug in how Google Messages saves RCS attachments with other weaknesses for zero-click code execution; Google has since changed the app.",
+    "summary_pt": "Um pesquisador encadeou uma falha de path traversal no salvamento de anexos RCS do Google Mensagens com outras fraquezas para execução de código sem clique; o Google já alterou o app.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html"
+  },
+  {
+    "date": "2026-12-21",
+    "time": "13:10",
+    "summary": "Kaspersky links a group to Silver Fox with medium confidence, now targeting Belarus with ValleyRAT via Telegram phishing and fake installers.",
+    "summary_pt": "A Kaspersky liga, com confiança média, um grupo ao Silver Fox, que agora ataca a Bielorrússia com o ValleyRAT por phishing no Telegram e instaladores falsos.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html"
+  },
+  {
     "date": "2026-12-21",
     "time": "12:50",
     "summary": "The FBI says North Korea-linked TraderTraitor used a fake blockchain firm, CITA Lab, to lure crypto DevOps staff into malware-laden interviews, tied to the $6.3 billion Binance heist.",
