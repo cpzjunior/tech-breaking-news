@@ -1,5 +1,109 @@
 [
   {
+    "date": "2026-12-23",
+    "time": "10:00",
+    "summary": "A DNSSEC validation flaw let BIND, Knot Resolver and PowerDNS Recursor return forged answers marked as authenticated.",
+    "summary_pt": "Uma falha na validação DNSSEC permitia que BIND, Knot Resolver e PowerDNS Recursor retornassem respostas forjadas marcadas como autenticadas.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "09:50",
+    "summary": "The Linux kernel project published 548 CVEs in one day, including a 14-year-old TUN driver flaw that lets local users read kernel memory.",
+    "summary_pt": "O projeto do kernel Linux publicou 548 CVEs em um único dia, incluindo uma falha de 14 anos no driver TUN que permite a usuários locais ler memória do kernel.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "09:40",
+    "summary": "Redis confirmed that credentials exposed in its development-systems breach were used for unauthorized access, which it has since restricted.",
+    "summary_pt": "A Redis confirmou que credenciais expostas na invasão de seus sistemas de desenvolvimento foram usadas para acesso não autorizado, que já foi restringido.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "09:30",
+    "summary": "Nine news sites, including Khaleej Times, were found serving the DarkSword iOS exploit chain to steal iPhone passwords, messages and crypto wallets.",
+    "summary_pt": "Nove sites de notícias, incluindo o Khaleej Times, foram flagrados distribuindo a cadeia de exploits iOS DarkSword para roubar senhas, mensagens e carteiras de criptomoedas de iPhones.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "09:20",
+    "summary": "An attacker regained access to Scylla Cloud using credentials removed from ScyllaDB's Jenkins server that still worked.",
+    "summary_pt": "Um invasor voltou a acessar o Scylla Cloud com credenciais removidas do servidor Jenkins da ScyllaDB que ainda funcionavam.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "09:10",
+    "summary": "WhatsApp began rolling out hybrid post-quantum encryption for one-on-one chats on mobile and web.",
+    "summary_pt": "O WhatsApp começou a liberar criptografia híbrida pós-quântica para conversas individuais no celular e na web.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "09:00",
+    "summary": "The Ivanti attackers added their own app secrets in Microsoft tenants, so replacing the stolen credentials alone may not cut off access.",
+    "summary_pt": "Os invasores da Ivanti criaram seus próprios segredos de aplicativos em tenants da Microsoft, então trocar apenas as credenciais roubadas pode não cortar o acesso.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
+  },
+  {
+    "date": "2026-12-22",
+    "time": "04:40",
+    "summary": "W3C reset all account passwords after an attacker used a flaw in the Nu HTML Checker to copy stored password hashes.",
+    "summary_pt": "O W3C redefiniu todas as senhas de contas depois que um invasor usou uma falha no Nu HTML Checker para copiar hashes de senhas armazenados.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+  },
+  {
+    "date": "2026-12-22",
+    "time": "04:30",
+    "summary": "A new adversary-in-the-middle phishing kit called Demon Cookies takes over Microsoft 365 accounts even when MFA is enabled.",
+    "summary_pt": "Um novo kit de phishing adversary-in-the-middle, chamado Demon Cookies, assume contas do Microsoft 365 mesmo com MFA ativado.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
+  },
+  {
+    "date": "2026-12-22",
+    "time": "04:20",
+    "summary": "A malicious PyMilvus 3.0.6 package, live for about 30 minutes, shipped a credential stealer through the project's release pipeline.",
+    "summary_pt": "Um pacote malicioso PyMilvus 3.0.6, no ar por cerca de 30 minutos, distribuiu um ladrão de credenciais pelo pipeline de lançamento do projeto.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
+  },
+  {
+    "date": "2026-12-22",
+    "time": "04:10",
+    "summary": "Anthropic and OpenAI released new models with stronger offensive cyber capabilities; Anthropic applied classifiers meant to block exploit writing.",
+    "summary_pt": "Anthropic e OpenAI lançaram novos modelos com capacidades cibernéticas ofensivas mais fortes; a Anthropic aplicou classificadores para bloquear a escrita de exploits.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"
+  },
+  {
+    "date": "2026-12-22",
+    "time": "04:00",
+    "summary": "OpenWrt 25.12.7 fixes a 13-year-old critical uhttpd flaw that allows root command execution without login.",
+    "summary_pt": "O OpenWrt 25.12.7 corrige uma falha crítica de 13 anos no uhttpd que permite execução de comandos como root sem login.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
+  },
+  {
+    "date": "2026-12-22",
+    "time": "03:50",
+    "summary": "The US Justice Department unsealed an indictment of two alleged ShinyHunters members over hacks of more than 60 companies.",
+    "summary_pt": "O Departamento de Justiça dos EUA tornou público o indiciamento de dois supostos membros do ShinyHunters por invasões a mais de 60 empresas.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html"
+  },
+  {
     "date": "2026-12-22",
     "time": "03:40",
     "summary": "Apple fixed a MobileBackup flaw that could allow code execution via a malicious SQLite database, possibly used in highly targeted attacks.",
