@@ -17,62 +17,6 @@
   },
   {
     "date": "2026-12-23",
-    "time": "08:55",
-    "summary": "Anthropic says maintainers patched 21,337 flaws found by its AI OSS Scanner since October.",
-    "summary_pt": "A Anthropic diz que mantenedores corrigiram 21.337 falhas encontradas por seu scanner de IA desde outubro.",
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
-  },
-  {
-    "date": "2026-12-23",
-    "time": "08:55",
-    "summary": "New WA Sync malware steals WhatsApp Web sessions, browser cookies and saved passwords in APAC business campaign.",
-    "summary_pt": "Novo malware WA Sync rouba sessões do WhatsApp Web, cookies e senhas salvas em campanha contra empresas na Ásia-Pacífico.",
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html"
-  },
-  {
-    "date": "2026-12-23",
-    "time": "08:55",
-    "summary": "Critical MongoDB Ops Manager flaw (CVE-2026-155101) lets unauthenticated attackers reset admin passwords.",
-    "summary_pt": "Falha crítica no MongoDB Ops Manager (CVE-2026-155101) permite que invasores sem autenticação redefinam senhas de administrador.",
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
-  },
-  {
-    "date": "2026-12-23",
-    "time": "08:55",
-    "summary": "Grafana patches a critical SQL Expressions flaw (CVE-2026-142621) that could let Viewers execute code.",
-    "summary_pt": "A Grafana corrige falha crítica em SQL Expressions (CVE-2026-142621) que poderia permitir execução de código por usuários Viewer.",
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
-  },
-  {
-    "date": "2026-12-23",
-    "time": "08:55",
-    "summary": "Attacker used an AI pentest tool to hijack five gaming and software download sites and spread Windows malware.",
-    "summary_pt": "Atacante usou uma ferramenta de pentest com IA para sequestrar cinco sites de downloads de jogos e software e espalhar malware para Windows.",
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
-  },
-  {
-    "date": "2026-12-23",
-    "time": "08:55",
-    "summary": "Tesla delivers its first Cybercab to a private customer.",
-    "summary_pt": "A Tesla entrega o primeiro Cybercab a um cliente particular.",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
-  },
-  {
-    "date": "2026-12-23",
-    "time": "08:55",
-    "summary": "Cloudflare reports a 3,000% jump in cyberattack response calls in December as AI hacking takes off.",
-    "summary_pt": "A Cloudflare relata alta de 3.000% nos chamados de resposta a ciberataques em dezembro com o avanço de ataques com IA.",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
-  },
-  {
-    "date": "2026-12-23",
     "time": "20:55",
     "summary": "Lucid's factory builds luxury EVs and Uber robotaxis side by side.",
     "summary_pt": "A fábrica da Lucid produz EVs de luxo e robotáxis da Uber lado a lado.",
@@ -134,6 +78,62 @@
     "summary_pt": "Os invasores da Ivanti criaram seus próprios segredos de aplicativos em tenants da Microsoft, então trocar apenas as credenciais roubadas pode não cortar o acesso.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "08:55",
+    "summary": "Anthropic says maintainers patched 21,337 flaws found by its AI OSS Scanner since October.",
+    "summary_pt": "A Anthropic diz que mantenedores corrigiram 21.337 falhas encontradas por seu scanner de IA desde outubro.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "08:55",
+    "summary": "New WA Sync malware steals WhatsApp Web sessions, browser cookies and saved passwords in APAC business campaign.",
+    "summary_pt": "Novo malware WA Sync rouba sessões do WhatsApp Web, cookies e senhas salvas em campanha contra empresas na Ásia-Pacífico.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "08:55",
+    "summary": "Critical MongoDB Ops Manager flaw (CVE-2026-155101) lets unauthenticated attackers reset admin passwords.",
+    "summary_pt": "Falha crítica no MongoDB Ops Manager (CVE-2026-155101) permite que invasores sem autenticação redefinam senhas de administrador.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "08:55",
+    "summary": "Grafana patches a critical SQL Expressions flaw (CVE-2026-142621) that could let Viewers execute code.",
+    "summary_pt": "A Grafana corrige falha crítica em SQL Expressions (CVE-2026-142621) que poderia permitir execução de código por usuários Viewer.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "08:55",
+    "summary": "Attacker used an AI pentest tool to hijack five gaming and software download sites and spread Windows malware.",
+    "summary_pt": "Atacante usou uma ferramenta de pentest com IA para sequestrar cinco sites de downloads de jogos e software e espalhar malware para Windows.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "08:55",
+    "summary": "Tesla delivers its first Cybercab to a private customer.",
+    "summary_pt": "A Tesla entrega o primeiro Cybercab a um cliente particular.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "08:55",
+    "summary": "Cloudflare reports a 3,000% jump in cyberattack response calls in December as AI hacking takes off.",
+    "summary_pt": "A Cloudflare relata alta de 3.000% nos chamados de resposta a ciberataques em dezembro com o avanço de ataques com IA.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
   },
   {
     "date": "2026-12-22",
