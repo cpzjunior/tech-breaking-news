@@ -1,6 +1,30 @@
 [
   {
     "date": "2026-12-25",
+    "time": "15:32",
+    "summary": "O dinheiro físico não está morrendo; ele só ficou mais inteligente",
+    "source": "Finsiders Brasil",
+    "url": "https://finsidersbrasil.com.br/bancos-digitais/o-dinheiro-fisico-nao-esta-morrendo-ele-so-ficou-mais-inteligente/",
+    "category": "fintech"
+  },
+  {
+    "date": "2026-12-25",
+    "time": "15:00",
+    "summary": "O Bitcoin se tornou mainstream, mas pode continuar revolucionário?",
+    "source": "Cointelegraph Brasil",
+    "url": "https://cointelegraph.com.br/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-25",
+    "time": "14:04",
+    "summary": "Ataque cibernético expõe dados de 860 mil viajantes na Coreia do Sul",
+    "source": "Olhar Digital",
+    "url": "https://olhardigital.com.br/2026/12/25/seguranca/ataque-cibernetico-expoe-dados-de-860-mil-viajantes-na-coreia-do-sul/",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-25",
     "time": "11:14",
     "summary": "Como agentes de IA da OpenAI criaram até um casamento virtual",
     "source": "Olhar Digital",
