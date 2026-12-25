@@ -28,7 +28,7 @@ Every 4 hours, the [Update news](.github/workflows/update-news.yml) workflow run
 | AI (IA) | TechCrunch, MIT Technology Review, The Verge, Ars Technica | Tecnoblog, Olhar Digital, Canaltech |
 | Innovation (Inovação) | MIT Technology Review, IEEE Spectrum, TechCrunch Startups, Engadget | MIT Technology Review Brasil, Startups.com.br, Convergência Digital |
 | Crypto (Cripto) | Cointelegraph, Decrypt, The Block, Bitcoin Magazine | Cointelegraph Brasil, Livecoins |
-| Fintech | TechCrunch, Payments Dive, PYMNTS, Finextra | Finsiders Brasil |
+| Fintech | TechCrunch, Payments Dive, PYMNTS | Finsiders Brasil |
 
 The category of an item is the category of the feed it came from: there is no automatic classification. When the same link comes from two feeds, it stays in the first category of the list. Items listed before the categories existed have the category of their source when it is clear, and otherwise none: they only show under All.
 

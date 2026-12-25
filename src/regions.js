@@ -76,7 +76,6 @@ export const REGIONS = [
           { name: 'TechCrunch', feed: 'https://techcrunch.com/category/fintech/feed/' },
           { name: 'Payments Dive', feed: 'https://www.paymentsdive.com/feeds/news/' },
           { name: 'PYMNTS', feed: 'https://www.pymnts.com/feed/', max: 1 },
-          { name: 'Finextra', feed: 'https://www.finextra.com/rss/headlines.aspx' },
         ],
       },
     ],

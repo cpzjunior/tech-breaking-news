@@ -28,7 +28,7 @@ A cada 4 horas, o workflow [Update news](.github/workflows/update-news.yml) roda
 | IA (AI) | Tecnoblog, Olhar Digital, Canaltech | TechCrunch, MIT Technology Review, The Verge, Ars Technica |
 | Inovação (Innovation) | MIT Technology Review Brasil, Startups.com.br, Convergência Digital | MIT Technology Review, IEEE Spectrum, TechCrunch Startups, Engadget |
 | Cripto (Crypto) | Cointelegraph Brasil, Livecoins | Cointelegraph, Decrypt, The Block, Bitcoin Magazine |
-| Fintech | Finsiders Brasil | TechCrunch, Payments Dive, PYMNTS, Finextra |
+| Fintech | Finsiders Brasil | TechCrunch, Payments Dive, PYMNTS |
 
 A categoria de uma notícia é a categoria do feed de onde ela veio: não há classificação automática. Quando o mesmo link vem de dois feeds, ele fica na primeira categoria da lista. As notícias listadas antes das categorias têm a categoria da fonte quando ela é clara, e senão nenhuma: aparecem só em Todas.
 
