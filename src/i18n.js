@@ -1,8 +1,8 @@
 // Languages, routes and UI texts.
-// English is served at the root; pt-BR lives in /pt-br/.
+// English is served at the root. To bring pt-BR back in /pt-br/, add 'pt-BR' to LANGS.
 import { CONFIG } from './config.js';
 
-export const LANGS = ['en', 'pt-BR'];
+export const LANGS = ['en'];
 export const DEFAULT_LANG = 'en';
 
 const PREFIX = { en: '', 'pt-BR': 'pt-br' };

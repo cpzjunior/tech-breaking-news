@@ -3,7 +3,6 @@
     "date": "2026-12-25",
     "time": "09:33",
     "summary": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-    "summary_pt": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
     "source": "SecurityWeek",
     "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/"
   },
@@ -11,7 +10,6 @@
     "date": "2026-12-25",
     "time": "07:01",
     "summary": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-    "summary_pt": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
   },
@@ -19,7 +17,6 @@
     "date": "2026-12-25",
     "time": "06:15",
     "summary": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-    "summary_pt": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
   },
@@ -27,7 +24,6 @@
     "date": "2026-12-25",
     "time": "03:53",
     "summary": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-    "summary_pt": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
   },
@@ -35,7 +31,6 @@
     "date": "2026-12-25",
     "time": "03:09",
     "summary": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-    "summary_pt": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
   },
@@ -43,7 +38,6 @@
     "date": "2026-12-25",
     "time": "02:46",
     "summary": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-    "summary_pt": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
   },
@@ -51,7 +45,6 @@
     "date": "2026-12-24",
     "time": "20:55",
     "summary": "Hackers plant card-skimming loaders on 300+ payment pages, including tax and Social Security portals, in a campaign Guardio Labs calls PartyLine.",
-    "summary_pt": "Hackers instalam carregadores de skimmers de cartão em mais de 300 páginas de pagamento, incluindo portais de impostos e previdência, em campanha que a Guardio Labs chama de PartyLine.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
   },
@@ -59,7 +52,6 @@
     "date": "2026-12-24",
     "time": "20:55",
     "summary": "Researchers uncover 40+ Hugging Face repositories used to test attacks on AI infrastructure.",
-    "summary_pt": "Pesquisadores descobrem mais de 40 repositórios do Hugging Face usados para testar ataques à infraestrutura de IA.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
   },
@@ -67,7 +59,6 @@
     "date": "2026-12-24",
     "time": "20:55",
     "summary": "Attackers exploit 3 critical Trellix HX flaws, including a CVSS 10.0 command execution bug.",
-    "summary_pt": "Atacantes exploram 3 falhas críticas no Trellix HX, incluindo uma de execução de comandos com CVSS 10.0.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
   },
@@ -75,7 +66,6 @@
     "date": "2026-12-24",
     "time": "20:55",
     "summary": "Dutch court bans sale of Meta smart glasses citing public privacy risks.",
-    "summary_pt": "Tribunal holandês proíbe a venda dos óculos inteligentes da Meta citando riscos à privacidade pública.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
   },
@@ -83,7 +73,6 @@
     "date": "2026-12-24",
     "time": "08:55",
     "summary": "Microsoft warns of an unpatched SMB flaw that defeats signing in Windows 11 and Windows Server.",
-    "summary_pt": "A Microsoft alerta sobre uma falha SMB sem correção que anula a assinatura no Windows 11 e no Windows Server.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
   },
@@ -91,7 +80,6 @@
     "date": "2026-12-24",
     "time": "08:55",
     "summary": "Attackers exploit two Quantum CatDV zero-days to create admin accounts and write files; CISA added four flaws to KEV.",
-    "summary_pt": "Atacantes exploram duas zero-days do Quantum CatDV para criar contas admin e gravar arquivos; a CISA incluiu quatro falhas no KEV.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
   },
@@ -99,7 +87,6 @@
     "date": "2026-12-23",
     "time": "20:55",
     "summary": "Lucid's factory builds luxury EVs and Uber robotaxis side by side.",
-    "summary_pt": "A fábrica da Lucid produz EVs de luxo e robotáxis da Uber lado a lado.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/"
   },
@@ -107,7 +94,6 @@
     "date": "2026-12-23",
     "time": "10:00",
     "summary": "A DNSSEC validation flaw let BIND, Knot Resolver and PowerDNS Recursor return forged answers marked as authenticated.",
-    "summary_pt": "Uma falha na validação DNSSEC permitia que BIND, Knot Resolver e PowerDNS Recursor retornassem respostas forjadas marcadas como autenticadas.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html"
   },
@@ -115,7 +101,6 @@
     "date": "2026-12-23",
     "time": "09:50",
     "summary": "The Linux kernel project published 548 CVEs in one day, including a 14-year-old TUN driver flaw that lets local users read kernel memory.",
-    "summary_pt": "O projeto do kernel Linux publicou 548 CVEs em um único dia, incluindo uma falha de 14 anos no driver TUN que permite a usuários locais ler memória do kernel.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html"
   },
@@ -123,7 +108,6 @@
     "date": "2026-12-23",
     "time": "09:40",
     "summary": "Redis confirmed that credentials exposed in its development-systems breach were used for unauthorized access, which it has since restricted.",
-    "summary_pt": "A Redis confirmou que credenciais expostas na invasão de seus sistemas de desenvolvimento foram usadas para acesso não autorizado, que já foi restringido.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
   },
@@ -131,7 +115,6 @@
     "date": "2026-12-23",
     "time": "09:30",
     "summary": "Nine news sites, including Khaleej Times, were found serving the DarkSword iOS exploit chain to steal iPhone passwords, messages and crypto wallets.",
-    "summary_pt": "Nove sites de notícias, incluindo o Khaleej Times, foram flagrados distribuindo a cadeia de exploits iOS DarkSword para roubar senhas, mensagens e carteiras de criptomoedas de iPhones.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
   },
@@ -139,7 +122,6 @@
     "date": "2026-12-23",
     "time": "09:20",
     "summary": "An attacker regained access to Scylla Cloud using credentials removed from ScyllaDB's Jenkins server that still worked.",
-    "summary_pt": "Um invasor voltou a acessar o Scylla Cloud com credenciais removidas do servidor Jenkins da ScyllaDB que ainda funcionavam.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
   },
@@ -147,7 +129,6 @@
     "date": "2026-12-23",
     "time": "09:10",
     "summary": "WhatsApp began rolling out hybrid post-quantum encryption for one-on-one chats on mobile and web.",
-    "summary_pt": "O WhatsApp começou a liberar criptografia híbrida pós-quântica para conversas individuais no celular e na web.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html"
   },
@@ -155,7 +136,6 @@
     "date": "2026-12-23",
     "time": "09:00",
     "summary": "The Ivanti attackers added their own app secrets in Microsoft tenants, so replacing the stolen credentials alone may not cut off access.",
-    "summary_pt": "Os invasores da Ivanti criaram seus próprios segredos de aplicativos em tenants da Microsoft, então trocar apenas as credenciais roubadas pode não cortar o acesso.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
   },
@@ -163,7 +143,6 @@
     "date": "2026-12-23",
     "time": "08:55",
     "summary": "Anthropic says maintainers patched 21,337 flaws found by its AI OSS Scanner since October.",
-    "summary_pt": "A Anthropic diz que mantenedores corrigiram 21.337 falhas encontradas por seu scanner de IA desde outubro.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
   },
@@ -171,7 +150,6 @@
     "date": "2026-12-23",
     "time": "08:55",
     "summary": "New WA Sync malware steals WhatsApp Web sessions, browser cookies and saved passwords in APAC business campaign.",
-    "summary_pt": "Novo malware WA Sync rouba sessões do WhatsApp Web, cookies e senhas salvas em campanha contra empresas na Ásia-Pacífico.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html"
   },
@@ -179,7 +157,6 @@
     "date": "2026-12-23",
     "time": "08:55",
     "summary": "Critical MongoDB Ops Manager flaw (CVE-2026-155101) lets unauthenticated attackers reset admin passwords.",
-    "summary_pt": "Falha crítica no MongoDB Ops Manager (CVE-2026-155101) permite que invasores sem autenticação redefinam senhas de administrador.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
   },
@@ -187,7 +164,6 @@
     "date": "2026-12-23",
     "time": "08:55",
     "summary": "Grafana patches a critical SQL Expressions flaw (CVE-2026-142621) that could let Viewers execute code.",
-    "summary_pt": "A Grafana corrige falha crítica em SQL Expressions (CVE-2026-142621) que poderia permitir execução de código por usuários Viewer.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
   },
@@ -195,7 +171,6 @@
     "date": "2026-12-23",
     "time": "08:55",
     "summary": "Attacker used an AI pentest tool to hijack five gaming and software download sites and spread Windows malware.",
-    "summary_pt": "Atacante usou uma ferramenta de pentest com IA para sequestrar cinco sites de downloads de jogos e software e espalhar malware para Windows.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
   },
@@ -203,7 +178,6 @@
     "date": "2026-12-23",
     "time": "08:55",
     "summary": "Tesla delivers its first Cybercab to a private customer.",
-    "summary_pt": "A Tesla entrega o primeiro Cybercab a um cliente particular.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
   },
@@ -211,7 +185,6 @@
     "date": "2026-12-23",
     "time": "08:55",
     "summary": "Cloudflare reports a 3,000% jump in cyberattack response calls in December as AI hacking takes off.",
-    "summary_pt": "A Cloudflare relata alta de 3.000% nos chamados de resposta a ciberataques em dezembro com o avanço de ataques com IA.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
   },
@@ -219,7 +192,6 @@
     "date": "2026-12-22",
     "time": "20:55",
     "summary": "An Indian nonprofit asks the competition regulator to block Meta's Muse on WhatsApp unless rival AI assistants are allowed.",
-    "summary_pt": "Uma ONG indiana pede ao regulador de concorrência que bloqueie o Muse da Meta no WhatsApp, a menos que assistentes de IA rivais sejam permitidos.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
   },
@@ -227,7 +199,6 @@
     "date": "2026-12-22",
     "time": "20:55",
     "summary": "The Friend AI pendant now runs errands for $999 a month.",
-    "summary_pt": "O pingente de IA Friend agora faz tarefas e recados por US$ 999 por mês.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
   },
@@ -235,7 +206,6 @@
     "date": "2026-12-22",
     "time": "20:55",
     "summary": "SpaceX recovered Starship and its booster together for the first time.",
-    "summary_pt": "A SpaceX recuperou a Starship e seu propulsor juntos pela primeira vez.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
   },
@@ -243,7 +213,6 @@
     "date": "2026-12-22",
     "time": "20:55",
     "summary": "Uber and WeRide expand their self-driving partnership to London.",
-    "summary_pt": "Uber e WeRide ampliam a parceria de veículos autônomos para Londres.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/"
   },
@@ -251,7 +220,6 @@
     "date": "2026-12-22",
     "time": "20:55",
     "summary": "Cognition brings its AI coding agent Devin to iPhone and iPad.",
-    "summary_pt": "A Cognition leva seu agente de programação Devin para iPhone e iPad.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
   },
@@ -259,7 +227,6 @@
     "date": "2026-12-22",
     "time": "20:55",
     "summary": "The FTC sues Roblox for allegedly deceiving parents about child safety.",
-    "summary_pt": "A FTC processa a Roblox por supostamente enganar pais sobre a segurança infantil.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/"
   },
@@ -267,7 +234,6 @@
     "date": "2026-12-22",
     "time": "04:40",
     "summary": "W3C reset all account passwords after an attacker used a flaw in the Nu HTML Checker to copy stored password hashes.",
-    "summary_pt": "O W3C redefiniu todas as senhas de contas depois que um invasor usou uma falha no Nu HTML Checker para copiar hashes de senhas armazenados.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
   },
@@ -275,7 +241,6 @@
     "date": "2026-12-22",
     "time": "04:30",
     "summary": "A new adversary-in-the-middle phishing kit called Demon Cookies takes over Microsoft 365 accounts even when MFA is enabled.",
-    "summary_pt": "Um novo kit de phishing adversary-in-the-middle, chamado Demon Cookies, assume contas do Microsoft 365 mesmo com MFA ativado.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
   },
@@ -283,7 +248,6 @@
     "date": "2026-12-22",
     "time": "04:20",
     "summary": "A malicious PyMilvus 3.0.6 package, live for about 30 minutes, shipped a credential stealer through the project's release pipeline.",
-    "summary_pt": "Um pacote malicioso PyMilvus 3.0.6, no ar por cerca de 30 minutos, distribuiu um ladrão de credenciais pelo pipeline de lançamento do projeto.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
   },
@@ -291,7 +255,6 @@
     "date": "2026-12-22",
     "time": "04:10",
     "summary": "Anthropic and OpenAI released new models with stronger offensive cyber capabilities; Anthropic applied classifiers meant to block exploit writing.",
-    "summary_pt": "Anthropic e OpenAI lançaram novos modelos com capacidades cibernéticas ofensivas mais fortes; a Anthropic aplicou classificadores para bloquear a escrita de exploits.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"
   },
@@ -299,7 +262,6 @@
     "date": "2026-12-22",
     "time": "04:00",
     "summary": "OpenWrt 25.12.7 fixes a 13-year-old critical uhttpd flaw that allows root command execution without login.",
-    "summary_pt": "O OpenWrt 25.12.7 corrige uma falha crítica de 13 anos no uhttpd que permite execução de comandos como root sem login.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
   },
@@ -307,7 +269,6 @@
     "date": "2026-12-22",
     "time": "03:50",
     "summary": "The US Justice Department unsealed an indictment of two alleged ShinyHunters members over hacks of more than 60 companies.",
-    "summary_pt": "O Departamento de Justiça dos EUA tornou público o indiciamento de dois supostos membros do ShinyHunters por invasões a mais de 60 empresas.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html"
   },
@@ -315,7 +276,6 @@
     "date": "2026-12-22",
     "time": "03:40",
     "summary": "Apple fixed a MobileBackup flaw that could allow code execution via a malicious SQLite database, possibly used in highly targeted attacks.",
-    "summary_pt": "A Apple corrigiu uma falha no MobileBackup que permitia execução de código por meio de um banco SQLite malicioso, possivelmente usada em ataques altamente direcionados.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
   },
@@ -323,7 +283,6 @@
     "date": "2026-12-22",
     "time": "03:30",
     "summary": "Microsoft tied misuse of Ivanti-related application credentials in Entra ID to an AI-assisted campaign it tracks as Storm-3429.",
-    "summary_pt": "A Microsoft ligou o uso indevido de credenciais de aplicativos relacionados à Ivanti no Entra ID a uma campanha assistida por IA que ela rastreia como Storm-3429.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
   },
@@ -331,7 +290,6 @@
     "date": "2026-12-22",
     "time": "03:20",
     "summary": "ClickDimensions took its marketing platform offline while investigating misuse of customer application secrets across 18 tenants, and told customers to remove or change credentials.",
-    "summary_pt": "A ClickDimensions tirou sua plataforma de marketing do ar para investigar o uso indevido de segredos de aplicativos de clientes em 18 tenants e pediu que os clientes removam ou troquem credenciais.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
   },
@@ -339,7 +297,6 @@
     "date": "2026-12-21",
     "time": "20:55",
     "summary": "Microsoft's CEO blasts AI labs for creating a cybersecurity crisis and then cashing in on it.",
-    "summary_pt": "O CEO da Microsoft critica laboratórios de IA por criarem uma crise de cibersegurança e lucrarem com ela.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
   },
@@ -347,7 +304,6 @@
     "date": "2026-12-21",
     "time": "20:55",
     "summary": "OpenAI is loosening restrictions on its models for cybersecurity professionals.",
-    "summary_pt": "A OpenAI está flexibilizando restrições de seus modelos para profissionais de cibersegurança.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
   },
@@ -355,7 +311,6 @@
     "date": "2026-12-21",
     "time": "20:55",
     "summary": "Slate Auto starts production of its low-cost analog EV pickup truck.",
-    "summary_pt": "A Slate Auto inicia a produção de sua picape elétrica analógica de baixo custo.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/"
   },
@@ -363,7 +318,6 @@
     "date": "2026-12-21",
     "time": "13:40",
     "summary": "Ivanti suspended its hosted ITSM product after attackers took integration credentials and used them to sign in to some customers' Microsoft 365 accounts.",
-    "summary_pt": "A Ivanti suspendeu seu produto ITSM hospedado depois que atacantes roubaram credenciais de integração e as usaram para entrar em contas Microsoft 365 de alguns clientes.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
   },
@@ -371,7 +325,6 @@
     "date": "2026-12-21",
     "time": "13:30",
     "summary": "Dutch prosecutors say a suspected ShinyHunters hacker tried to hire killings of a Google threat researcher and a former group member; the suspect denies it.",
-    "summary_pt": "Promotores holandeses dizem que um suspeito de ser do ShinyHunters tentou contratar o assassinato de um pesquisador de ameaças do Google e de um ex-integrante do grupo; o suspeito nega.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html"
   },
@@ -379,7 +332,6 @@
     "date": "2026-12-21",
     "time": "13:20",
     "summary": "A researcher chained a path traversal bug in how Google Messages saves RCS attachments with other weaknesses for zero-click code execution; Google has since changed the app.",
-    "summary_pt": "Um pesquisador encadeou uma falha de path traversal no salvamento de anexos RCS do Google Mensagens com outras fraquezas para execução de código sem clique; o Google já alterou o app.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html"
   },
@@ -387,7 +339,6 @@
     "date": "2026-12-21",
     "time": "13:10",
     "summary": "Kaspersky links a group to Silver Fox with medium confidence, now targeting Belarus with ValleyRAT via Telegram phishing and fake installers.",
-    "summary_pt": "A Kaspersky liga, com confiança média, um grupo ao Silver Fox, que agora ataca a Bielorrússia com o ValleyRAT por phishing no Telegram e instaladores falsos.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html"
   },
@@ -395,7 +346,6 @@
     "date": "2026-12-21",
     "time": "12:50",
     "summary": "The FBI says North Korea-linked TraderTraitor used a fake blockchain firm, CITA Lab, to lure crypto DevOps staff into malware-laden interviews, tied to the $6.3 billion Binance heist.",
-    "summary_pt": "O FBI diz que o grupo TraderTraitor, ligado à Coreia do Norte, usou uma falsa empresa de blockchain, a CITA Lab, para atrair equipes de DevOps de cripto a entrevistas com malware, ligado ao roubo de US$ 6,3 bilhões da Binance.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html"
   },
@@ -403,7 +353,6 @@
     "date": "2026-12-21",
     "time": "12:40",
     "summary": "Attacker-made pull requests that were never merged still ran malicious code in the CI builds of several open-source projects, including Gemini CLI.",
-    "summary_pt": "Pull requests criadas por atacantes e nunca aceitas ainda executaram código malicioso nas builds de CI de vários projetos de código aberto, incluindo o Gemini CLI.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
   },
@@ -411,7 +360,6 @@
     "date": "2026-12-21",
     "time": "12:30",
     "summary": "Nearly 5,000 fake coding-agent skills with inflated install counts flood skills.sh rankings to spread a Windows infostealer.",
-    "summary_pt": "Cerca de 5.000 skills falsas de agentes de código, com contagens de instalação infladas, tomam os rankings do skills.sh para espalhar um infostealer para Windows.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
   },
@@ -419,7 +367,6 @@
     "date": "2026-12-21",
     "time": "12:20",
     "summary": "A fake investment platform called AuroraEx spreads GhostBroker on Android and DarkSwordBroker on iPhone, targeting over 150 crypto wallet apps.",
-    "summary_pt": "Uma falsa plataforma de investimento chamada AuroraEx distribui o GhostBroker no Android e o DarkSwordBroker no iPhone, mirando mais de 150 apps de carteira cripto.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html"
   },
@@ -427,7 +374,6 @@
     "date": "2026-12-21",
     "time": "12:10",
     "summary": "Weekly recap: a WeChat zero-click exploit, a Microsoft 365 flaw that let attackers spoof many brands, and a Redis compromise.",
-    "summary_pt": "Resumo semanal: um exploit zero-click no WeChat, uma falha no Microsoft 365 que permitia falsificar várias marcas e uma invasão do Redis.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
   },
@@ -435,7 +381,6 @@
     "date": "2026-12-20",
     "time": "08:40",
     "summary": "Australia's Home Affairs department investigates a cyber incident and takes some online forms and portals offline, amid a December wave of attacks on Australian organizations.",
-    "summary_pt": "O Departamento de Assuntos Internos da Austrália investiga um incidente cibernético e tira do ar alguns formulários e portais, em meio a uma onda de ataques a organizações australianas em dezembro.",
     "source": "Gulf News",
     "url": "https://gulfnews.com/world/oceania/australia-investigates-cyber-attack-on-home-affairs-department-1.500790234"
   },
@@ -443,7 +388,6 @@
     "date": "2026-12-20",
     "time": "07:00",
     "summary": "Anthropic says its next Claude Opus model will block some LLM pretraining research requests, which critics say will also stop legitimate work.",
-    "summary_pt": "A Anthropic diz que o próximo modelo Claude Opus vai bloquear alguns pedidos de pesquisa sobre pré-treino de LLMs, e críticos dizem que isso também vai barrar trabalhos legítimos.",
     "source": "Gizmodo",
     "url": "https://gizmodo.com/some-legitimate-research-will-be-blocked-anthropic-adds-unpopular-new-safegaurd-2000854556"
   },
@@ -451,7 +395,6 @@
     "date": "2026-12-20",
     "time": "03:07",
     "summary": "Attackers exploit a critical flaw in the Vite development server, CVE-2026-140097, to install a backdoor that steals Claude Code, Codex and cloud credentials; patched releases are available.",
-    "summary_pt": "Invasores exploram uma falha crítica no servidor de desenvolvimento Vite, a CVE-2026-140097, para instalar um backdoor que rouba credenciais do Claude Code, do Codex e de nuvem; já há versões corrigidas.",
     "source": "Cyber Security News",
     "url": "https://cybersecuritynews.com/critical-vite-flaw-exploited/"
   },
@@ -459,7 +402,6 @@
     "date": "2026-12-19",
     "time": "18:46",
     "summary": "Audited DeFi protocols Panoptic and EVAA lose about $1.5 million combined in two separate exploits and pause their markets.",
-    "summary_pt": "Os protocolos DeFi Panoptic e EVAA, ambos auditados, perdem cerca de US$ 1,5 milhão somados em dois ataques separados e pausam seus mercados.",
     "source": "The Block",
     "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225"
   },
@@ -467,7 +409,6 @@
     "date": "2026-12-19",
     "time": "17:43",
     "summary": "An FAA air traffic controller tells Congress in a whistleblower disclosure that the hasty rollout of the SMART AI tool has left colleagues confused and frustrated.",
-    "summary_pt": "Um controlador de tráfego aéreo da FAA diz ao Congresso dos EUA, em uma denúncia, que a implantação apressada da ferramenta de IA SMART deixou colegas confusos e frustrados.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
   },
@@ -475,7 +416,6 @@
     "date": "2026-12-19",
     "time": "15:31",
     "summary": "An attacker exploits Gala Games' Solana and Ethereum bridges and takes about $4.5 million, mostly sent to Tornado Cash.",
-    "summary_pt": "Um invasor explora as pontes Solana e Ethereum da Gala Games e leva cerca de US$ 4,5 milhões, a maior parte enviada ao Tornado Cash.",
     "source": "The Block",
     "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215"
   },
@@ -483,7 +423,6 @@
     "date": "2026-12-19",
     "time": "14:31",
     "summary": "Indian drugmaker Wockhardt confirms a ransomware attack on its IT systems, detected on December 7, and says it is working with outside specialists.",
-    "summary_pt": "A farmacêutica indiana Wockhardt confirma um ataque de ransomware aos seus sistemas de TI, detectado em 7 de dezembro, e diz que trabalha com especialistas externos.",
     "source": "Medical Dialogues",
     "url": "https://medicaldialogues.in/news/industry/pharma/wockhardt-confirms-ransomware-attack-on-it-infrastructure-185656"
   },
@@ -491,7 +430,6 @@
     "date": "2026-12-19",
     "time": "09:50",
     "summary": "Five fake Meta Muse apps passed Apple's App Store review and hijacked Facebook accounts despite two-factor authentication; they have been removed.",
-    "summary_pt": "Cinco apps falsos do Meta Muse passaram pela revisão da App Store da Apple e sequestraram contas do Facebook mesmo com verificação em duas etapas; os apps já foram removidos.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
   },
@@ -499,7 +437,6 @@
     "date": "2026-12-19",
     "time": "09:50",
     "summary": "CISA flags two exploited privilege escalation flaws in the Acronis Backup plugin for cPanel and WHM on Linux hosting servers.",
-    "summary_pt": "A CISA aponta duas falhas de elevação de privilégio exploradas no plugin Acronis Backup para cPanel e WHM em servidores de hospedagem Linux.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
   },
@@ -507,7 +444,6 @@
     "date": "2026-12-19",
     "time": "09:50",
     "summary": "Google Project Zero shows a critical Linux kernel TCP flaw can be triggered over a plain IPv4 connection, even with Multipath TCP off; a fix exists since October.",
-    "summary_pt": "O Project Zero do Google mostra que uma falha crítica no TCP do kernel Linux pode ser acionada por uma conexão IPv4 comum, mesmo sem Multipath TCP; há correção desde outubro.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
   },
@@ -515,7 +451,6 @@
     "date": "2026-12-19",
     "time": "03:46",
     "summary": "Apache Traffic Server 9.2.17 and 10.2.2 fix 39 vulnerabilities, including request smuggling and access control bypass.",
-    "summary_pt": "O Apache Traffic Server 9.2.17 e 10.2.2 corrigem 39 vulnerabilidades, incluindo request smuggling e desvio de controle de acesso.",
     "source": "GBHackers",
     "url": "https://gbhackers.com/apache-traffic-server-hit"
   },
@@ -523,7 +458,6 @@
     "date": "2026-12-19",
     "time": "03:30",
     "summary": "Suspected Iranian spies use lookalike CBS News and Atlantic Council sites with fake verification prompts to install backdoors on Windows and macOS.",
-    "summary_pt": "Supostos espiões iranianos usam sites falsos da CBS News e do Atlantic Council, com verificações falsas, para instalar backdoors no Windows e no macOS.",
     "source": "GBHackers",
     "url": "https://gbhackers.com/iran-linked-fake-cbs-news-websites/"
   },
@@ -531,7 +465,6 @@
     "date": "2026-12-19",
     "time": "03:15",
     "summary": "A critical LiteLLM proxy flaw lets anyone with a valid virtual key steal AI provider API keys and cloud credentials; patched versions are out.",
-    "summary_pt": "Falha crítica no proxy do LiteLLM permite que qualquer pessoa com uma chave virtual válida roube chaves de API de provedores de IA e credenciais de nuvem; já há versões corrigidas.",
     "source": "GBHackers",
     "url": "https://gbhackers.com/critical-litellm-proxy-vulnerability"
   },
@@ -539,7 +472,6 @@
     "date": "2026-12-19",
     "time": "03:08",
     "summary": "SUOMIRAT, a new Rust backdoor with a worm module, spreads through ClickFix lures in what researchers see as opportunistic attacks.",
-    "summary_pt": "O SUOMIRAT, um novo backdoor em Rust com módulo de worm, se espalha por golpes ClickFix em ataques que os pesquisadores consideram oportunistas.",
     "source": "GBHackers",
     "url": "https://gbhackers.com/new-suomirat-rust-based-backdoor/"
   },
@@ -547,7 +479,6 @@
     "date": "2026-12-19",
     "time": "02:54",
     "summary": "A macOS securityd bug let any local process extract the System keychain master key, exposing Wi-Fi passwords and VPN credentials; macOS 27.3 fixes it.",
-    "summary_pt": "Uma falha no securityd do macOS permitia que qualquer processo local extraísse a chave mestra do chaveiro do sistema, expondo senhas de Wi-Fi e credenciais de VPN; o macOS 27.3 corrige.",
     "source": "GBHackers",
     "url": "https://gbhackers.com/macos-security-flaw/"
   },
@@ -555,7 +486,6 @@
     "date": "2026-12-19",
     "time": "02:40",
     "summary": "Microsoft says one of its own security scans caused the multi-region Azure Storage outage of December 13 and 14, with no sign of an attack.",
-    "summary_pt": "A Microsoft diz que uma varredura de segurança feita por ela mesma causou a queda do Azure Storage em várias regiões em 13 e 14 de dezembro, sem sinal de ataque.",
     "source": "GBHackers",
     "url": "https://gbhackers.com/microsoft-azure-outage/"
   },
@@ -563,7 +493,6 @@
     "date": "2026-12-18",
     "time": "22:15",
     "summary": "A researcher found flaws in the Govee smart home app, including a hard-coded signing key that let him control other people's devices; Govee has shipped most of the fix.",
-    "summary_pt": "Um pesquisador encontrou falhas no app de casa inteligente da Govee, incluindo uma chave de assinatura fixa no código que permitia controlar dispositivos de outras pessoas; a Govee já liberou a maior parte da correção.",
     "source": "MacRumors",
     "url": "https://www.macrumors.com/2026/12/18/govee-security-flaws"
   },
@@ -571,7 +500,6 @@
     "date": "2026-12-18",
     "time": "21:00",
     "summary": "Meta adds an Interests feature that lets its Muse AI agent share users' interests and shopping preferences with Facebook and Instagram, on by default for some new users.",
-    "summary_pt": "A Meta lança o recurso Interesses, que deixa o agente de IA Muse compartilhar interesses e preferências de compra dos usuários com o Facebook e o Instagram, ativado por padrão para alguns novos usuários.",
     "source": "Axios",
     "url": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy"
   },
@@ -579,7 +507,6 @@
     "date": "2026-12-18",
     "time": "19:41",
     "summary": "Quest Diagnostics says an attacker accessed its Quanum lab ordering system, exposing data of about 2.45 million patients, including Social Security numbers and test results.",
-    "summary_pt": "A Quest Diagnostics diz que um invasor acessou seu sistema Quanum de pedidos de exames e expôs dados de cerca de 2,45 milhões de pacientes, incluindo números de Seguro Social e resultados de exames.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
   },
@@ -587,7 +514,6 @@
     "date": "2026-12-18",
     "time": "18:33",
     "summary": "OhioHealth is notifying about 3 million patients and providers that a July intrusion copied data including Social Security and medical record numbers.",
-    "summary_pt": "A OhioHealth está avisando cerca de 3 milhões de pacientes e médicos que uma invasão em julho copiou dados como números de Seguro Social e de prontuário.",
     "source": "Becker's Hospital Review",
     "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/ohiohealth-notifies-3-million-patients-providers-of-data-breach/"
   },
@@ -595,7 +521,6 @@
     "date": "2026-12-18",
     "time": "17:12",
     "summary": "Cyberattacks hit Polish energy companies Orlen and Tauron, disrupting card payments at Orlen fuel stations and taking Tauron's customer service offline.",
-    "summary_pt": "Ataques hackers atingem as empresas de energia polonesas Orlen e Tauron, interrompem pagamentos com cartão nos postos da Orlen e tiram do ar o atendimento da Tauron.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
   },
@@ -603,7 +528,6 @@
     "date": "2026-12-18",
     "time": "08:43",
     "summary": "A vishing-driven breach at Abbott's cancer diagnostics division reportedly affected about 14.5 million people; ShinyHunters claimed the attack.",
-    "summary_pt": "Vazamento causado por golpe de phishing por voz na divisão de diagnóstico de câncer da Abbott teria afetado cerca de 14,5 milhões de pessoas; o grupo ShinyHunters assumiu o ataque.",
     "source": "GBHackers",
     "url": "https://gbhackers.com/abbott-data-breach/"
   },
@@ -611,7 +535,6 @@
     "date": "2026-12-18",
     "time": "08:04",
     "summary": "Drupal warns a JSON:API zero-day found by Anthropic's scanner is exploited in the wild to read non-public data; patches are out for Drupal 10, 11 and 12.",
-    "summary_pt": "Drupal alerta que uma falha zero-day no JSON:API, encontrada pelo scanner da Anthropic, está sendo explorada para ler dados não públicos; há correções para o Drupal 10, 11 e 12.",
     "source": "SecurityWeek",
     "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/"
   },
@@ -619,7 +542,6 @@
     "date": "2026-12-18",
     "time": "06:12",
     "summary": "Barracuda discloses a critical unauthenticated command injection flaw in Email Security Gateway, exploited as a zero-day for root access; the third since November.",
-    "summary_pt": "Barracuda revela falha crítica de injeção de comandos sem autenticação no Email Security Gateway, explorada como zero-day para obter acesso root; é a terceira desde novembro.",
     "source": "SecurityWeek",
     "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
   },
@@ -627,7 +549,6 @@
     "date": "2026-12-18",
     "time": "05:13",
     "summary": "1Password says its November breach began with a fake job interview that compromised a developer's PC; customer names and emails were stolen, but no vault data.",
-    "summary_pt": "1Password diz que o vazamento de novembro começou com uma entrevista de emprego falsa que comprometeu o PC de um desenvolvedor; nomes e e-mails de clientes foram roubados, mas não os dados dos cofres.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
   },
@@ -635,7 +556,6 @@
     "date": "2026-12-17",
     "time": "17:58",
     "summary": "AI data-labeling startup Mercor confirms a security incident hit parts of its infrastructure and led some customers to pause projects.",
-    "summary_pt": "A Mercor, startup de rotulagem de dados para IA, confirma um incidente de segurança em parte da sua infraestrutura que levou alguns clientes a pausar projetos.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
   },
@@ -643,7 +563,6 @@
     "date": "2026-12-17",
     "time": "14:07",
     "summary": "US regulators approve a gas pipeline to power Oracle's Project Jupiter data center for OpenAI in New Mexico.",
-    "summary_pt": "Reguladores dos EUA aprovam um gasoduto para abastecer o data center Project Jupiter, da Oracle para a OpenAI, no Novo México.",
     "source": "TNW",
     "url": "https://thenextweb.com/news/ferc-approves-green-chile-pipeline-oracle-openai-project-jupiter"
   },
@@ -651,7 +570,6 @@
     "date": "2026-12-17",
     "time": "14:00",
     "summary": "Google releases EmbeddingGemma for Biomedicine, an open model that embeds medical images, clinical text and cell data for private, offline search.",
-    "summary_pt": "Google lança o EmbeddingGemma for Biomedicine, modelo aberto que representa imagens médicas, textos clínicos e dados de células para buscas privadas e offline.",
     "source": "Google Blog",
     "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
   },
@@ -659,7 +577,6 @@
     "date": "2026-12-17",
     "time": "08:19",
     "summary": "Microsoft says the Windows HTTP.sys flaw nicknamed IIS2Bleed, patched on December 8, is now exploited and can leak ASP.NET machine keys.",
-    "summary_pt": "Microsoft diz que a falha no HTTP.sys do Windows apelidada de IIS2Bleed, corrigida em 8 de dezembro, já está sendo explorada e pode vazar as machine keys do ASP.NET.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited"
   },
@@ -667,7 +584,6 @@
     "date": "2026-12-16",
     "time": "22:34",
     "summary": "The US Justice Department confirms attackers breached a legacy emergency notification system through the NemesIIS flaw in Microsoft IIS.",
-    "summary_pt": "O Departamento de Justiça dos EUA confirma que invasores acessaram um sistema antigo de notificações de emergência pela falha NemesIIS no Microsoft IIS.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave"
   },
@@ -675,7 +591,6 @@
     "date": "2026-12-16",
     "time": "19:01",
     "summary": "Google launches Titanium, its first frontier AI model dedicated to cybersecurity, for a small group of partner organizations.",
-    "summary_pt": "O Google lança o Titanium, seu primeiro modelo de IA de fronteira dedicado à cibersegurança, para um pequeno grupo de organizações parceiras.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
   },
@@ -683,7 +598,6 @@
     "date": "2026-12-16",
     "time": "13:03",
     "summary": "North Korean hackers stole a record $7.4 billion in cryptocurrency in 2026, over 83% of all crypto thefts in the year, TRM Labs says.",
-    "summary_pt": "Hackers norte-coreanos roubaram o recorde de US$ 7,4 bilhões em criptomoedas em 2026, mais de 83% de todos os roubos de cripto do ano, segundo a TRM Labs.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/"
   },
@@ -691,7 +605,6 @@
     "date": "2026-12-16",
     "time": "11:00",
     "summary": "Adobe rolls out a setting that turns off all generative AI features in Photoshop and Lightroom, after complaints from photographers.",
-    "summary_pt": "A Adobe libera uma opção que desliga todos os recursos de IA generativa no Photoshop e no Lightroom, após reclamações de fotógrafos.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
   },
@@ -699,7 +612,6 @@
     "date": "2026-12-15",
     "time": "20:48",
     "summary": "Allstate says in an SEC filing that what it believes were AI-driven cyberattacks forced it to take applications offline.",
-    "summary_pt": "A Allstate informa à SEC que ataques cibernéticos que acredita terem sido conduzidos por IA a obrigaram a tirar aplicações do ar.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
   },
@@ -707,7 +619,6 @@
     "date": "2026-12-15",
     "time": "17:49",
     "summary": "AI-Hulud, a self-replicating virus, spreads by poisoning the configuration files of AI coding agents and has reached 385 repositories, Air Security reports.",
-    "summary_pt": "O AI-Hulud, vírus que se autorreplica, se espalha ao contaminar arquivos de configuração de agentes de IA para programação e já atingiu 385 repositórios, segundo a Air Security.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
   },
@@ -715,7 +626,6 @@
     "date": "2026-12-15",
     "time": "12:11",
     "summary": "Nvidia pauses shipments of four AI chips to China, including the L20, even though US export rules allow the sales, Reuters reports.",
-    "summary_pt": "A Nvidia suspende o envio de quatro chips de IA à China, incluindo o L20, embora as regras de exportação dos EUA permitam as vendas, segundo a Reuters.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
   },
@@ -723,7 +633,6 @@
     "date": "2026-12-14",
     "time": "08:46",
     "summary": "Microsoft investigates reports that the December 2026 security updates repeatedly fail to install on some Windows 11 24H2 and later PCs.",
-    "summary_pt": "A Microsoft investiga relatos de que as atualizações de segurança de dezembro de 2026 falham repetidamente ao instalar em alguns PCs com Windows 11 24H2 ou posterior.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/"
   },
@@ -731,7 +640,6 @@
     "date": "2026-12-14",
     "time": "07:40",
     "summary": "Deloitte notifies employees that attackers accessed payroll records in September, including Social Security numbers and bank account details.",
-    "summary_pt": "A Deloitte avisa funcionários que invasores acessaram registros da folha de pagamento em setembro, incluindo números de Social Security e dados bancários.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info"
   },
@@ -739,7 +647,6 @@
     "date": "2026-12-13",
     "time": "18:51",
     "summary": "Apple plans a large wave of launches for 2027 and could unveil its first smart glasses, according to Bloomberg's Mark Gurman.",
-    "summary_pt": "A Apple planeja uma grande leva de lançamentos para 2027 e pode apresentar seus primeiros óculos inteligentes, segundo Mark Gurman, da Bloomberg.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
   },
@@ -747,7 +654,6 @@
     "date": "2026-12-13",
     "time": "12:00",
     "summary": "Decoy games based on classics like Tetris cut the objectives completed by offensive AI agents by 21% in tests by security firm Tracebit.",
-    "summary_pt": "Jogos-isca baseados em clássicos como Tetris reduziram em 21% os objetivos concluídos por agentes de IA ofensivos em testes da empresa de segurança Tracebit.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
   },
@@ -755,7 +661,6 @@
     "date": "2026-12-12",
     "time": "17:50",
     "summary": "Google has paused its work with AI data-labeling startup Mercor, Forbes reports, amid accusations that Mercor helped Chinese AI companies, which it denies.",
-    "summary_pt": "O Google suspendeu o trabalho com a Mercor, startup de rotulagem de dados para IA, segundo a Forbes, em meio a acusações, negadas por ela, de ajudar empresas chinesas de IA.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
   },
@@ -763,7 +668,6 @@
     "date": "2026-12-12",
     "time": "14:27",
     "summary": "OpenAI missed most of its November revenue targets, with enterprise sales about 42% below goal, The Wall Street Journal reports.",
-    "summary_pt": "A OpenAI não atingiu a maioria das metas de receita de novembro, com vendas corporativas cerca de 42% abaixo do objetivo, segundo o Wall Street Journal.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
   },
@@ -771,7 +675,6 @@
     "date": "2026-12-11",
     "time": "14:45",
     "summary": "Threads adds Threads Friends, a feature that lets users share posts with a circle of up to 50 people.",
-    "summary_pt": "O Threads ganha o Threads Friends, recurso que permite compartilhar posts com um círculo de até 50 pessoas.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/"
   },
@@ -779,7 +682,6 @@
     "date": "2026-12-11",
     "time": "13:10",
     "summary": "Heat pump startup Karman Industries raises $320 million at a $1.6 billion valuation to cool data centers.",
-    "summary_pt": "A Karman Industries, startup de bombas de calor, capta US$ 320 milhões, com valor de mercado de US$ 1,6 bilhão, para resfriar data centers.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
   },
@@ -787,7 +689,6 @@
     "date": "2026-12-10",
     "time": "09:15",
     "summary": "ChatGPT on the web and Codex suffer an outage, with errors loading conversations, and OpenAI begins rolling out a fix.",
-    "summary_pt": "O ChatGPT na web e o Codex ficam instáveis, com erros ao carregar conversas, e a OpenAI começa a liberar uma correção.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/"
   },
@@ -795,7 +696,6 @@
     "date": "2026-12-10",
     "time": "07:52",
     "summary": "Microsoft fixes a bug introduced by the November 2026 Windows security updates that broke printing of complex documents.",
-    "summary_pt": "A Microsoft corrige uma falha causada pelas atualizações de segurança do Windows de novembro de 2026 que impedia a impressão de documentos complexos.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/"
   },
@@ -803,7 +703,6 @@
     "date": "2026-12-10",
     "time": "06:44",
     "summary": "Cisco urges customers to patch an AsyncOS zero-day in Secure Email Gateway that attackers are exploiting to run commands as root.",
-    "summary_pt": "A Cisco pede que clientes corrijam uma falha zero-day do AsyncOS no Secure Email Gateway, já explorada para executar comandos como root.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/"
   },
@@ -811,7 +710,6 @@
     "date": "2026-12-10",
     "time": "05:40",
     "summary": "Microsoft confirms that the December Windows 11 update KB5135566 prevents hands-free calling over Bluetooth.",
-    "summary_pt": "A Microsoft confirma que a atualização KB5135566 do Windows 11, de dezembro, impede chamadas em viva-voz por Bluetooth.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/"
   },
@@ -819,7 +717,6 @@
     "date": "2026-12-10",
     "time": "05:01",
     "summary": "Texas and Maryland confirm cyber incidents as unemployment sites go offline, and the US Labor Department opens a criminal probe into attacks in at least 17 states.",
-    "summary_pt": "Texas e Maryland confirmam incidentes cibernéticos enquanto sites de seguro-desemprego saem do ar, e o Departamento do Trabalho dos EUA abre investigação criminal sobre ataques em ao menos 17 estados.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/"
   },
@@ -827,7 +724,6 @@
     "date": "2026-12-10",
     "time": "04:35",
     "summary": "Attackers widely exploit NemesIIS, a critical ASP.NET flaw, with the first attacks starting hours after Microsoft released its patches.",
-    "summary_pt": "Invasores exploram em larga escala a NemesIIS, falha crítica do ASP.NET, com os primeiros ataques poucas horas após a Microsoft liberar as correções.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/"
   },
@@ -835,7 +731,6 @@
     "date": "2026-12-09",
     "time": "20:05",
     "summary": "HashiCorp, owned by IBM, suspends its HCP Terraform cloud services after confirming unauthorized access by attackers.",
-    "summary_pt": "A HashiCorp, da IBM, suspende os serviços de nuvem do HCP Terraform após confirmar acesso não autorizado de invasores.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
   },
@@ -843,7 +738,6 @@
     "date": "2026-12-09",
     "time": "17:57",
     "summary": "A breach at bare metal cloud provider Latitude.sh leads to hacks of customer servers and disrupts its management platform and virtual machines.",
-    "summary_pt": "Uma invasão à Latitude.sh, provedora de nuvem bare metal, leva ao comprometimento de servidores de clientes e afeta sua plataforma de gestão e máquinas virtuais.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/"
   },
@@ -851,7 +745,6 @@
     "date": "2026-12-09",
     "time": "17:11",
     "summary": "A ClickFix campaign aimed at crypto users installs the legitimate OpenCode AI agent on Windows and feeds it malicious instructions to steal data.",
-    "summary_pt": "Uma campanha ClickFix contra usuários de cripto instala no Windows o agente de IA legítimo OpenCode e passa a ele instruções maliciosas para roubar dados.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/"
   },
@@ -859,7 +752,6 @@
     "date": "2026-12-09",
     "time": "12:52",
     "summary": "The Windows IIS2Bleed flaw (CVE-2026-145705) lets unauthenticated attackers read server memory, steal ASP.NET keys and, in some setups, run code remotely.",
-    "summary_pt": "A falha IIS2Bleed do Windows (CVE-2026-145705) permite que invasores sem autenticação leiam a memória do servidor, roubem chaves do ASP.NET e, em certas configurações, executem código remotamente.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"
   },
@@ -867,7 +759,6 @@
     "date": "2026-12-09",
     "time": "08:56",
     "summary": "Microsoft fixes SQL Server performance and stability problems caused by Windows updates released since October 2026.",
-    "summary_pt": "A Microsoft corrige problemas de desempenho e estabilidade no SQL Server causados por atualizações do Windows lançadas desde outubro de 2026.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/"
   },
@@ -875,7 +766,6 @@
     "date": "2026-12-09",
     "time": "08:00",
     "summary": "The Emperador ransomware gang uses SystemKiller, a Microsoft-signed tool, to disable security products from 30 vendors before encrypting files.",
-    "summary_pt": "O grupo de ransomware Emperador usa o SystemKiller, ferramenta assinada pela Microsoft, para desativar produtos de segurança de 30 fornecedores antes de criptografar arquivos.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/"
   },
@@ -883,7 +773,6 @@
     "date": "2026-12-09",
     "time": "07:50",
     "summary": "Ivanti patches a maximum-severity flaw in its IT service management platforms that allows remote code execution.",
-    "summary_pt": "A Ivanti corrige uma falha de gravidade máxima em suas plataformas de gestão de serviços de TI que permite execução remota de código.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/"
   },
@@ -891,7 +780,6 @@
     "date": "2026-12-09",
     "time": "06:44",
     "summary": "Microsoft fixes boot problems that Windows 11 updates since October 2026 caused on PCs with outdated PxHlpa64.sys drivers.",
-    "summary_pt": "A Microsoft corrige falhas de inicialização que atualizações do Windows 11 desde outubro de 2026 causavam em PCs com drivers PxHlpa64.sys desatualizados.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/"
   },
@@ -899,7 +787,6 @@
     "date": "2026-12-09",
     "time": "06:00",
     "summary": "The critical NemesIIS flaw (CVE-2026-142748) lets a single unauthenticated HTTP request breach apps on Microsoft IIS servers, such as Exchange and Citrix portals.",
-    "summary_pt": "A falha crítica NemesIIS (CVE-2026-142748) permite que uma única requisição HTTP sem autenticação comprometa aplicações em servidores Microsoft IIS, como Exchange e portais Citrix.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
   },
@@ -907,7 +794,6 @@
     "date": "2026-12-09",
     "time": "05:25",
     "summary": "SAP's December updates fix 24 vulnerabilities, including two of maximum severity in Commerce Cloud and Kyma API Gateway.",
-    "summary_pt": "As atualizações de dezembro da SAP corrigem 24 vulnerabilidades, incluindo duas de gravidade máxima no Commerce Cloud e no Kyma API Gateway.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/"
   },
@@ -915,7 +801,6 @@
     "date": "2026-12-08",
     "time": "19:56",
     "summary": "Anthropic adds safeguards and updates its usage policy to stop Claude models from developing new ways to break widely used cryptography.",
-    "summary_pt": "A Anthropic adiciona proteções e atualiza sua política de uso para impedir que modelos Claude criem novas formas de quebrar criptografia amplamente usada.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/"
   },
@@ -923,7 +808,6 @@
     "date": "2026-12-08",
     "time": "19:26",
     "summary": "An attacker using an LLM-assisted framework compromises three organizations running the Apereo CAS single sign-on software and steals authentication secrets.",
-    "summary_pt": "Um invasor com uma ferramenta de ataque assistida por LLM compromete três organizações que usam o software de login único Apereo CAS e rouba segredos de autenticação.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/"
   },
@@ -931,7 +815,6 @@
     "date": "2026-12-08",
     "time": "18:55",
     "summary": "AGCO says a cyber incident at its PTx precision agriculture unit disrupted manufacturing and delayed customer orders.",
-    "summary_pt": "A AGCO diz que um incidente cibernético em sua unidade de agricultura de precisão PTx afetou a produção e atrasou pedidos de clientes.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/"
   },
@@ -939,7 +822,6 @@
     "date": "2026-12-07",
     "time": "11:33",
     "summary": "Data stolen from DoorDash in November affects more than 273 million customers, including addresses and phone numbers, Have I Been Pwned says.",
-    "summary_pt": "Dados roubados da DoorDash em novembro afetam mais de 273 milhões de clientes e incluem endereços e telefones, segundo o Have I Been Pwned.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
   },
@@ -947,7 +829,6 @@
     "date": "2026-12-07",
     "time": "11:09",
     "summary": "Tesla and SpaceX end merger talks after failing to agree on terms, including valuation.",
-    "summary_pt": "Tesla e SpaceX encerram as negociações de fusão por falta de acordo sobre os termos, incluindo o valor das empresas.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
   },
@@ -955,7 +836,6 @@
     "date": "2026-12-07",
     "time": "08:18",
     "summary": "NRG Energy discloses a breach in which attackers stole personal information from an unknown number of customers.",
-    "summary_pt": "A NRG Energy revela uma invasão em que foram roubados dados pessoais de um número ainda desconhecido de clientes.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/"
   },
@@ -963,7 +843,6 @@
     "date": "2026-12-07",
     "time": "06:34",
     "summary": "CISA orders US federal agencies to mitigate an Azure API Management flaw (CVE-2026-139934) that attackers used to steal API credentials.",
-    "summary_pt": "A CISA ordena que agências federais dos EUA mitiguem uma falha no Azure API Management (CVE-2026-139934) usada por invasores para roubar credenciais de API.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"
   },
@@ -971,7 +850,6 @@
     "date": "2026-12-07",
     "time": "05:30",
     "summary": "Microsoft shares mitigations for a critical Exchange Server zero-day exploited in attacks on Outlook Web Access users.",
-    "summary_pt": "A Microsoft divulga medidas de mitigação para uma falha zero-day crítica do Exchange Server explorada em ataques a usuários do Outlook Web Access.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
   },
@@ -979,7 +857,6 @@
     "date": "2026-12-06",
     "time": "18:27",
     "summary": "ArtexPot, an open-source honeypot, exploits a flaw in the ARTEX AI pentesting framework to compromise the attacker's own environment.",
-    "summary_pt": "O ArtexPot, honeypot de código aberto, explora uma falha no framework de pentest ARTEX AI para comprometer o ambiente do próprio invasor.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/"
   },
@@ -987,7 +864,6 @@
     "date": "2026-12-06",
     "time": "18:01",
     "summary": "Liberty Mutual investigates a breach at a third-party vendor after the extortion group Redwire emailed customers claiming to have their data.",
-    "summary_pt": "A Liberty Mutual investiga uma invasão em um fornecedor depois que o grupo de extorsão Redwire enviou e-mails a clientes dizendo ter seus dados.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
   },
@@ -995,7 +871,6 @@
     "date": "2026-12-06",
     "time": "15:36",
     "summary": "Principal Financial Group takes all its systems offline after a security breach, disrupting customer service for several days.",
-    "summary_pt": "O Principal Financial Group tira todos os seus sistemas do ar após uma invasão, o que afeta o atendimento a clientes por vários dias.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
   },
@@ -1003,7 +878,6 @@
     "date": "2026-12-06",
     "time": "14:23",
     "summary": "The FBI warns that hackers are using AI to automate attacks and urges organizations to automate incident response.",
-    "summary_pt": "O FBI alerta que hackers usam IA para automatizar ataques e recomenda que organizações automatizem a resposta a incidentes.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
   },
@@ -1011,7 +885,6 @@
     "date": "2026-12-06",
     "time": "12:13",
     "summary": "Australian fertility company Monash IVF says hackers breached its network and stole treatment information from some patients.",
-    "summary_pt": "A empresa australiana de fertilidade Monash IVF diz que hackers invadiram sua rede e roubaram informações de tratamento de alguns pacientes.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
   },
@@ -1019,7 +892,6 @@
     "date": "2026-12-05",
     "time": "17:33",
     "summary": "Analytics platform Mixpanel discloses a new breach in which attackers exploited a flaw in third-party software to access its systems.",
-    "summary_pt": "A plataforma de análise Mixpanel revela nova invasão, em que uma falha em software de terceiros foi explorada para acessar seus sistemas.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
   },
@@ -1027,7 +899,6 @@
     "date": "2026-12-05",
     "time": "16:29",
     "summary": "Anthropic and OpenAI say their researchers independently found weaknesses in cryptography used to secure the internet.",
-    "summary_pt": "Anthropic e OpenAI dizem que seus pesquisadores encontraram, de forma independente, fraquezas na criptografia usada para proteger a internet.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
   },
@@ -1035,7 +906,6 @@
     "date": "2026-12-05",
     "time": "12:05",
     "summary": "GL.iNet confirms that it opened reverse-shell connections to customers' routers during its response to a November breach.",
-    "summary_pt": "A GL.iNet confirma que abriu conexões de shell reverso em roteadores de clientes durante a resposta a uma invasão em novembro.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
   },
@@ -1043,7 +913,6 @@
     "date": "2026-12-04",
     "time": "18:56",
     "summary": "Hackers alter software download links on G.SKILL's website to install a backdoor on Windows devices.",
-    "summary_pt": "Hackers alteram links de download de software no site da G.SKILL para instalar um backdoor em dispositivos Windows.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
   },
@@ -1051,7 +920,6 @@
     "date": "2026-12-04",
     "time": "16:18",
     "summary": "Hackers exploit a critical flaw in JetBrains TeamCity On-Premises (CVE-2026-136858) to hijack build agents.",
-    "summary_pt": "Hackers exploram uma falha crítica no JetBrains TeamCity On-Premises (CVE-2026-136858) para sequestrar agentes de build.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
   },
@@ -1059,7 +927,6 @@
     "date": "2026-12-04",
     "time": "15:09",
     "summary": "Chrome will stop trusting certificates from authorities that use ECDSA P-256 keys in March 2027, as Google speeds up its post-quantum transition.",
-    "summary_pt": "O Chrome deixará de confiar em certificados de autoridades que usam chaves ECDSA P-256 em março de 2027, com o Google acelerando sua transição pós-quântica.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
   },
@@ -1067,7 +934,6 @@
     "date": "2026-12-04",
     "time": "11:15",
     "summary": "A campaign uses 820 YouTube videos aimed at Roblox players to promote malicious Chrome extensions that install data-stealing malware.",
-    "summary_pt": "Uma campanha usa 820 vídeos do YouTube voltados a jogadores de Roblox para promover extensões maliciosas do Chrome que instalam malware ladrão de dados.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/"
   },
@@ -1075,7 +941,6 @@
     "date": "2026-12-04",
     "time": "10:05",
     "summary": "Attackers begin exploiting flaws in the open-source OpenEMR health records system within 24 hours of their disclosure.",
-    "summary_pt": "Invasores começam a explorar falhas do OpenEMR, sistema de prontuários de código aberto, em menos de 24 horas após a divulgação.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
   },
@@ -1083,7 +948,6 @@
     "date": "2026-12-04",
     "time": "07:50",
     "summary": "Two critical Veeam flaws patched in August are now being exploited, the Canadian Centre for Cyber Security says.",
-    "summary_pt": "Duas falhas críticas do Veeam corrigidas em agosto agora são exploradas em ataques, diz o Centro Canadense de Cibersegurança.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/"
   },
@@ -1091,7 +955,6 @@
     "date": "2026-12-04",
     "time": "06:44",
     "summary": "The European Commission warns Meta that it could be fined up to 6% of its annual worldwide turnover over scam ads on Facebook and Instagram.",
-    "summary_pt": "A Comissão Europeia avisa a Meta que ela pode ser multada em até 6% do faturamento anual global por anúncios fraudulentos no Facebook e no Instagram.",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/"
   },
@@ -1099,7 +962,6 @@
     "date": "2026-12-03",
     "time": "19:10",
     "summary": "More than half a dozen US banks send applicants' personal data, including Social Security numbers, to companies like Reddit and X, researchers find.",
-    "summary_pt": "Mais de seis bancos dos EUA enviam dados pessoais de candidatos a clientes, incluindo números de Social Security, a empresas como Reddit e X, apontam pesquisadores.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/"
   },
@@ -1107,7 +969,6 @@
     "date": "2026-12-03",
     "time": "16:52",
     "summary": "Nvidia CEO Jensen Huang tells a US Senate hearing that complex supply chain leakages make it hard to track chips that reach China.",
-    "summary_pt": "Jensen Huang, CEO da Nvidia, diz em audiência no Senado dos EUA que vazamentos na complexa cadeia de suprimentos dificultam rastrear chips que chegam à China.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
   },
@@ -1115,7 +976,6 @@
     "date": "2026-12-03",
     "time": "09:13",
     "summary": "Cloudflare moves its target for full post-quantum security from 2029 to 2027, citing AI-accelerated research and a joint statement from US agencies.",
-    "summary_pt": "A Cloudflare antecipa de 2029 para 2027 a meta de segurança pós-quântica completa, citando pesquisas aceleradas por IA e um comunicado conjunto de agências dos EUA.",
     "source": "Cloudflare Blog",
     "url": "https://blog.cloudflare.com/project-quantum-leap/"
   },
@@ -1123,7 +983,6 @@
     "date": "2026-12-02",
     "time": "16:29",
     "summary": "Perplexity says it fended off an AI-powered cyberattack in early November that used an open-source tool called Cairn.",
-    "summary_pt": "A Perplexity diz que barrou, no início de novembro, um ataque cibernético com IA que usava a ferramenta de código aberto Cairn.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
   },
@@ -1131,7 +990,6 @@
     "date": "2026-12-02",
     "time": "13:00",
     "summary": "Instagram will require disclosure of realistic AI-generated content and limit the reach of posts that don't comply.",
-    "summary_pt": "O Instagram vai exigir a identificação de conteúdo realista gerado por IA e limitar o alcance de posts que não cumprirem a regra.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
   },
@@ -1139,7 +997,6 @@
     "date": "2026-12-02",
     "time": "11:00",
     "summary": "AWS and Anthropic let enterprises run Claude in their own data centers for the first time, through AWS AI Factories and Amazon Bedrock.",
-    "summary_pt": "AWS e Anthropic permitem que empresas rodem o Claude em seus próprios data centers pela primeira vez, por meio do AWS AI Factories e do Amazon Bedrock.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
   },
@@ -1147,7 +1004,6 @@
     "date": "2026-12-01",
     "time": "14:45",
     "summary": "Amazon releases Ergo, its first open-weight AI model, with 1.1 trillion parameters and a focus on long tasks such as AI agents.",
-    "summary_pt": "A Amazon lança o Ergo, seu primeiro modelo de IA de pesos abertos, com 1,1 trilhão de parâmetros e foco em tarefas longas, como agentes de IA.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
   },
@@ -1155,7 +1011,6 @@
     "date": "2026-12-01",
     "time": "13:00",
     "summary": "Disney+ and Hulu merge into a single streaming app, while the standalone Hulu app remains available to existing subscribers.",
-    "summary_pt": "Disney+ e Hulu se unem em um único aplicativo de streaming, e o app separado do Hulu continua disponível para assinantes atuais.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app/"
   },
@@ -1163,7 +1018,6 @@
     "date": "2026-12-01",
     "time": "12:18",
     "summary": "Canada may take some public web systems offline to fix security flaws after finding hackers, aided by AI tools, in several government departments' networks.",
-    "summary_pt": "O Canadá pode tirar do ar alguns sistemas públicos para corrigir falhas após encontrar hackers, auxiliados por ferramentas de IA, nas redes de vários departamentos do governo.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/"
   }

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 
 const news = JSON.parse(readFileSync(new URL('../src/data/news.json', import.meta.url), 'utf8'));
-const FIELDS = ['date', 'time', 'summary', 'summary_pt', 'source', 'url'];
+const FIELDS = ['date', 'time', 'summary', 'source', 'url'];
 
 test('news.json is a non-empty array', () => {
   assert.ok(Array.isArray(news));

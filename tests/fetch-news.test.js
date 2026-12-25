@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { parseFeed, toEntries, merge, localDateTime, normalizeUrl, translate, untranslated } from '../scripts/fetch-news.js';
+import { parseFeed, toEntries, merge, localDateTime, normalizeUrl } from '../scripts/fetch-news.js';
 
 const rss = readFileSync(new URL('./fixtures/sample-rss.xml', import.meta.url), 'utf8');
 const atom = readFileSync(new URL('./fixtures/sample-atom.xml', import.meta.url), 'utf8');
@@ -37,7 +37,6 @@ test('keeps only new, dated, non-sponsored items', () => {
     date: '2026-12-25',
     time: '12:30',
     summary: 'Critical flaw in Acme VPN exploited & patched',
-    summary_pt: 'Critical flaw in Acme VPN exploited & patched',
     source: 'Sample',
     url: 'https://example.com/2026/12/acme-vpn',
   }]);
@@ -50,8 +49,8 @@ test('skips URLs already on the site or in another feed', () => {
 
 test('merges newest first and keeps existing entries intact', () => {
   const existing = [
-    { date: '2026-12-24', time: '20:55', summary: 'b', summary_pt: 'b', source: 'X', url: 'https://x/b' },
-    { date: '2026-12-24', time: '08:00', summary: 'c', summary_pt: 'c', source: 'X', url: 'https://x/c' },
+    { date: '2026-12-24', time: '20:55', summary: 'b', source: 'X', url: 'https://x/b' },
+    { date: '2026-12-24', time: '08:00', summary: 'c', source: 'X', url: 'https://x/c' },
   ];
   const added = [
     ...toEntries(parseFeed(atom), 'Atom', { after: AFTER, now: NOW }),
@@ -60,19 +59,6 @@ test('merges newest first and keeps existing entries intact', () => {
   const merged = merge(existing, added);
   assert.deepEqual(merged.map((e) => e.url), ['https://example.com/2026/12/acme-vpn', 'https://example.org/ransomware', 'https://x/b', 'https://x/c']);
   assert.deepEqual(merged.slice(2), existing);
-});
-
-test('translation fills summary_pt and falls back to English on failure', async () => {
-  const entries = [{ summary: 'Hello' }, { summary: 'World' }];
-  entries.forEach((e) => { e.summary_pt = e.summary; });
-  const ok = await translate(entries, 'token', async (titles) => titles.map((t) => `pt ${t}`));
-  assert.deepEqual(ok, { translated: 2, failed: 0 });
-  assert.deepEqual(entries.map((e) => e.summary_pt), ['pt Hello', 'pt World']);
-
-  const again = [{ summary: 'Hello', summary_pt: 'Hello' }];
-  const bad = await translate(again, 'token', async () => { throw new Error('rate limit'); });
-  assert.deepEqual(bad, { translated: 0, failed: 1 });
-  assert.equal(again[0].summary_pt, 'Hello');
 });
 
 test('skips future dates and promoted events', () => {
@@ -84,14 +70,4 @@ test('skips future dates and promoted events', () => {
     { title: 'Real news', url: 'https://example.com/real', published: '2026-12-25T15:00:00Z', categories: [] },
   ];
   assert.deepEqual(toEntries(items, 'X', { after: AFTER, now }).map((e) => e.url), ['https://example.com/real']);
-});
-
-test('finds recent entries still in English for a new translation', () => {
-  const now = Date.parse('2026-12-25T16:00:00Z');
-  const entries = [
-    { date: '2026-12-25', time: '10:00', summary: 'a', summary_pt: 'a' },
-    { date: '2026-12-25', time: '09:00', summary: 'b', summary_pt: 'b traduzido' },
-    { date: '2026-12-20', time: '09:00', summary: 'c', summary_pt: 'c' },
-  ];
-  assert.deepEqual(untranslated(entries, now).map((e) => e.summary), ['a']);
 });
