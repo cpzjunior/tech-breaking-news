@@ -1,6 +1,38 @@
 [
   {
     "date": "2026-12-25",
+    "time": "12:01",
+    "summary": "Crypto DATs in 2026: A year of reckoning and changing business models",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-25",
+    "time": "11:01",
+    "summary": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-25",
+    "time": "10:33",
+    "summary": "Here’s what happened in crypto today",
+    "source": "Cointelegraph",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-25",
+    "time": "10:15",
+    "summary": "5 ways Apple's accessibility features have updated with iOS 27",
+    "source": "Engadget",
+    "url": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-25",
     "time": "09:33",
     "summary": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
     "source": "SecurityWeek",
