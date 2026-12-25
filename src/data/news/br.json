@@ -17,11 +17,27 @@
   },
   {
     "date": "2026-12-25",
+    "time": "10:31",
+    "summary": "Coinbase confirma exploit no Natal e diz que fundos dos usuários estão seguros",
+    "source": "Cointelegraph Brasil",
+    "url": "https://cointelegraph.com.br/news/coinbase-christmas-day-exploit-user-funds-safe",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-25",
     "time": "10:26",
     "summary": "Estudo encontra outros estudos com dados gerados “aleatoriamente”",
     "source": "Tecnoblog",
     "url": "https://tecnoblog.net/noticias/estudo-encontra-outros-estudos-com-dados-gerados-aleatoriamente/",
     "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-25",
+    "time": "10:17",
+    "summary": "Brasil vence maior hackathon cripto da história na Solana e garante US$ 750 mil para startups",
+    "source": "Livecoins",
+    "url": "https://livecoins.com.br/brasil-vence-maior-hackathon-cripto-da-historia-na-solana-e-garante-us-750-mil-para-startups/",
+    "category": "crypto"
   },
   {
     "date": "2026-12-25",
@@ -32,12 +48,156 @@
     "category": "cybersecurity"
   },
   {
+    "date": "2026-12-25",
+    "time": "09:51",
+    "summary": "IA é o “Ozempic” dos videogames, diz criador de Gears of War",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/ia-e-o-ozempic-dos-videogames-diz-criador-de-gears-of-war/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "18:00",
+    "summary": "O que é Vision AI Companion?",
+    "source": "Canaltech",
+    "url": "https://canaltech.com.br/inteligencia-artificial/o-que-e-vision-ai-companion/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "17:53",
+    "summary": "Trybit unifica conversão para stablecoins, verificação AML/KYT e pagamentos em massa para empresas de iGaming",
+    "source": "Livecoins",
+    "url": "https://livecoins.com.br/trybit-unifica-conversao-para-stablecoins-verificacao-aml-kyt-e-pagamentos-em-massa-para-empresas-de-igaming/",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "15:00",
+    "summary": "Superlógica traz novo Diretor de Relacionamento",
+    "source": "Startups.com.br",
+    "url": "https://startups.com.br/danca-das-cadeiras/superlogica-traz-novo-diretor-de-relacionamento/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "14:50",
+    "summary": "“Bitcoin ficou barato e a vontade sumiu”, diz Raul Sena ao alertar para queda até US$ 20 mil",
+    "source": "Livecoins",
+    "url": "https://livecoins.com.br/bitcoin-ficou-barato-e-a-vontade-sumiu-diz-raul-sena-ao-alertar-para-queda-ate-us-20-mil/",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "12:18",
+    "summary": "BC alerta para possível ataque cibernético ou fraude envolvendo Banco Paulista",
+    "source": "Finsiders Brasil",
+    "url": "https://finsidersbrasil.com.br/regulamentacao/bc-alerta-para-possivel-ataque-cibernetico-ou-fraude-envolvendo-banco-paulista/",
+    "category": "fintech"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "11:07",
+    "summary": "Por que o brasileiro ainda usa o crédito como “socorro” e não como investimento?",
+    "source": "Finsiders Brasil",
+    "url": "https://finsidersbrasil.com.br/credito-digital/por-que-o-brasileiro-ainda-usa-o-credito-como-socorro-e-nao-como-investimento/",
+    "category": "fintech"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "08:51",
+    "summary": "Receita da Argentina adota novo padrão da OCDE com foco em dinheiro eletrônico, CBDCs e criptomoedas",
+    "source": "Livecoins",
+    "url": "https://livecoins.com.br/receita-da-argentina-adota-novo-padrao-da-ocde-com-foco-em-dinheiro-eletronico-cbdcs-e-criptomoedas/",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "19:00",
+    "summary": "Da conectividade à inteligência: Wi-Fi abraça a IA",
+    "source": "Canaltech",
+    "url": "https://canaltech.com.br/inteligencia-artificial/da-conectividade-a-inteligencia-wi-fi-abraca-a-ia/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "18:09",
+    "summary": "China estuda banir produção e reparo de rigs de mineração de bitcoin e criptomoedas",
+    "source": "Livecoins",
+    "url": "https://livecoins.com.br/china-estuda-banir-producao-e-reparo-de-rigs-de-mineracao-de-bitcoin-e-criptomoedas/",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "17:03",
+    "summary": "Claude vai lembrar informações de login; entenda possíveis riscos",
+    "source": "Canaltech",
+    "url": "https://canaltech.com.br/inteligencia-artificial/claude-vai-lembrar-informacoes-de-login-entenda-possiveis-riscos/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "17:00",
+    "summary": "Cubo Itaú abre chamada para mapear deep techs voltadas à descarbonização industrial",
+    "source": "Startups.com.br",
+    "url": "https://startups.com.br/coluna/cubo-itau-abre-chamada-para-mapear-deep-techs-voltadas-a-descarbonizacao-industrial/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "16:23",
+    "summary": "As técnicas deste astrofísico podem revelar as primeiras estrelas do universo",
+    "source": "MIT Technology Review Brasil",
+    "url": "https://mittechreview.com.br/seiji-fujimoto-primeiras-estrelas-universo/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "16:00",
+    "summary": "As seis piores tecnologias de 2026",
+    "source": "MIT Technology Review Brasil",
+    "url": "https://mittechreview.com.br/as-seis-piores-tecnologias-de-2026/",
+    "category": "innovation"
+  },
+  {
     "date": "2026-12-23",
     "time": "15:31",
     "summary": "Ataque hacker contra hospital afeta sessões de radioterapia no interior de SP",
     "source": "Canaltech",
     "url": "https://canaltech.com.br/seguranca/ataque-hacker-contra-hospital-afeta-sessoes-de-radioterapia-no-interior-de-sp/",
     "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "15:00",
+    "summary": "Rank muda estratégia e mira R$ 100M em receita até 2029",
+    "source": "Startups.com.br",
+    "url": "https://startups.com.br/negocios/martech/rank-muda-estrategia-e-mira-r-100m-em-receita-ate-2029/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "14:00",
+    "summary": "O que é o Google Antigravity? Saiba o que a plataforma de agentes de IA consegue fazer",
+    "source": "Canaltech",
+    "url": "https://canaltech.com.br/inteligencia-artificial/o-que-e-o-google-antigravity-saiba-o-que-a-plataforma-de-agentes-de-ia-consegue-fazer/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "13:45",
+    "summary": "Consignado deve ganhar fôlego em 2027, prevê CEO da iCred",
+    "source": "Finsiders Brasil",
+    "url": "https://finsidersbrasil.com.br/credito-digital/consignado-deve-ganhar-folego-em-2027-preve-ceo-da-icred/",
+    "category": "fintech"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "13:39",
+    "summary": "PF indicia 15 pessoas na Operação Iznop dias após STJ soltar fundador da OnilX",
+    "source": "Livecoins",
+    "url": "https://livecoins.com.br/pf-indicia-15-pessoas-na-operacao-iznop-dias-apos-stj-soltar-fundador-da-onilx/",
+    "category": "crypto"
   },
   {
     "date": "2026-12-23",

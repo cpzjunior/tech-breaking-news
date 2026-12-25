@@ -25,6 +25,14 @@
   },
   {
     "date": "2026-12-25",
+    "time": "10:31",
+    "summary": "Coinbase confirms exploit on Christmas, says user funds safe",
+    "source": "Cointelegraph",
+    "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-25",
     "time": "10:15",
     "summary": "5 ways Apple's accessibility features have updated with iOS 27",
     "source": "Engadget",
@@ -41,6 +49,22 @@
   },
   {
     "date": "2026-12-25",
+    "time": "09:00",
+    "summary": "Jensen Huang and the dark side of the founder myth",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-25",
+    "time": "08:02",
+    "summary": "X's free users can now post long-form articles",
+    "source": "Engadget",
+    "url": "https://www.engadget.com/2356544/x-free-users-long-form-articles/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-25",
     "time": "07:01",
     "summary": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
     "source": "The Hacker News",
@@ -49,11 +73,27 @@
   },
   {
     "date": "2026-12-25",
+    "time": "07:00",
+    "summary": "Tiny trackers are unlocking the lives of insects",
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-25",
     "time": "06:15",
     "summary": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
     "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-25",
+    "time": "06:00",
+    "summary": "’Twas the Night Before Christmas at PYMNTS",
+    "source": "PYMNTS",
+    "url": "https://www.pymnts.com/opinion/2026/twas-the-night-before-christmas-pymnts/",
+    "category": "fintech"
   },
   {
     "date": "2026-12-25",
@@ -78,6 +118,14 @@
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
     "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "23:01",
+    "summary": "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
+    "category": "crypto"
   },
   {
     "date": "2026-12-24",
@@ -112,6 +160,182 @@
   },
   {
     "date": "2026-12-24",
+    "time": "19:32",
+    "summary": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "17:01",
+    "summary": "The year in data: 5 charts that show how crypto changed in 2026",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "15:01",
+    "summary": "The Best AI Large Language Models of 2026",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/385403/best-ai-large-language-models-2026",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "15:00",
+    "summary": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "14:01",
+    "summary": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "14:00",
+    "summary": "One Token Is a Third of Tokenized Commodities",
+    "source": "The Block",
+    "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "13:02",
+    "summary": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "13:01",
+    "summary": "Why tech made us feel insane this year",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "13:01",
+    "summary": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "12:00",
+    "summary": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+    "source": "The Record",
+    "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "12:00",
+    "summary": "Popular to-do app Things now works with ChatGPT and Claude",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "11:30",
+    "summary": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
+    "source": "Dark Reading",
+    "url": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "11:06",
+    "summary": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "11:01",
+    "summary": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "11:01",
+    "summary": "Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "11:00",
+    "summary": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+    "source": "Dark Reading",
+    "url": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "11:00",
+    "summary": "Humanoid Robots Take a Step Back From Legs",
+    "source": "IEEE Spectrum",
+    "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "10:08",
+    "summary": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "09:34",
+    "summary": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "09:25",
+    "summary": "Three Movable Type Vulnerabilities Exploited in Attacks",
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "09:19",
+    "summary": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "09:00",
+    "summary": "The night sky is not your server farm",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-24",
     "time": "08:55",
     "summary": "Microsoft warns of an unpatched SMB flaw that defeats signing in Windows 11 and Windows Server.",
     "source": "The Hacker News",
@@ -127,11 +351,275 @@
     "category": "cybersecurity"
   },
   {
+    "date": "2026-12-24",
+    "time": "07:50",
+    "summary": "OpenAI resumes testing model that wrote poetry and held a wedding",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "07:00",
+    "summary": "AI is giving people an extreme case of future shock",
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "06:30",
+    "summary": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
+    "source": "The Record",
+    "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "05:59",
+    "summary": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "05:25",
+    "summary": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "03:29",
+    "summary": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+    "category": "cybersecurity"
+  },
+  {
     "date": "2026-12-23",
     "time": "20:55",
     "summary": "Lucid's factory builds luxury EVs and Uber robotaxis side by side.",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "20:31",
+    "summary": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "19:51",
+    "summary": "F5 Bets Agent Intent Will Become a Critical Security Control",
+    "source": "Dark Reading",
+    "url": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "19:19",
+    "summary": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "18:25",
+    "summary": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+    "source": "The Record",
+    "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "18:12",
+    "summary": "Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "18:01",
+    "summary": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "17:01",
+    "summary": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "17:00",
+    "summary": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+    "source": "The Record",
+    "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "17:00",
+    "summary": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+    "source": "Dark Reading",
+    "url": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "16:31",
+    "summary": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "15:51",
+    "summary": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "15:49",
+    "summary": "Healthcare Gets New AI-Focused Playbooks",
+    "source": "Dark Reading",
+    "url": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "15:30",
+    "summary": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "15:12",
+    "summary": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "14:27",
+    "summary": "Bitcoin’s Attention Vacuum",
+    "source": "The Block",
+    "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "14:22",
+    "summary": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "14:15",
+    "summary": "Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t Invalidate Digital Assets",
+    "source": "Bitcoin Magazine",
+    "url": "https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "14:05",
+    "summary": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+    "source": "Dark Reading",
+    "url": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "14:00",
+    "summary": "See the data behind our investigation of deaths at the border",
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "14:00",
+    "summary": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "14:00",
+    "summary": "The problem with crop-based jet fuel",
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "13:38",
+    "summary": "House Leaders Urge Financial Institutions to Transition to Post-Quantum Cryptography ‘Immediately’",
+    "source": "Bitcoin Magazine",
+    "url": "https://bitcoinmagazine.com/news/house-leaders-urge-financial-institutions",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "13:30",
+    "summary": "Fidelity becomes latest UK investment platform to report data breach",
+    "source": "The Record",
+    "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "13:25",
+    "summary": "MoneyGram fined over cyberattack",
+    "source": "Payments Dive",
+    "url": "https://www.paymentsdive.com/news/moneygram-fined-over-cyberattack/886737/",
+    "category": "fintech"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "13:07",
+    "summary": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "13:01",
+    "summary": "US AI regulations, from principles to (a lack of) actions",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "13:00",
+    "summary": "China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs",
+    "source": "Bitcoin Magazine",
+    "url": "https://bitcoinmagazine.com/news/china-proposes-wider-crypto-mining",
+    "category": "crypto"
   },
   {
     "date": "2026-12-23",
