@@ -20,7 +20,7 @@ Cada região tem as suas fontes e as suas notícias. Nada é traduzido: as manch
 
 ## Como as notícias são atualizadas
 
-A cada 2 horas, o workflow [Update news](.github/workflows/update-news.yml) roda o [`scripts/fetch-news.js`](scripts/fetch-news.js). Para cada região, o script lê os feeds RSS das fontes e adiciona ao arquivo da região as notícias mais novas que a mais recente já listada. Ele ignora links já listados, conteúdo patrocinado, eventos e webinars, e notícias com data no futuro. Um feed que falhar é ignorado e os outros seguem.
+A cada 4 horas, o workflow [Update news](.github/workflows/update-news.yml) roda o [`scripts/fetch-news.js`](scripts/fetch-news.js). Para cada região, o script lê os feeds RSS das fontes e adiciona ao arquivo da região as notícias mais novas que a mais recente já listada. Ele ignora links já listados, conteúdo patrocinado, eventos e webinars, e notícias com data no futuro. Um feed que falhar é ignorado e os outros seguem.
 
 | Região | Fontes |
 |---|---|

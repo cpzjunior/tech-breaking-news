@@ -20,7 +20,7 @@ Each region has its own sources and its own news. Nothing is translated: the hea
 
 ## How the news is updated
 
-Every 2 hours, the [Update news](.github/workflows/update-news.yml) workflow runs [`scripts/fetch-news.js`](scripts/fetch-news.js). For each region, the script reads the RSS feeds of its sources and adds to the region's file the items newer than the newest one already listed. It skips links already listed, sponsored items, events and webinars, and items dated in the future. A feed that fails is skipped and the others go on.
+Every 4 hours, the [Update news](.github/workflows/update-news.yml) workflow runs [`scripts/fetch-news.js`](scripts/fetch-news.js). For each region, the script reads the RSS feeds of its sources and adds to the region's file the items newer than the newest one already listed. It skips links already listed, sponsored items, events and webinars, and items dated in the future. A feed that fails is skipped and the others go on.
 
 | Region | Sources |
 |---|---|
