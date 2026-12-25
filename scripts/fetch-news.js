@@ -20,6 +20,11 @@ const MODELS_URL = 'https://models.github.ai/inference/chat/completions';
 const MODEL = 'openai/gpt-4.1-mini';
 const BATCH = 20;
 const SPONSORED = /\b(sponsored|sponsor content|partner content|promoted|advertorial|paid post)\b/i;
+// Events, webinars and similar promotions, by a "[VIRTUAL EVENT]"-style tag in the title or their URL path.
+const PROMO_TITLE = /^\s*\[(virtual event|event|webinar|webcast|podcast|sponsored|partner|ad|promo)[^\]]*\]/i;
+const PROMO_PATH = /\/(events?|webinars?|webcasts?|sponsored|partner-content)\//i;
+const FUTURE_SLACK = 15 * 60_000;
+const RETRY_HOURS = 48;
 
 const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
 
@@ -95,13 +100,14 @@ export function localDateTime(ms, timeZone = TIME_ZONE) {
 export const sortKey = (item) => `${item.date} ${item.time}`;
 
 /** Turns feed items into news entries, keeping only valid ones newer than `after`. */
-export function toEntries(items, source, { after = '', known = new Set() } = {}) {
+export function toEntries(items, source, { after = '', known = new Set(), now = Date.now() } = {}) {
   const out = [];
   for (const it of items) {
     const ms = Date.parse(it.published);
     const url = normalizeUrl(it.url);
-    if (!it.title || !url || Number.isNaN(ms)) continue;
+    if (!it.title || !url || Number.isNaN(ms) || ms > now + FUTURE_SLACK) continue;
     if (SPONSORED.test(it.title) || it.categories.some((c) => SPONSORED.test(c))) continue;
+    if (PROMO_TITLE.test(it.title) || PROMO_PATH.test(new URL(url).pathname)) continue;
     if (known.has(url)) continue;
     const { date, time } = localDateTime(ms);
     const entry = { date, time, summary: it.title, summary_pt: it.title, source, url };
@@ -136,7 +142,12 @@ export function validTranslations(originals, translations) {
 async function translateBatch(titles, token) {
   const res = await fetch(MODELS_URL, {
     method: 'POST',
-    headers: { authorization: `Bearer ${token}`, 'content-type': 'application/json', accept: 'application/json' },
+    headers: {
+      authorization: `Bearer ${token}`,
+      'content-type': 'application/json',
+      accept: 'application/vnd.github+json',
+      'x-github-api-version': '2022-11-28',
+    },
     signal: AbortSignal.timeout(60_000),
     body: JSON.stringify({
       model: MODEL,
@@ -151,9 +162,16 @@ async function translateBatch(titles, token) {
       ],
     }),
   });
-  if (!res.ok) throw new Error(`HTTP ${res.status} ${(await res.text()).slice(0, 200)}`);
-  const body = await res.json();
-  const parsed = JSON.parse(body.choices?.[0]?.message?.content ?? '{}');
+  const text = await res.text();
+  const where = `HTTP ${res.status} ${res.headers.get('content-type') ?? ''}`;
+  if (!res.ok) throw new Error(`${where}: ${text.slice(0, 200)}`);
+  let parsed;
+  try {
+    const content = JSON.parse(text).choices?.[0]?.message?.content ?? '';
+    parsed = JSON.parse(content.replace(/^\s*```(?:json)?\s*|\s*```\s*$/g, ''));
+  } catch {
+    throw new Error(`${where}: unreadable answer: ${text.slice(0, 200).replace(/\s+/g, ' ')}`);
+  }
   const list = parsed.translations?.map((t) => (typeof t === 'string' ? t.replace(/\s+/g, ' ').trim() : t));
   if (!validTranslations(titles, list)) throw new Error('answer did not match the headlines');
   return list;
@@ -182,9 +200,16 @@ export async function translate(entries, token, translator = translateBatch) {
   return { translated, failed };
 }
 
+/** Entries of the last RETRY_HOURS that a failed translation left in English. */
+export function untranslated(entries, now = Date.now()) {
+  const since = localDateTime(now - RETRY_HOURS * 3_600_000);
+  return entries.filter((e) => e.summary_pt === e.summary && sortKey(e) >= sortKey(since));
+}
+
 async function main() {
   const existing = JSON.parse(readFileSync(NEWS_FILE, 'utf8'));
-  const after = existing.reduce((max, e) => (sortKey(e) > max ? sortKey(e) : max), '');
+  const nowKey = sortKey(localDateTime(Date.now()));
+  const after = existing.reduce((max, e) => (sortKey(e) > max && sortKey(e) <= nowKey ? sortKey(e) : max), '');
   const known = new Set(existing.map((e) => normalizeUrl(e.url)));
   const added = [];
   for (const { name, feed } of SOURCES) {
@@ -196,11 +221,13 @@ async function main() {
       console.warn(`${name}: skipped (${err.message})`);
     }
   }
-  if (!added.length) {
+  const retry = untranslated(existing);
+  if (!added.length && !retry.length) {
     console.log(`nothing newer than ${after}`);
     return;
   }
-  const { translated, failed } = await translate(added, process.env.GITHUB_TOKEN);
+  if (retry.length) console.log(`translation: retrying ${retry.length} items still in English`);
+  const { translated, failed } = await translate([...added, ...retry], process.env.GITHUB_TOKEN);
   console.log(`translation: ${translated} translated, ${failed} kept in English`);
   writeFileSync(NEWS_FILE, `${JSON.stringify(merge(existing, added), null, 2)}\n`);
   console.log(`added ${added.length} items`);
