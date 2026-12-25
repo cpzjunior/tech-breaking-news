@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '7 */4 * * *'
   workflow_dispatch:
+    inputs:
+      hours:
+        description: 'How many hours back to look (24 by default)'
+        required: false
+        default: '24'
 
 permissions:
   contents: write
@@ -24,6 +29,8 @@ jobs:
           node-version: 22
 
       - name: Read the feeds
+        env:
+          NEWS_WINDOW_HOURS: ${{ inputs.hours || '24' }}
         run: node scripts/fetch-news.js
 
       - name: Test

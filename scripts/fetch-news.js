@@ -15,6 +15,9 @@ const SPONSORED = /(?<![\p{L}\d])(sponsored|sponsor content|partner content|prom
 const PROMO_TITLE = /^\s*\[(virtual event|event|webinar|webcast|podcast|sponsored|partner|ad|promo|evento|patrocinado|publieditorial)[^\]]*\]/i;
 const PROMO_PATH = /\/(events?|webinars?|webcasts?|sponsored|partner-content|eventos?|patrocinados?|publieditorial|branded-content)\//i;
 const FUTURE_SLACK = 15 * 60_000;
+// How far back each run looks: items published in this window whose link is not listed
+// yet are added. NEWS_WINDOW_HOURS changes it for one run, like 48 to fill in two days.
+export const WINDOW_HOURS = 24;
 
 const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
 
@@ -97,17 +100,18 @@ export function inSections(url, sections) {
 }
 
 /**
- * Turns feed items into news entries, keeping only valid ones newer than `after`.
+ * Turns feed items into news entries, keeping only valid ones published after `since`
+ * (a time in milliseconds) whose link is not in `known`.
  * - category: added to each entry
  * - max: keep at most this many, the newest
  */
-export function toEntries(items, source, { after = '', known = new Set(), now = Date.now(), sections, category, max } = {}) {
+export function toEntries(items, source, { since = 0, known = new Set(), now = Date.now(), sections, category, max } = {}) {
   const out = [];
   const seen = new Set();
   for (const it of items) {
     const ms = Date.parse(it.published);
     const url = normalizeUrl(it.url);
-    if (!it.title || !url || Number.isNaN(ms) || ms > now + FUTURE_SLACK) continue;
+    if (!it.title || !url || Number.isNaN(ms) || ms > now + FUTURE_SLACK || ms <= since) continue;
     if (SPONSORED.test(it.title) || it.categories.some((c) => SPONSORED.test(c))) continue;
     if (PROMO_TITLE.test(it.title) || PROMO_PATH.test(new URL(url).pathname)) continue;
     if (!inSections(url, sections)) continue;
@@ -115,7 +119,6 @@ export function toEntries(items, source, { after = '', known = new Set(), now = 
     const { date, time } = localDateTime(ms);
     const entry = { date, time, summary: it.title, source, url };
     if (category) entry.category = category;
-    if (sortKey(entry) <= after) continue;
     seen.add(url);
     out.push(entry);
   }
@@ -142,17 +145,15 @@ async function fetchFeed(url) {
 
 const readNews = (id) => (existsSync(newsFile(id)) ? JSON.parse(readFileSync(newsFile(id), 'utf8')) : []);
 
-async function updateRegion(region, getFeed) {
+async function updateRegion(region, getFeed, since) {
   const existing = readNews(region.id);
-  const nowKey = sortKey(localDateTime(Date.now()));
-  const after = existing.reduce((max, e) => (sortKey(e) > max && sortKey(e) <= nowKey ? sortKey(e) : max), '');
   const known = new Set(existing.map((e) => normalizeUrl(e.url)));
   const added = [];
   for (const category of region.categories) {
     for (const { name, feed, sections, max } of category.sources) {
       const label = `[${region.id}/${category.id}] ${name}`;
       try {
-        const entries = toEntries(parseFeed(await getFeed(feed)), name, { after, known, sections, max, category: category.id });
+        const entries = toEntries(parseFeed(await getFeed(feed)), name, { since, known, sections, max, category: category.id });
         console.log(`${label}: ${entries.length} new`);
         added.push(...entries);
       } catch (err) {
@@ -161,7 +162,7 @@ async function updateRegion(region, getFeed) {
     }
   }
   if (!added.length) {
-    console.log(`[${region.id}] nothing newer than ${after || 'the start'}`);
+    console.log(`[${region.id}] nothing new since ${new Date(since).toISOString()}`);
     return;
   }
   writeFileSync(newsFile(region.id), `${JSON.stringify(merge(existing, added), null, 2)}\n`);
@@ -178,8 +179,11 @@ export function feedCache(fetcher = fetchFeed) {
 }
 
 async function main() {
+  const hours = Number(process.env.NEWS_WINDOW_HOURS) || WINDOW_HOURS;
+  const since = Date.now() - hours * 3_600_000;
+  console.log(`Looking at the last ${hours} hours`);
   const getFeed = feedCache();
-  for (const region of REGIONS) await updateRegion(region, getFeed);
+  for (const region of REGIONS) await updateRegion(region, getFeed, since);
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
