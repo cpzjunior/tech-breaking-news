@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { parseFeed, toEntries, merge, localDateTime, normalizeUrl, inSections } from '../scripts/fetch-news.js';
+import { parseFeed, toEntries, merge, localDateTime, normalizeUrl, inSections, feedCache } from '../scripts/fetch-news.js';
 
 const rss = readFileSync(new URL('./fixtures/sample-rss.xml', import.meta.url), 'utf8');
 const atom = readFileSync(new URL('./fixtures/sample-atom.xml', import.meta.url), 'utf8');
@@ -110,4 +110,46 @@ test('skips sponsored titles in Portuguese', () => {
     { title: 'Ataque hacker afeta hospital', url: 'https://a.com.br/h', published: '2026-12-25T15:00:00Z', categories: ['Segurança'] },
   ];
   assert.deepEqual(toEntries(items, 'X', { after: AFTER, now: NOW }).map((e) => e.url), ['https://a.com.br/h']);
+});
+
+test('adds the category of the feed', () => {
+  const [entry] = toEntries(parseFeed(rss), 'Sample', { after: AFTER, now: NOW, category: 'ai' });
+  assert.equal(entry.category, 'ai');
+});
+
+test('max keeps only the newest items, and the rest stay free for other feeds', () => {
+  const items = [
+    { title: 'Older', url: 'https://a.com/1', published: '2026-12-25T13:00:00Z', categories: [] },
+    { title: 'Newest', url: 'https://a.com/2', published: '2026-12-25T15:00:00Z', categories: [] },
+    { title: 'Middle', url: 'https://a.com/3', published: '2026-12-25T14:00:00Z', categories: [] },
+  ];
+  const known = new Set();
+  assert.deepEqual(toEntries(items, 'X', { after: AFTER, now: NOW, known, max: 1 }).map((e) => e.summary), ['Newest']);
+  assert.deepEqual([...known], ['https://a.com/2']);
+  assert.deepEqual(toEntries(items, 'X', { after: AFTER, now: NOW }).map((e) => e.summary), ['Newest', 'Middle', 'Older']);
+});
+
+test('a link already taken by an earlier category is not repeated', () => {
+  const known = new Set();
+  const first = toEntries(parseFeed(rss), 'Sample', { after: AFTER, now: NOW, known, category: 'cybersecurity' });
+  const second = toEntries(parseFeed(rss), 'Sample', { after: AFTER, now: NOW, known, category: 'ai' });
+  assert.equal(first.length, 1);
+  assert.equal(second.length, 0);
+});
+
+test('skips branded content by its path', () => {
+  const items = [
+    { title: 'Startup X lança app', url: 'https://startups.com.br/branded-content/x/', published: '2026-12-25T15:00:00Z', categories: [] },
+    { title: 'Startup Y capta R$ 10 milhões', url: 'https://startups.com.br/negocios/y/', published: '2026-12-25T15:00:00Z', categories: [] },
+  ];
+  assert.deepEqual(toEntries(items, 'X', { after: AFTER, now: NOW }).map((e) => e.url), ['https://startups.com.br/negocios/y/']);
+});
+
+test('downloads each feed address once', async () => {
+  const calls = [];
+  const getFeed = feedCache(async (url) => { calls.push(url); return `<rss>${url}</rss>`; });
+  assert.equal(await getFeed('https://a.com/rss'), '<rss>https://a.com/rss</rss>');
+  await getFeed('https://a.com/rss');
+  await getFeed('https://b.com/rss');
+  assert.deepEqual(calls, ['https://a.com/rss', 'https://b.com/rss']);
 });

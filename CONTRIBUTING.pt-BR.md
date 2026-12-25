@@ -19,13 +19,13 @@ Para mudanças maiores no site, abra uma Issue antes de começar.
 
 ## Diretrizes
 
-- **Sugerir uma fonte:** abra uma Issue com o link do feed RSS e a região em que ela se encaixa. As fontes de cada região ficam no [`src/regions.js`](src/regions.js).
+- **Sugerir uma fonte:** abra uma Issue com o link do feed RSS e a região e a categoria em que ela se encaixa. As fontes de cada categoria ficam no [`src/regions.js`](src/regions.js).
 - **Sugerir uma região:** abra uma Issue com as fontes que você tem em mente. [Adicionar uma região](README.pt-BR.md#adicionar-uma-região) mostra os passos.
 - **Corrigir uma notícia:** abra uma Issue ou um Pull Request que altere a notícia no arquivo da região, em [`src/data/news/`](src/data/news/), e explique o que estava errado, com o link que mostra isso.
 - Cada notícia tem uma linha em `summary`, no idioma da fonte. O workflow usa a manchete do feed da fonte, sem tradução.
 - Mantenha a lista da mais recente para a mais antiga, no horário de Brasília, e não adicione um link ou um assunto que já esteja lá.
 - Atualize a documentação nos dois idiomas, `README.md` e `README.pt-BR.md`, `CONTRIBUTING.md` e `CONTRIBUTING.pt-BR.md`. Se você não fala algum deles, avise no Pull Request.
-- A página não tem JavaScript e não carrega nada de outros sites. Não afrouxe a Content Security Policy.
+- A página não carrega nada de outros sites, e o único JavaScript é o filtro de categorias em `public/filter.js`, sem o qual a página funciona. Não afrouxe a Content Security Policy.
 - Evite novas dependências. Se uma for essencial, explique o motivo antes, em uma Issue.
 
 Execute os testes e o build antes de enviar:

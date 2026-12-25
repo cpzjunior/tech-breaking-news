@@ -4,63 +4,72 @@
     "time": "09:33",
     "summary": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
     "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/"
+    "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-25",
     "time": "07:01",
     "summary": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+    "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-25",
     "time": "06:15",
     "summary": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
+    "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-25",
     "time": "03:53",
     "summary": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+    "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-25",
     "time": "03:09",
     "summary": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+    "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-25",
     "time": "02:46",
     "summary": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+    "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-24",
     "time": "20:55",
     "summary": "Hackers plant card-skimming loaders on 300+ payment pages, including tax and Social Security portals, in a campaign Guardio Labs calls PartyLine.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
+    "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-24",
     "time": "20:55",
     "summary": "Researchers uncover 40+ Hugging Face repositories used to test attacks on AI infrastructure.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
+    "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-24",
     "time": "20:55",
     "summary": "Attackers exploit 3 critical Trellix HX flaws, including a CVSS 10.0 command execution bug.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+    "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-24",
@@ -74,14 +83,16 @@
     "time": "08:55",
     "summary": "Microsoft warns of an unpatched SMB flaw that defeats signing in Windows 11 and Windows Server.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+    "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-24",
     "time": "08:55",
     "summary": "Attackers exploit two Quantum CatDV zero-days to create admin accounts and write files; CISA added four flaws to KEV.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-23",
@@ -95,84 +106,96 @@
     "time": "10:00",
     "summary": "A DNSSEC validation flaw let BIND, Knot Resolver and PowerDNS Recursor return forged answers marked as authenticated.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html"
+    "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-23",
     "time": "09:50",
     "summary": "The Linux kernel project published 548 CVEs in one day, including a 14-year-old TUN driver flaw that lets local users read kernel memory.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html"
+    "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-23",
     "time": "09:40",
     "summary": "Redis confirmed that credentials exposed in its development-systems breach were used for unauthorized access, which it has since restricted.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
+    "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-23",
     "time": "09:30",
     "summary": "Nine news sites, including Khaleej Times, were found serving the DarkSword iOS exploit chain to steal iPhone passwords, messages and crypto wallets.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
+    "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-23",
     "time": "09:20",
     "summary": "An attacker regained access to Scylla Cloud using credentials removed from ScyllaDB's Jenkins server that still worked.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
+    "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-23",
     "time": "09:10",
     "summary": "WhatsApp began rolling out hybrid post-quantum encryption for one-on-one chats on mobile and web.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html"
+    "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-23",
     "time": "09:00",
     "summary": "The Ivanti attackers added their own app secrets in Microsoft tenants, so replacing the stolen credentials alone may not cut off access.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
+    "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-23",
     "time": "08:55",
     "summary": "Anthropic says maintainers patched 21,337 flaws found by its AI OSS Scanner since October.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
+    "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-23",
     "time": "08:55",
     "summary": "New WA Sync malware steals WhatsApp Web sessions, browser cookies and saved passwords in APAC business campaign.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html"
+    "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-23",
     "time": "08:55",
     "summary": "Critical MongoDB Ops Manager flaw (CVE-2026-155101) lets unauthenticated attackers reset admin passwords.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+    "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-23",
     "time": "08:55",
     "summary": "Grafana patches a critical SQL Expressions flaw (CVE-2026-142621) that could let Viewers execute code.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
+    "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-23",
     "time": "08:55",
     "summary": "Attacker used an AI pentest tool to hijack five gaming and software download sites and spread Windows malware.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
+    "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-23",
@@ -235,63 +258,72 @@
     "time": "04:40",
     "summary": "W3C reset all account passwords after an attacker used a flaw in the Nu HTML Checker to copy stored password hashes.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+    "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-22",
     "time": "04:30",
     "summary": "A new adversary-in-the-middle phishing kit called Demon Cookies takes over Microsoft 365 accounts even when MFA is enabled.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
+    "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-22",
     "time": "04:20",
     "summary": "A malicious PyMilvus 3.0.6 package, live for about 30 minutes, shipped a credential stealer through the project's release pipeline.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
+    "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-22",
     "time": "04:10",
     "summary": "Anthropic and OpenAI released new models with stronger offensive cyber capabilities; Anthropic applied classifiers meant to block exploit writing.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"
+    "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-22",
     "time": "04:00",
     "summary": "OpenWrt 25.12.7 fixes a 13-year-old critical uhttpd flaw that allows root command execution without login.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
+    "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-22",
     "time": "03:50",
     "summary": "The US Justice Department unsealed an indictment of two alleged ShinyHunters members over hacks of more than 60 companies.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html"
+    "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-22",
     "time": "03:40",
     "summary": "Apple fixed a MobileBackup flaw that could allow code execution via a malicious SQLite database, possibly used in highly targeted attacks.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+    "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-22",
     "time": "03:30",
     "summary": "Microsoft tied misuse of Ivanti-related application credentials in Entra ID to an AI-assisted campaign it tracks as Storm-3429.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
+    "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-22",
     "time": "03:20",
     "summary": "ClickDimensions took its marketing platform offline while investigating misuse of customer application secrets across 18 tenants, and told customers to remove or change credentials.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
+    "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-21",
@@ -319,63 +351,72 @@
     "time": "13:40",
     "summary": "Ivanti suspended its hosted ITSM product after attackers took integration credentials and used them to sign in to some customers' Microsoft 365 accounts.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+    "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-21",
     "time": "13:30",
     "summary": "Dutch prosecutors say a suspected ShinyHunters hacker tried to hire killings of a Google threat researcher and a former group member; the suspect denies it.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html"
+    "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-21",
     "time": "13:20",
     "summary": "A researcher chained a path traversal bug in how Google Messages saves RCS attachments with other weaknesses for zero-click code execution; Google has since changed the app.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html"
+    "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-21",
     "time": "13:10",
     "summary": "Kaspersky links a group to Silver Fox with medium confidence, now targeting Belarus with ValleyRAT via Telegram phishing and fake installers.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html"
+    "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-21",
     "time": "12:50",
     "summary": "The FBI says North Korea-linked TraderTraitor used a fake blockchain firm, CITA Lab, to lure crypto DevOps staff into malware-laden interviews, tied to the $6.3 billion Binance heist.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html"
+    "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-21",
     "time": "12:40",
     "summary": "Attacker-made pull requests that were never merged still ran malicious code in the CI builds of several open-source projects, including Gemini CLI.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
+    "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-21",
     "time": "12:30",
     "summary": "Nearly 5,000 fake coding-agent skills with inflated install counts flood skills.sh rankings to spread a Windows infostealer.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+    "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-21",
     "time": "12:20",
     "summary": "A fake investment platform called AuroraEx spreads GhostBroker on Android and DarkSwordBroker on iPhone, targeting over 150 crypto wallet apps.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html"
+    "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-21",
     "time": "12:10",
     "summary": "Weekly recap: a WeChat zero-click exploit, a Microsoft 365 flaw that let attackers spoof many brands, and a Redis compromise.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+    "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-20",
@@ -431,21 +472,24 @@
     "time": "09:50",
     "summary": "Five fake Meta Muse apps passed Apple's App Store review and hijacked Facebook accounts despite two-factor authentication; they have been removed.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
+    "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-19",
     "time": "09:50",
     "summary": "CISA flags two exploited privilege escalation flaws in the Acronis Backup plugin for cPanel and WHM on Linux hosting servers.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-19",
     "time": "09:50",
     "summary": "Google Project Zero shows a critical Linux kernel TCP flaw can be triggered over a plain IPv4 connection, even with Multipath TCP off; a fix exists since October.",
     "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
+    "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-19",
@@ -536,14 +580,16 @@
     "time": "08:04",
     "summary": "Drupal warns a JSON:API zero-day found by Anthropic's scanner is exploited in the wild to read non-public data; patches are out for Drupal 10, 11 and 12.",
     "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/"
+    "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-18",
     "time": "06:12",
     "summary": "Barracuda discloses a critical unauthenticated command injection flaw in Email Security Gateway, exploited as a zero-day for root access; the third since November.",
     "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
+    "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+    "category": "cybersecurity"
   },
   {
     "date": "2026-12-18",

@@ -1,7 +1,7 @@
 ---
 // One route builds the page of every region in src/regions.js: World at the root.
 import Base from '../layouts/Base.astro';
-import { REGIONS, T, routePath } from '../i18n.js';
+import { REGIONS, T, routePath, withBase } from '../i18n.js';
 
 const files = import.meta.glob('../data/news/*.json', { eager: true, import: 'default' });
 
@@ -22,20 +22,32 @@ for (const item of news) {
 const days = [...byDate.entries()]
   .sort(([a], [b]) => b.localeCompare(a))
   .map(([date, items]) => [date, items.toSorted((a, b) => b.time.localeCompare(a.time))]);
+
+// One filter button per category that has news. The buttons start hidden and
+// public/filter.js shows them: without JavaScript the page lists everything.
+const present = new Set(news.map((item) => item.category));
+const filters = region.categories.filter((c) => present.has(c.id));
 ---
 
 <Base region={region} title={region.name} description={region.intro}>
   <h1>{region.name}</h1>
   <p class="muted">{region.intro} {t.timeNote}</p>
 
+  {filters.length > 0 && (
+    <nav class="filters" aria-label={t.categories} hidden>
+      <a class="filter" href="#all" data-filter="all">{t.all}</a>
+      {filters.map((c) => <a class="filter" href={`#${c.id}`} data-filter={c.id}>{c.label}</a>)}
+    </nav>
+  )}
+
   {days.length === 0 && <p class="muted">{t.empty}</p>}
 
   {days.map(([date, items]) => (
-    <section>
+    <section class="day">
       <h2><time datetime={date}>{date}</time></h2>
       <ul>
         {items.map((item) => (
-          <li>
+          <li data-category={item.category ?? ''}>
             <time class="time" datetime={`${item.date}T${item.time}-03:00`}>{item.time}</time>
             {' - '}{item.summary}{' '}
             <span class="source">{t.source} <a href={item.url} target="_blank" rel="noopener noreferrer">{item.source}</a></span>
@@ -44,9 +56,20 @@ const days = [...byDate.entries()]
       </ul>
     </section>
   ))}
+  {filters.length > 0 && <script is:inline src={withBase('filter.js')} defer></script>}
 </Base>
 
 <style>
+  .filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1.5rem 0 0; font-size: 0.9rem; }
+  .filter {
+    padding: 0.25rem 0.8rem;
+    border: 1px solid var(--faint);
+    border-radius: 999px;
+    color: var(--fg);
+  }
+  .filter:hover { border-color: var(--accent); text-decoration: none; }
+  .filter[aria-current] { background: var(--accent); border-color: var(--accent); color: var(--bg); font-weight: 600; }
+  [hidden] { display: none !important; }
   section { margin-top: 2rem; }
   h2 { font-size: 1.2rem; font-weight: 650; margin: 0 0 0.5rem; padding-bottom: 0.25rem; border-bottom: 1px solid var(--faint); }
   ul { list-style: none; margin: 0; padding: 0; }

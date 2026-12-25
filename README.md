@@ -3,16 +3,16 @@
 
 # tech-breaking-news
 
-Tech breaking news digest focused on cybersecurity and data breaches, in regions. One-line summaries, newest first, linked to the original source.
+Tech breaking news digest in categories: cybersecurity, AI, innovation, crypto and fintech, in regions. One-line summaries, newest first, linked to the original source.
 
 - **World**, in English, from international sources: [cpzjunior.github.io/tech-breaking-news](https://cpzjunior.github.io/tech-breaking-news/).
 - **Brasil**, in Portuguese, from Brazilian sources: [cpzjunior.github.io/tech-breaking-news/pt-br](https://cpzjunior.github.io/tech-breaking-news/pt-br/).
 
-Each region has its own sources and its own news. Nothing is translated: the headlines come in the language the sources publish them. The buttons at the top of the page switch between regions.
+Each region has its own sources and its own news. Nothing is translated: the headlines come in the language the sources publish them. The buttons at the top of the page switch between regions, and the buttons above the list filter it by category.
 
 ## How it works
 
-- The regions, with their sources, are in [`src/regions.js`](src/regions.js).
+- The regions, with their categories and sources, are in [`src/regions.js`](src/regions.js).
 - The news of each region lives in `src/data/news/<region>.json`, like [`world.json`](src/data/news/world.json) and [`br.json`](src/data/news/br.json).
 - Each page groups items by date, newest first, and lists each day by time, newest first.
 - Times are Brasília time (UTC−3): the time the source published the item.
@@ -20,14 +20,19 @@ Each region has its own sources and its own news. Nothing is translated: the hea
 
 ## How the news is updated
 
-Every 4 hours, the [Update news](.github/workflows/update-news.yml) workflow runs [`scripts/fetch-news.js`](scripts/fetch-news.js). For each region, the script reads the RSS feeds of its sources and adds to the region's file the items newer than the newest one already listed. It skips links already listed, sponsored items, events and webinars, and items dated in the future. A feed that fails is skipped and the others go on.
+Every 4 hours, the [Update news](.github/workflows/update-news.yml) workflow runs [`scripts/fetch-news.js`](scripts/fetch-news.js). For each region, the script reads the RSS feeds of the sources of each category and adds to the region's file the items newer than the newest one already listed, with the category of the feed. It skips links already listed, sponsored items, events and webinars, and items dated in the future. A feed that fails is skipped and the others go on.
 
-| Region | Sources |
-|---|---|
-| World | The Hacker News, TechCrunch, Krebs on Security, SecurityWeek, The Record, Dark Reading, Help Net Security |
-| Brasil | Tecnoblog (Segurança e Privacidade), Olhar Digital and Canaltech (security sections only), Convergência Digital |
+| Category | World | Brasil |
+|---|---|---|
+| Cybersecurity (Segurança) | The Hacker News, SecurityWeek, The Record, Dark Reading | Tecnoblog, Olhar Digital, Canaltech |
+| AI (IA) | TechCrunch, MIT Technology Review, The Verge, Ars Technica | Tecnoblog, Olhar Digital, Canaltech |
+| Innovation (Inovação) | MIT Technology Review, IEEE Spectrum, TechCrunch Startups, Engadget | MIT Technology Review Brasil, Startups.com.br, Convergência Digital |
+| Crypto (Cripto) | Cointelegraph, Decrypt, The Block, Bitcoin Magazine | Cointelegraph Brasil, Livecoins |
+| Fintech | TechCrunch, Payments Dive, PYMNTS, Finextra | Finsiders Brasil |
 
-A source can list `sections`: then only links whose path has one of those segments are kept, like `seguranca` in `https://olhardigital.com.br/2026/12/25/seguranca/...`. This keeps the security news of general sites.
+The category of an item is the category of the feed it came from: there is no automatic classification. When the same link comes from two feeds, it stays in the first category of the list. Items listed before the categories existed have the category of their source when it is clear, and otherwise none: they only show under All.
+
+A source can list `sections`: then only links whose path has one of those segments are kept, like `seguranca` in `https://olhardigital.com.br/2026/12/25/seguranca/...`. This splits general sites by section: Olhar Digital and Canaltech give security news and AI news from one download each. A source can also have `max`, the most new items it adds per run, for feeds that publish a lot.
 
 If a file changed, the workflow runs the tests, commits to `main` and starts the Deploy workflow. To run it now, use **Actions → Update news → Run workflow**.
 
@@ -40,12 +45,13 @@ Each item has these fields:
 | `summary` | One line: the headline from the source's feed, in the source's language. |
 | `source` | Name of the site that published the news. |
 | `url` | Link to the original article, with `https`. |
+| `category` | Category `id` of the feed, like `ai`. Optional: an item without it only shows under All. |
 
-New items go at the top of the file: `npm test` checks, for every region, that the list is ordered newest first, that every field is filled in and that no link appears twice.
+New items go at the top of the file: `npm test` checks, for every region, that the list is ordered newest first, that every field is filled in, that the categories are the region's and that no link appears twice.
 
 ## Add a region
 
-1. Add an entry to `REGIONS` in [`src/regions.js`](src/regions.js): `id`, the button `label`, `lang`, the page `path`, `name`, `intro` and `sources`.
+1. Add an entry to `REGIONS` in [`src/regions.js`](src/regions.js): `id`, the button `label`, `lang`, the page `path`, `name`, `intro` and `categories`, each with an `id`, a button `label` and its `sources`.
 2. Create `src/data/news/<id>.json` with `[]`.
 3. If the region's language is new, add its texts to `T` in [`src/i18n.js`](src/i18n.js) and, if `home` in [`src/config.js`](src/config.js) has one link per language, a link for it.
 4. Run `npm test`. The tests say what is missing.
@@ -54,8 +60,8 @@ The next run of Update news fills the new page.
 
 ## Privacy you can check
 
-- The pages are static HTML and CSS. There is no server, analytics, cookies or JavaScript.
-- A [Content Security Policy](src/layouts/Base.astro) allows only styles and images from the site itself and blocks scripts from anywhere else and network requests.
+- The pages are static HTML and CSS. There is no server, analytics or cookies. The only JavaScript is [`public/filter.js`](public/filter.js), a few lines that filter the list by category; without it the page shows everything.
+- A [Content Security Policy](src/layouts/Base.astro) allows only scripts, styles and images from the site itself and blocks everything from other sites and network requests.
 - Links to the original articles open in a new tab with `rel="noopener noreferrer"`, so the news sites don't learn which page sent you.
 
 GitHub Pages hosts the site and, like any host, receives ordinary access data such as your IP address. The news sites you open have their own privacy policies.
@@ -108,11 +114,12 @@ npm run build    # output in dist/
 | Path | Description |
 |---|---|
 | `src/config.js` | Name, author, links, and address. |
-| `src/regions.js` | The regions, with their page, language and sources. |
+| `src/regions.js` | The regions, with their page, language, categories and sources. |
 | `src/data/news/` | The news, one file per region. |
 | `src/i18n.js` | Routes and the interface texts of each language. |
 | `src/layouts/Base.astro` | Base HTML, metadata, region buttons, security policy, and global styles. |
-| `src/pages/[...path].astro` | The news page, built once for each region. |
+| `src/pages/[...path].astro` | The news page, built once for each region, with the category buttons. |
+| `public/filter.js` | Filters the list by category, from the address, like `#ai`. |
 | `scripts/fetch-news.js` | Reads the feeds and adds the new items to each region's file. |
 | `.github/workflows/` | Deploy, and the Update news schedule. |
 | `tests/` | Tests of the news files, the regions, the feed script and the configuration. |

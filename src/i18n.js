@@ -19,6 +19,8 @@ export const homeUrl = (lang) => (typeof CONFIG.home === 'string' ? CONFIG.home 
 export const T = {
   en: {
     regions: 'Region',
+    categories: 'Category',
+    all: 'All',
     timeNote: 'Times are Brasília time (UTC−3).',
     empty: 'No news yet.',
     source: 'Source:',
@@ -29,6 +31,8 @@ export const T = {
   },
   'pt-BR': {
     regions: 'Região',
+    categories: 'Categoria',
+    all: 'Todas',
     timeNote: 'Horários de Brasília (UTC−3).',
     empty: 'Nenhuma notícia ainda.',
     source: 'Fonte:',

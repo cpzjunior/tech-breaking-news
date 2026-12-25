@@ -31,6 +31,13 @@ for (const region of REGIONS) {
     }
   });
 
+  test(`${name}: categories are the region's`, () => {
+    const ids = new Set(region.categories.map((c) => c.id));
+    for (const [i, item] of news.entries()) {
+      if (item.category !== undefined) assert.ok(ids.has(item.category), `item ${i}: unknown category ${item.category}`);
+    }
+  });
+
   test(`${name}: no duplicate urls`, () => {
     const urls = news.map((item) => item.url);
     assert.equal(new Set(urls).size, urls.length);

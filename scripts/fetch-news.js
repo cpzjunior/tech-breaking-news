@@ -1,5 +1,6 @@
-// Reads the RSS/Atom feeds of each region in src/regions.js, adds what is new to
-// src/data/news/<region>.json and keeps the file sorted. Usage: node scripts/fetch-news.js
+// Reads the RSS/Atom feeds of each category of each region in src/regions.js, adds what
+// is new to src/data/news/<region>.json, with the category of the feed, and keeps the
+// file sorted. Usage: node scripts/fetch-news.js
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { REGIONS } from '../src/regions.js';
@@ -12,7 +13,7 @@ export const newsFile = (id) => new URL(`../src/data/news/${id}.json`, import.me
 const SPONSORED = /(?<![\p{L}\d])(sponsored|sponsor content|partner content|promoted|advertorial|paid post|patrocinad[oa]|conte[uú]do patrocinado|publieditorial|informe publicit[aá]rio|conte[uú]do de marca)(?![\p{L}\d])/iu;
 // Events, webinars and similar promotions, by a "[VIRTUAL EVENT]"-style tag in the title or their URL path.
 const PROMO_TITLE = /^\s*\[(virtual event|event|webinar|webcast|podcast|sponsored|partner|ad|promo|evento|patrocinado|publieditorial)[^\]]*\]/i;
-const PROMO_PATH = /\/(events?|webinars?|webcasts?|sponsored|partner-content|eventos?|patrocinados?|publieditorial)\//i;
+const PROMO_PATH = /\/(events?|webinars?|webcasts?|sponsored|partner-content|eventos?|patrocinados?|publieditorial|branded-content)\//i;
 const FUTURE_SLACK = 15 * 60_000;
 
 const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
@@ -95,9 +96,14 @@ export function inSections(url, sections) {
   return sections.some((s) => segments.includes(s.toLowerCase()));
 }
 
-/** Turns feed items into news entries, keeping only valid ones newer than `after`. */
-export function toEntries(items, source, { after = '', known = new Set(), now = Date.now(), sections } = {}) {
+/**
+ * Turns feed items into news entries, keeping only valid ones newer than `after`.
+ * - category: added to each entry
+ * - max: keep at most this many, the newest
+ */
+export function toEntries(items, source, { after = '', known = new Set(), now = Date.now(), sections, category, max } = {}) {
   const out = [];
+  const seen = new Set();
   for (const it of items) {
     const ms = Date.parse(it.published);
     const url = normalizeUrl(it.url);
@@ -105,14 +111,19 @@ export function toEntries(items, source, { after = '', known = new Set(), now = 
     if (SPONSORED.test(it.title) || it.categories.some((c) => SPONSORED.test(c))) continue;
     if (PROMO_TITLE.test(it.title) || PROMO_PATH.test(new URL(url).pathname)) continue;
     if (!inSections(url, sections)) continue;
-    if (known.has(url)) continue;
+    if (known.has(url) || seen.has(url)) continue;
     const { date, time } = localDateTime(ms);
     const entry = { date, time, summary: it.title, source, url };
+    if (category) entry.category = category;
     if (sortKey(entry) <= after) continue;
-    known.add(url);
+    seen.add(url);
     out.push(entry);
   }
-  return out;
+  // Newest first; a stable sort keeps the feed's order for ties.
+  out.sort((a, b) => (sortKey(a) < sortKey(b) ? 1 : sortKey(a) > sortKey(b) ? -1 : 0));
+  const kept = max > 0 ? out.slice(0, max) : out;
+  for (const e of kept) known.add(e.url);
+  return kept;
 }
 
 /** New entries first, then the existing ones; a stable sort keeps ties in that order. */
@@ -131,19 +142,22 @@ async function fetchFeed(url) {
 
 const readNews = (id) => (existsSync(newsFile(id)) ? JSON.parse(readFileSync(newsFile(id), 'utf8')) : []);
 
-async function updateRegion(region) {
+async function updateRegion(region, getFeed) {
   const existing = readNews(region.id);
   const nowKey = sortKey(localDateTime(Date.now()));
   const after = existing.reduce((max, e) => (sortKey(e) > max && sortKey(e) <= nowKey ? sortKey(e) : max), '');
   const known = new Set(existing.map((e) => normalizeUrl(e.url)));
   const added = [];
-  for (const { name, feed, sections } of region.sources) {
-    try {
-      const entries = toEntries(parseFeed(await fetchFeed(feed)), name, { after, known, sections });
-      console.log(`[${region.id}] ${name}: ${entries.length} new`);
-      added.push(...entries);
-    } catch (err) {
-      console.warn(`[${region.id}] ${name}: skipped (${err.message})`);
+  for (const category of region.categories) {
+    for (const { name, feed, sections, max } of category.sources) {
+      const label = `[${region.id}/${category.id}] ${name}`;
+      try {
+        const entries = toEntries(parseFeed(await getFeed(feed)), name, { after, known, sections, max, category: category.id });
+        console.log(`${label}: ${entries.length} new`);
+        added.push(...entries);
+      } catch (err) {
+        console.warn(`${label}: skipped (${err.message})`);
+      }
     }
   }
   if (!added.length) {
@@ -154,8 +168,18 @@ async function updateRegion(region) {
   console.log(`[${region.id}] added ${added.length} items`);
 }
 
+/** Downloads each feed address once per run, even when several sources share it. */
+export function feedCache(fetcher = fetchFeed) {
+  const cache = new Map();
+  return (url) => {
+    if (!cache.has(url)) cache.set(url, fetcher(url));
+    return cache.get(url);
+  };
+}
+
 async function main() {
-  for (const region of REGIONS) await updateRegion(region);
+  const getFeed = feedCache();
+  for (const region of REGIONS) await updateRegion(region, getFeed);
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
