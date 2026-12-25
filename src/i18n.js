@@ -1,32 +1,40 @@
-// Language, route and UI texts. The site is in English, served at the root.
+// Routes and interface texts. Each region has a language; the texts below are per language.
 import { CONFIG } from './config.js';
+import { REGIONS } from './regions.js';
 
-export const LANGS = ['en'];
-export const DEFAULT_LANG = 'en';
-
-const PREFIX = { en: '' };
+export { REGIONS };
 
 /** Path with the site's base path, like /tech-breaking-news/favicon.svg. */
 export const withBase = (path = '') => `${import.meta.env.BASE_URL.replace(/\/$/, '')}/${path}`;
 
 /** Path segment for the route (undefined for the root). */
-export const routePath = (lang) => PREFIX[lang] || undefined;
+export const routePath = (region) => region.path || undefined;
 
-/** Page URL with the site's base path, like /tech-breaking-news/. */
-export const pageUrl = (lang) => withBase(PREFIX[lang] ? `${PREFIX[lang]}/` : '');
+/** Page URL with the site's base path, like /tech-breaking-news/pt-br/. */
+export const pageUrl = (region) => withBase(region.path ? `${region.path}/` : '');
 
-/** Back link: one address, or none. */
+/** Back link for the language: one address for all, one per language, or none. */
 export const homeUrl = (lang) => (typeof CONFIG.home === 'string' ? CONFIG.home : CONFIG.home?.[lang]);
 
 export const T = {
   en: {
-    intro: 'Cybersecurity, data breaches and other tech news. One-line summaries, newest first, linked to the original source.',
+    regions: 'Region',
     timeNote: 'Times are Brasília time (UTC−3).',
+    empty: 'No news yet.',
     source: 'Source:',
     license: 'MIT License',
     sourceCode: 'Source code',
     basedOn: 'Based on',
     by: 'by',
-    summary: (item) => item.summary,
+  },
+  'pt-BR': {
+    regions: 'Região',
+    timeNote: 'Horários de Brasília (UTC−3).',
+    empty: 'Nenhuma notícia ainda.',
+    source: 'Fonte:',
+    license: 'Licença MIT',
+    sourceCode: 'Código-fonte',
+    basedOn: 'Baseado em',
+    by: 'de',
   },
 };

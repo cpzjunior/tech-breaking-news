@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Exemplo BR</title>
+    <link>https://exemplo.com.br/</link>
+    <description>Feed de exemplo em português</description>
+    <item>
+      <title><![CDATA[Vazamento expõe dados de clientes; empresa orienta a trocar senhas]]></title>
+      <link>https://exemplo.com.br/2026/12/25/seguranca/vazamento-expoe-dados/</link>
+      <pubDate>Fri, 25 Dec 2026 15:10:00 +0000</pubDate>
+      <category><![CDATA[Segurança]]></category>
+    </item>
+    <item>
+      <title>Notebooks em promoção: confira as ofertas de &#8220;Natal&#8221;</title>
+      <link>https://exemplo.com.br/2026/12/25/guia-de-compras/notebooks-em-promocao/</link>
+      <pubDate>Fri, 25 Dec 2026 14:40:00 +0000</pubDate>
+      <category>Guia de Compras</category>
+    </item>
+    <item>
+      <title>Golpe do Pix usa página falsa de banco</title>
+      <link>https://exemplo.com.br/seguranca/golpe-do-pix-pagina-falsa/?utm_source=rss</link>
+      <pubDate>Fri, 25 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Segurança</category>
+    </item>
+    <item>
+      <title>Proteja sua empresa com a solução X</title>
+      <link>https://exemplo.com.br/2026/12/25/seguranca/proteja-sua-empresa/</link>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Conteúdo patrocinado</category>
+    </item>
+  </channel>
+</rss>

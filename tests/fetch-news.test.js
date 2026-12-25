@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { parseFeed, toEntries, merge, localDateTime, normalizeUrl } from '../scripts/fetch-news.js';
+import { parseFeed, toEntries, merge, localDateTime, normalizeUrl, inSections } from '../scripts/fetch-news.js';
 
 const rss = readFileSync(new URL('./fixtures/sample-rss.xml', import.meta.url), 'utf8');
 const atom = readFileSync(new URL('./fixtures/sample-atom.xml', import.meta.url), 'utf8');
@@ -70,4 +70,44 @@ test('skips future dates and promoted events', () => {
     { title: 'Real news', url: 'https://example.com/real', published: '2026-12-25T15:00:00Z', categories: [] },
   ];
   assert.deepEqual(toEntries(items, 'X', { after: AFTER, now }).map((e) => e.url), ['https://example.com/real']);
+});
+
+const rssBr = readFileSync(new URL('./fixtures/sample-rss-br.xml', import.meta.url), 'utf8');
+
+test('parses a Portuguese feed with accents and entities', () => {
+  const items = parseFeed(rssBr);
+  assert.equal(items.length, 4);
+  assert.equal(items[0].title, 'Vazamento expõe dados de clientes; empresa orienta a trocar senhas');
+  assert.equal(items[1].title, 'Notebooks em promoção: confira as ofertas de \u201cNatal\u201d');
+  assert.deepEqual(items[0].categories, ['Segurança']);
+});
+
+test('keeps only the sections asked for, and skips Portuguese sponsored items', () => {
+  const entries = toEntries(parseFeed(rssBr), 'Exemplo', { after: AFTER, now: NOW, sections: ['seguranca'] });
+  assert.deepEqual(entries.map((e) => [e.date, e.time, e.url]), [
+    ['2026-12-25', '12:10', 'https://exemplo.com.br/2026/12/25/seguranca/vazamento-expoe-dados/'],
+    ['2026-12-25', '10:00', 'https://exemplo.com.br/seguranca/golpe-do-pix-pagina-falsa/'],
+  ]);
+});
+
+test('without sections, keeps every section', () => {
+  const entries = toEntries(parseFeed(rssBr), 'Exemplo', { after: AFTER, now: NOW });
+  assert.equal(entries.length, 3);
+});
+
+test('sections match whole path segments, in any case', () => {
+  assert.equal(inSections('https://a.com.br/2026/12/25/seguranca/x/', ['seguranca']), true);
+  assert.equal(inSections('https://a.com.br/Seguranca/x/', ['seguranca']), true);
+  assert.equal(inSections('https://a.com.br/seguranca-digital/x/', ['seguranca']), false);
+  assert.equal(inSections('https://a.com.br/games/seguranca-no-jogo/', ['seguranca']), false);
+  assert.equal(inSections('https://a.com.br/games/x/', undefined), true);
+});
+
+test('skips sponsored titles in Portuguese', () => {
+  const items = [
+    { title: 'Patrocinado: conheça a plataforma Y', url: 'https://a.com.br/y', published: '2026-12-25T15:00:00Z', categories: [] },
+    { title: '[Publieditorial] Segurança na nuvem', url: 'https://a.com.br/z', published: '2026-12-25T15:00:00Z', categories: [] },
+    { title: 'Ataque hacker afeta hospital', url: 'https://a.com.br/h', published: '2026-12-25T15:00:00Z', categories: ['Segurança'] },
+  ];
+  assert.deepEqual(toEntries(items, 'X', { after: AFTER, now: NOW }).map((e) => e.url), ['https://a.com.br/h']);
 });

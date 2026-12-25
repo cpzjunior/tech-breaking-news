@@ -1,24 +1,18 @@
-// Reads the RSS/Atom feeds of the sources, adds what is new to src/data/news.json
-// and keeps the file sorted. Usage: node scripts/fetch-news.js
-import { readFileSync, writeFileSync } from 'node:fs';
+// Reads the RSS/Atom feeds of each region in src/regions.js, adds what is new to
+// src/data/news/<region>.json and keeps the file sorted. Usage: node scripts/fetch-news.js
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
+import { REGIONS } from '../src/regions.js';
 
-export const SOURCES = [
-  { name: 'The Hacker News', feed: 'https://feeds.feedburner.com/TheHackersNews' },
-  { name: 'TechCrunch', feed: 'https://techcrunch.com/feed/' },
-  { name: 'Krebs on Security', feed: 'https://krebsonsecurity.com/feed/' },
-  { name: 'SecurityWeek', feed: 'https://www.securityweek.com/feed/' },
-  { name: 'The Record', feed: 'https://therecord.media/feed' },
-  { name: 'Dark Reading', feed: 'https://www.darkreading.com/rss.xml' },
-  { name: 'Help Net Security', feed: 'https://www.helpnetsecurity.com/feed/' },
-];
 
 export const TIME_ZONE = 'America/Sao_Paulo';
-const NEWS_FILE = new URL('../src/data/news.json', import.meta.url);
-const SPONSORED = /\b(sponsored|sponsor content|partner content|promoted|advertorial|paid post)\b/i;
+/** News file of a region. */
+export const newsFile = (id) => new URL(`../src/data/news/${id}.json`, import.meta.url);
+// Sponsored items, in English and Portuguese, by a word in the title or a category.
+const SPONSORED = /(?<![\p{L}\d])(sponsored|sponsor content|partner content|promoted|advertorial|paid post|patrocinad[oa]|conte[uú]do patrocinado|publieditorial|informe publicit[aá]rio|conte[uú]do de marca)(?![\p{L}\d])/iu;
 // Events, webinars and similar promotions, by a "[VIRTUAL EVENT]"-style tag in the title or their URL path.
-const PROMO_TITLE = /^\s*\[(virtual event|event|webinar|webcast|podcast|sponsored|partner|ad|promo)[^\]]*\]/i;
-const PROMO_PATH = /\/(events?|webinars?|webcasts?|sponsored|partner-content)\//i;
+const PROMO_TITLE = /^\s*\[(virtual event|event|webinar|webcast|podcast|sponsored|partner|ad|promo|evento|patrocinado|publieditorial)[^\]]*\]/i;
+const PROMO_PATH = /\/(events?|webinars?|webcasts?|sponsored|partner-content|eventos?|patrocinados?|publieditorial)\//i;
 const FUTURE_SLACK = 15 * 60_000;
 
 const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
@@ -94,8 +88,15 @@ export function localDateTime(ms, timeZone = TIME_ZONE) {
 
 export const sortKey = (item) => `${item.date} ${item.time}`;
 
+/** Whether the URL path has one of the sections, like 'seguranca' in /2026/12/25/seguranca/story/. */
+export function inSections(url, sections) {
+  if (!sections?.length) return true;
+  const segments = new URL(url).pathname.split('/').filter(Boolean).map((s) => s.toLowerCase());
+  return sections.some((s) => segments.includes(s.toLowerCase()));
+}
+
 /** Turns feed items into news entries, keeping only valid ones newer than `after`. */
-export function toEntries(items, source, { after = '', known = new Set(), now = Date.now() } = {}) {
+export function toEntries(items, source, { after = '', known = new Set(), now = Date.now(), sections } = {}) {
   const out = [];
   for (const it of items) {
     const ms = Date.parse(it.published);
@@ -103,6 +104,7 @@ export function toEntries(items, source, { after = '', known = new Set(), now = 
     if (!it.title || !url || Number.isNaN(ms) || ms > now + FUTURE_SLACK) continue;
     if (SPONSORED.test(it.title) || it.categories.some((c) => SPONSORED.test(c))) continue;
     if (PROMO_TITLE.test(it.title) || PROMO_PATH.test(new URL(url).pathname)) continue;
+    if (!inSections(url, sections)) continue;
     if (known.has(url)) continue;
     const { date, time } = localDateTime(ms);
     const entry = { date, time, summary: it.title, source, url };
@@ -127,27 +129,33 @@ async function fetchFeed(url) {
   return res.text();
 }
 
-async function main() {
-  const existing = JSON.parse(readFileSync(NEWS_FILE, 'utf8'));
+const readNews = (id) => (existsSync(newsFile(id)) ? JSON.parse(readFileSync(newsFile(id), 'utf8')) : []);
+
+async function updateRegion(region) {
+  const existing = readNews(region.id);
   const nowKey = sortKey(localDateTime(Date.now()));
   const after = existing.reduce((max, e) => (sortKey(e) > max && sortKey(e) <= nowKey ? sortKey(e) : max), '');
   const known = new Set(existing.map((e) => normalizeUrl(e.url)));
   const added = [];
-  for (const { name, feed } of SOURCES) {
+  for (const { name, feed, sections } of region.sources) {
     try {
-      const entries = toEntries(parseFeed(await fetchFeed(feed)), name, { after, known });
-      console.log(`${name}: ${entries.length} new`);
+      const entries = toEntries(parseFeed(await fetchFeed(feed)), name, { after, known, sections });
+      console.log(`[${region.id}] ${name}: ${entries.length} new`);
       added.push(...entries);
     } catch (err) {
-      console.warn(`${name}: skipped (${err.message})`);
+      console.warn(`[${region.id}] ${name}: skipped (${err.message})`);
     }
   }
   if (!added.length) {
-    console.log(`nothing newer than ${after}`);
+    console.log(`[${region.id}] nothing newer than ${after || 'the start'}`);
     return;
   }
-  writeFileSync(NEWS_FILE, `${JSON.stringify(merge(existing, added), null, 2)}\n`);
-  console.log(`added ${added.length} items`);
+  writeFileSync(newsFile(region.id), `${JSON.stringify(merge(existing, added), null, 2)}\n`);
+  console.log(`[${region.id}] added ${added.length} items`);
+}
+
+async function main() {
+  for (const region of REGIONS) await updateRegion(region);
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

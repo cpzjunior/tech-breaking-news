@@ -1,3 +1,6 @@
+| 🇺🇸 [en](CONTRIBUTING.md) | 🇧🇷 [pt-BR](CONTRIBUTING.pt-BR.md) |
+|---|---|
+
 # Contributing
 
 Thank you for your interest in contributing to Tech Breaking News!
@@ -16,10 +19,12 @@ For larger changes to the site, open an Issue before starting work.
 
 ## Guidelines
 
-- **Suggest a source:** open an Issue with the link to its RSS feed. The sources are in `SOURCES`, in [`scripts/fetch-news.js`](scripts/fetch-news.js).
-- **Correct a news item:** open an Issue or a Pull Request that changes the item in [`src/data/news.json`](src/data/news.json), and explain what was wrong, with the link that shows it.
-- Each item keeps one line in `summary`, in English. The workflow uses the headline from the source's feed.
+- **Suggest a source:** open an Issue with the link to its RSS feed and the region it fits. The sources of each region are in [`src/regions.js`](src/regions.js).
+- **Suggest a region:** open an Issue with the sources you have in mind. [Add a region](README.md#add-a-region) shows the steps.
+- **Correct a news item:** open an Issue or a Pull Request that changes the item in the region's file in [`src/data/news/`](src/data/news/), and explain what was wrong, with the link that shows it.
+- Each item keeps one line in `summary`, in the source's language. The workflow uses the headline from the source's feed, with no translation.
 - Keep the list newest first, with Brasília time, and don't add a link or a story that is already there.
+- Update the documentation in both languages, `README.md` and `README.pt-BR.md`, `CONTRIBUTING.md` and `CONTRIBUTING.pt-BR.md`. If you don't speak one of them, say so in the Pull Request.
 - The page has no JavaScript and loads nothing from other sites. Do not loosen the Content Security Policy.
 - Avoid new dependencies. If one is essential, explain why in an Issue first.
 

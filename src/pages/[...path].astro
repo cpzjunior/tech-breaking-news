@@ -1,16 +1,17 @@
 ---
-// The news page, at the root of the site.
+// One route builds the page of every region in src/regions.js: World at the root.
 import Base from '../layouts/Base.astro';
-import news from '../data/news.json';
-import { CONFIG } from '../config.js';
-import { LANGS, T, routePath } from '../i18n.js';
+import { REGIONS, T, routePath } from '../i18n.js';
+
+const files = import.meta.glob('../data/news/*.json', { eager: true, import: 'default' });
 
 export function getStaticPaths() {
-  return LANGS.map((lang) => ({ params: { path: routePath(lang) }, props: { lang } }));
+  return REGIONS.map((region) => ({ params: { path: routePath(region) }, props: { region } }));
 }
 
-const { lang } = Astro.props;
-const t = T[lang];
+const { region } = Astro.props;
+const t = T[region.lang];
+const news = files[`../data/news/${region.id}.json`] ?? [];
 
 // Group by date (newest first), then by time inside each day (newest first).
 const byDate = new Map();
@@ -23,9 +24,11 @@ const days = [...byDate.entries()]
   .map(([date, items]) => [date, items.toSorted((a, b) => b.time.localeCompare(a.time))]);
 ---
 
-<Base lang={lang} title={CONFIG.name} description={t.intro}>
-  <h1>{CONFIG.name}</h1>
-  <p class="muted">{t.intro} {t.timeNote}</p>
+<Base region={region} title={region.name} description={region.intro}>
+  <h1>{region.name}</h1>
+  <p class="muted">{region.intro} {t.timeNote}</p>
+
+  {days.length === 0 && <p class="muted">{t.empty}</p>}
 
   {days.map(([date, items]) => (
     <section>
@@ -34,7 +37,7 @@ const days = [...byDate.entries()]
         {items.map((item) => (
           <li>
             <time class="time" datetime={`${item.date}T${item.time}-03:00`}>{item.time}</time>
-            {' - '}{t.summary(item)}{' '}
+            {' - '}{item.summary}{' '}
             <span class="source">{t.source} <a href={item.url} target="_blank" rel="noopener noreferrer">{item.source}</a></span>
           </li>
         ))}
