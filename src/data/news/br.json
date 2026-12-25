@@ -56,6 +56,14 @@
     "category": "ai"
   },
   {
+    "date": "2026-12-25",
+    "time": "06:42",
+    "summary": "Bitcoin toca US$ 50 mil pela primeira vez em 2 semanas enquanto o rali de Natal se mantém",
+    "source": "Cointelegraph Brasil",
+    "url": "https://cointelegraph.com.br/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds",
+    "category": "crypto"
+  },
+  {
     "date": "2026-12-24",
     "time": "18:00",
     "summary": "O que é Vision AI Companion?",
@@ -201,11 +209,147 @@
   },
   {
     "date": "2026-12-23",
+    "time": "12:38",
+    "summary": "Pagamentos com criptomoedas saltam 24% em 2026, e América Latina lidera o avanço, segundo Binance Research",
+    "source": "Livecoins",
+    "url": "https://livecoins.com.br/pagamentos-com-criptomoedas-saltam-24-em-2026-e-america-latina-lidera-o-avanco-segundo-binance-research/",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "12:30",
+    "summary": "Por que os biólogos preveem um momento decisivo para a IA",
+    "source": "MIT Technology Review Brasil",
+    "url": "https://mittechreview.com.br/anthropic-ia-autonomia-pesquisa-cientifica/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "12:21",
+    "summary": "Quem busca a longevidade costuma ser retratado como vilão. Um casal quer mudar esse roteiro",
+    "source": "MIT Technology Review Brasil",
+    "url": "https://mittechreview.com.br/quem-busca-a-longevidade-costuma-ser-retratado-como-vilao-um-casal-quer-mudar-esse-roteiro/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "12:03",
+    "summary": "Sob ordem de Flávio Dino no STF, CVM e Banco Central unem forças para regular tokenização e criptomoedas",
+    "source": "Livecoins",
+    "url": "https://livecoins.com.br/sob-ordem-de-flavio-dino-no-stf-cvm-e-banco-central-unem-forcas-para-regular-tokenizacao-e-criptomoedas/",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "12:00",
+    "summary": "Sua Foto anuncia a chegada de Eduardo Vieira e Cassio Alves",
+    "source": "Startups.com.br",
+    "url": "https://startups.com.br/danca-das-cadeiras/sua-foto-anuncia-a-chegada-de-eduardo-vieira-e-cassio-alves/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "11:28",
+    "summary": "Claude copia ChatGPT e agora salva senhas de sites",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/claude-copia-chatgpt-e-agora-salva-senhas-de-sites/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "11:12",
+    "summary": "Vazamentos de dados do Pix atingem 48,4 milhões de chaves em cinco anos",
+    "source": "Finsiders Brasil",
+    "url": "https://finsidersbrasil.com.br/giro-noticias/vazamentos-de-dados-do-pix-bc-lista-27-incidentes-desde-2021/",
+    "category": "fintech"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "11:04",
+    "summary": "ChatGPT prepara atalho para abrir os Dots com um só botão no Android",
+    "source": "Canaltech",
+    "url": "https://canaltech.com.br/inteligencia-artificial/chatgpt-prepara-atalho-para-abrir-os-dots-com-um-so-botao-no-android/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-23",
     "time": "09:28",
     "summary": "Neon sofre vazamento de dados de 471 mil chaves Pix",
     "source": "Tecnoblog",
     "url": "https://tecnoblog.net/noticias/neon-sofre-vazamento-de-dados-de-471-mil-chaves-pix/",
     "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "09:23",
+    "summary": "EUA pedem confisco de US$ 1 milhão em USDC após homem perder US$ 576 mil da aposentadoria em corretora falsa",
+    "source": "Livecoins",
+    "url": "https://livecoins.com.br/eua-pedem-confisco-de-us-1-milhao-em-usdc-apos-homem-perder-us-576-mil-da-aposentadoria-em-corretora-falsa/",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "08:00",
+    "summary": "Unlock quer triplicar receita em 2027 com operações de e-commerce",
+    "source": "Startups.com.br",
+    "url": "https://startups.com.br/negocios/unlock-quer-triplicar-receita-em-2027-com-operacoes-de-e-commerce/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "07:00",
+    "summary": "Transição energética põe em xeque o futuro dos postos de gasolina",
+    "source": "MIT Technology Review Brasil",
+    "url": "https://mittechreview.com.br/transicao-energetica-fim-postos-de-gasolina/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "06:00",
+    "summary": "Por que nem todo mundo apoia as pesquisas sobre longevidade",
+    "source": "MIT Technology Review Brasil",
+    "url": "https://mittechreview.com.br/por-que-nem-todo-mundo-apoia-pesquisas-sobre-longevidade/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-22",
+    "time": "19:40",
+    "summary": "Banco Central passa a integrar grupo de tokenização da CVM",
+    "source": "Finsiders Brasil",
+    "url": "https://finsidersbrasil.com.br/regulamentacao/tokenizacao-bc-passa-a-integrar-grupo-de-trabalho-da-cvm/",
+    "category": "fintech"
+  },
+  {
+    "date": "2026-12-22",
+    "time": "19:27",
+    "summary": "Incidente de segurança na Neon expõe dados de quase 472 mil chaves Pix",
+    "source": "Finsiders Brasil",
+    "url": "https://finsidersbrasil.com.br/pagamentos/pix/vazamento-expoe-dados-de-4718-mil-chaves-pix-da-neon-informa-bc/",
+    "category": "fintech"
+  },
+  {
+    "date": "2026-12-22",
+    "time": "19:24",
+    "summary": "CEO da Coinbase diz que fase de especulação acabou e aponta 5 pilares do futuro das criptomoedas",
+    "source": "Livecoins",
+    "url": "https://livecoins.com.br/ceo-da-coinbase-diz-que-fase-de-especulacao-acabou-e-aponta-5-pilares-do-futuro-das-criptomoedas/",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-22",
+    "time": "18:48",
+    "summary": "Google finalmente admite que seus resumos derrubam audiência de sites (e volta atrás)",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/google-finalmente-admite-que-seus-resumos-de-ia-derrubam-acessos-a-sites/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-22",
+    "time": "17:00",
+    "summary": "O futuro das vendas B2B não está em gerar mais leads, mas em converter melhor",
+    "source": "Startups.com.br",
+    "url": "https://startups.com.br/coluna/o-futuro-das-vendas-b2b-nao-esta-em-gerar-mais-leads-mas-em-converter-melhor/",
+    "category": "innovation"
   },
   {
     "date": "2026-12-22",
@@ -217,6 +361,22 @@
   },
   {
     "date": "2026-12-22",
+    "time": "14:29",
+    "summary": "GVAngels anuncia investimento na deathtech LastWish",
+    "source": "Startups.com.br",
+    "url": "https://startups.com.br/negocios/gvangels-anuncia-investimento-na-deathtech-lastwish/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-22",
+    "time": "12:55",
+    "summary": "Os números alarmantes das emissões de metano na expansão dos data centers",
+    "source": "MIT Technology Review Brasil",
+    "url": "https://mittechreview.com.br/emissoes-metano-expansao-data-centers/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-22",
     "time": "12:50",
     "summary": "Salário de R$ 17 mil: ANPD abre primeiro concurso",
     "source": "Tecnoblog",
@@ -225,11 +385,83 @@
   },
   {
     "date": "2026-12-22",
+    "time": "12:07",
+    "summary": "iFood Pago contrata Carolina Fera como General Manager B2B",
+    "source": "Startups.com.br",
+    "url": "https://startups.com.br/danca-das-cadeiras/ifood-pago-contrata-carolina-fera-como-general-manager-b2b/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-22",
+    "time": "11:52",
+    "summary": "Interfaces conversacionais e WhatsApp mudam rumo dos serviços bancários no Brasil",
+    "source": "Finsiders Brasil",
+    "url": "https://finsidersbrasil.com.br/bancos-digitais/interfaces-conversacionais-e-whatsapp-mudam-rumo-dos-servicos-bancarios-no-brasil/",
+    "category": "fintech"
+  },
+  {
+    "date": "2026-12-22",
+    "time": "11:35",
+    "summary": "Constituição do Claude é atualizada: modelo deve servir aos humanos",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/constituicao-do-claude-e-atualizada-modelo-deve-servir-aos-humanos/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-22",
     "time": "11:19",
     "summary": "Microsoft pode ter corrigido bug que deixava PCs sem antivírus",
     "source": "Tecnoblog",
     "url": "https://tecnoblog.net/noticias/microsoft-pode-ter-corrigido-bug-que-deixava-pcs-sem-antivirus/",
     "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-22",
+    "time": "11:09",
+    "summary": "Anthropic turbina Claude com modelos que entendem melhor imagens",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/anthropic-turbina-claude-com-modelos-que-entendem-melhor-imagens/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-22",
+    "time": "10:21",
+    "summary": "Norma, de IA para gestão tributária, capta US$ 2M",
+    "source": "Startups.com.br",
+    "url": "https://startups.com.br/negocios/norma-de-ia-para-gestao-tributaria-capta-us-2m/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-22",
+    "time": "09:58",
+    "summary": "Muse agora pode conversar com agentes de IA de outras pessoas",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/muse-agora-pode-conversar-com-agentes-de-ia-de-outras-pessoas/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-22",
+    "time": "09:37",
+    "summary": "Concentração e fraudes acendem alerta sobre o Pix, aponta Banco Mundial",
+    "source": "Finsiders Brasil",
+    "url": "https://finsidersbrasil.com.br/pagamentos/pix/banco-mundial-alerta-para-riscos-de-concentracao-no-pix/",
+    "category": "fintech"
+  },
+  {
+    "date": "2026-12-22",
+    "time": "08:55",
+    "summary": "Como a IA ajuda a revisar textos e editar imagens no dia a dia",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/publieditoriais/como-a-ia-ajuda-a-revisar-textos-e-editar-imagens-no-dia-a-dia/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-22",
+    "time": "06:00",
+    "summary": "Pessoas, natureza e energia: considerações socioambientais para uma transição energética limpa e justa",
+    "source": "MIT Technology Review Brasil",
+    "url": "https://mittechreview.com.br/pessoas-natureza-transicao-energetica-limpa-e-justa/",
+    "category": "innovation"
   },
   {
     "date": "2026-12-21",
@@ -273,6 +505,38 @@
   },
   {
     "date": "2026-12-21",
+    "time": "14:56",
+    "summary": "Epic Games proíbe treinamento de IA com seus jogos",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/epic-games-proibe-treinamento-de-ia-com-seus-jogos/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-21",
+    "time": "13:51",
+    "summary": "ChatGPT repete Gemini e ganha vídeo no modo Live",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/chatgpt-repete-gemini-e-ganha-video-no-modo-live/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-21",
+    "time": "13:39",
+    "summary": "Amazon amplia acesso à Alexa+ no Brasil e libera IA para mais usuários",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/amazon-amplia-acesso-a-alexa-no-brasil-e-libera-ia-para-mais-usuarios/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-21",
+    "time": "12:08",
+    "summary": "OpenAI encerra testes após IAs casarem e criarem uma “filha”",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/openai-encerra-testes-apos-ias-casarem-e-criarem-uma-filha/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-21",
     "time": "11:51",
     "summary": "Contatos GOV.BR: mais de 330 mil pessoas já atualizaram seus dados para uso integrado em serviços públicos",
     "source": "Convergência Digital",
@@ -312,6 +576,86 @@
     "category": "innovation"
   },
   {
+    "date": "2026-12-21",
+    "time": "07:00",
+    "summary": "Quem decide quantos satélites cabem no céu?",
+    "source": "MIT Technology Review Brasil",
+    "url": "https://mittechreview.com.br/quem-decide-quantos-satelites-cabem-no-ceu/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-21",
+    "time": "06:00",
+    "summary": "Os bots dominaram a internet. Os dados confirmam isso",
+    "source": "MIT Technology Review Brasil",
+    "url": "https://mittechreview.com.br/os-bots-dominaram-a-internet/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-18",
+    "time": "15:59",
+    "summary": "Gemini Helium: Google troca modelo de IA padrão após apenas cinco semanas",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/gemini-helium-google-troca-modelo-de-ia-padrao-apos-apenas-cinco-semanas/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-18",
+    "time": "15:06",
+    "summary": "ChatGPT chega ao Apple Watch para disputar com a Siri",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/chatgpt-chega-ao-apple-watch-para-disputar-com-a-siri/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-18",
+    "time": "12:08",
+    "summary": "IA na matemática é eleita descoberta científica do ano",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/ia-na-matematica-e-eleita-descoberta-cientifica-do-ano/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-17",
+    "time": "14:30",
+    "summary": "Claro entra no Muse: agente de IA já marca técnico e ativa roaming",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/claro-no-muse-agente-de-ia-marca-tecnico-e-ajuda-no-roaming/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-17",
+    "time": "13:07",
+    "summary": "Google paga valor bilionário e terá de oferecer busca sem IA a estudantes",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/google-paga-valor-bilionario-e-tera-de-oferecer-busca-sem-ia-a-estudantes/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-17",
+    "time": "12:14",
+    "summary": "ChatGPT causa revolta entre usuários após mudança",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/pto-com-a-openai-assinantes-se-revoltam-com-chatgpt-apos-mudanca/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-17",
+    "time": "11:31",
+    "summary": "Meta Muse agora cria vídeos com múltiplas cenas",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/meta-muse-agora-cria-videos-com-multiplas-cenas/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-16",
+    "time": "16:14",
+    "summary": "Meta libera modo de voz do Muse para brasileiros",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/meta-libera-modo-de-voz-do-muse-para-brasileiros/",
+    "category": "ai"
+  },
+  {
     "date": "2026-12-16",
     "time": "15:12",
     "summary": "Google lança IA de cibersegurança com acesso restrito",
@@ -320,12 +664,140 @@
     "category": "cybersecurity"
   },
   {
+    "date": "2026-12-16",
+    "time": "14:48",
+    "summary": "Claude permite criar widgets personalizados no iPhone e Android",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/claude-permite-criar-widgets-personalizados-no-iphone-e-android/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-16",
+    "time": "11:29",
+    "summary": "Gemini começa a chegar às caixinhas smart do Google no Brasil",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/gemini-comeca-a-chegar-as-caixinhas-smart-do-google-no-brasil/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-16",
+    "time": "11:09",
+    "summary": "Astra consegue prever senha do celular só pelo movimento dos dedos",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/astra-consegue-prever-senha-do-celular-so-pelo-movimento-dos-dedos/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-16",
+    "time": "09:11",
+    "summary": "Wikipédia triplica gastos com servidores e culpa robôs de IA",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/wikipedia-triplica-gastos-com-servidores-e-culpa-robos-de-ia/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-16",
+    "time": "09:07",
+    "summary": "Astra remonta documentos picados em 20 minutos",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/gpt-6-3-astra-remonta-documentos-picados-em-20-minutos/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-15",
+    "time": "23:28",
+    "summary": "Astra consegue identificar a escrita apenas pelo movimento da sua mão",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/astra-consegue-identificar-a-escrita-apenas-pelo-movimento-da-sua-mao/",
+    "category": "ai"
+  },
+  {
     "date": "2026-12-15",
     "time": "18:13",
     "summary": "Gol sofre ataque cibernético; hacker acessou CPF de clientes",
     "source": "Tecnoblog",
     "url": "https://tecnoblog.net/noticias/gol-sofre-ataque-cibernetico-hacker-acessou-cpf-de-clientes/",
     "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-15",
+    "time": "15:12",
+    "summary": "“IA para Todos”: Coreia do Sul dá agentes para 52 milhões de pessoas",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/ia-para-todos-coreia-do-sul-da-agentes-para-52-milhoes-de-pessoas/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-15",
+    "time": "10:52",
+    "summary": "Harry Potter da HBO foi feita sem um pingo de IA, diz diretor",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/harry-potter-da-hbo-foi-feito-sem-um-pingo-de-ia-diz-diretor/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-15",
+    "time": "09:45",
+    "summary": "ChatGPT agora pode controlar o Mac por voz ou texto",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/chatgpt-agora-pode-controlar-o-mac-por-voz-ou-texto/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-14",
+    "time": "16:58",
+    "summary": "Gemini repete ChatGPT e integra agente de IA para trabalhar sozinho",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/gemini-repete-chatgpt-e-integra-agente-de-ia-para-trabalhar-sozinho/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-14",
+    "time": "15:20",
+    "summary": "Meta planejou destruir milhões de livros para treinar IA",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/meta-planejou-destruir-milhoes-de-livros-para-treinar-ia/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-14",
+    "time": "11:39",
+    "summary": "Amazon deve lançar aparelhos de IA no próximo ano, diz executivo",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/amazon-deve-lancar-aparelhos-de-ia-no-proximo-ano-diz-executivo/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-11",
+    "time": "16:24",
+    "summary": "Laboratório na China restringe IA por riscos a sistemas de criptografia",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/laboratorio-na-china-restringe-ia-por-riscos-a-criptografia-da-internet/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-10",
+    "time": "17:07",
+    "summary": "O que é um agente de IA? Conheça as opções prontas para uso pessoal",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/responde/o-que-e-um-agente-de-ia-conheca-as-opcoes-prontas-para-uso-pessoal/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-10",
+    "time": "16:02",
+    "summary": "Google terá “melhores momentos” das reuniões",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/google-tera-melhores-momentos-das-reunioes/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-10",
+    "time": "12:02",
+    "summary": "OpenAI revela quanto o ChatGPT consome de água e energia por pedido",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/openai-revela-quanto-o-chatgpt-consome-de-agua-e-energia-por-pedido/",
+    "category": "ai"
   },
   {
     "date": "2026-12-10",
@@ -337,11 +809,59 @@
   },
   {
     "date": "2026-12-09",
+    "time": "16:14",
+    "summary": "Google entra na onda de agentes fofinhos e lança Gemini Minis",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/google-entra-na-onda-de-agentes-fofinhos-e-lanca-gemini-minis/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-09",
+    "time": "12:30",
+    "summary": "Google revela os usos de IA mais buscados por brasileiros",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/google-revela-os-usos-de-ia-mais-buscados-no-brasil-em-2026/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-09",
     "time": "11:56",
     "summary": "Anthropic decide barrar o Claude em pesquisas contra criptografia",
     "source": "Tecnoblog",
     "url": "https://tecnoblog.net/noticias/anthropic-decide-barrar-o-claude-em-pesquisas-contra-criptografia/",
     "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-09",
+    "time": "10:29",
+    "summary": "Investidores processam Duolingo e dizem que IA piorou o app",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/investidores-processam-duolingo-e-dizem-que-ia-piorou-o-app/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-09",
+    "time": "09:53",
+    "summary": "O que é o Dot? Saiba por que é diferente do ChatGPT",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/responde/o-que-e-o-dot-saiba-por-que-e-diferente-do-chatgpt/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-08",
+    "time": "16:37",
+    "summary": "Na era da IA, profissionais de TI estão mais estressados e com mais trabalho",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/na-era-da-ia-profissionais-de-ti-estao-mais-estressados-e-com-mais-trabalho/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-08",
+    "time": "15:31",
+    "summary": "Google lança Nano Banana 3, que permite editar cada objeto de uma imagem",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/google-lanca-nano-banana-3-que-agora-permite-editar-objetos-separadamente/",
+    "category": "ai"
   },
   {
     "date": "2026-12-08",
@@ -369,6 +889,14 @@
   },
   {
     "date": "2026-12-08",
+    "time": "12:36",
+    "summary": "IA “está escapando” do controle humano, diz presidente da Microsoft",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/ia-esta-escapando-para-alem-do-nosso-controle-diz-presidente-da-microsoft/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-08",
     "time": "11:55",
     "summary": "Como tirar o Muse do WhatsApp? Não dá, mas você pode desativar",
     "source": "Tecnoblog",
@@ -377,11 +905,35 @@
   },
   {
     "date": "2026-12-07",
+    "time": "15:51",
+    "summary": "Esta fonte para computador quer dificultar o trabalho da IA",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/universidade-australiana-lanca-fonte-para-dificultar-raspagem-de-textos-por-ia/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-07",
+    "time": "12:48",
+    "summary": "Apple pode criar uma App Store para agentes de IA",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/apple-pode-criar-uma-app-store-para-agentes-de-ia/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-07",
     "time": "10:13",
     "summary": "LG retoma produção de baterias após ataque hacker",
     "source": "Tecnoblog",
     "url": "https://tecnoblog.net/noticias/lg-retoma-producao-de-baterias-apos-ataque-hacker/",
     "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-07",
+    "time": "09:48",
+    "summary": "Canva economiza uma nota ao alugar GPUs em vez de pagar por tokens",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/canva-economiza-uma-nota-ao-alugar-gpus-em-vez-de-pagar-por-tokens/",
+    "category": "ai"
   },
   {
     "date": "2026-12-04",
@@ -393,11 +945,43 @@
   },
   {
     "date": "2026-12-03",
+    "time": "17:34",
+    "summary": "Para que serve o Muse da Meta? Saiba por que é diferente da Meta AI",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/responde/para-que-serve-o-muse-da-meta-saiba-por-que-e-diferente-da-meta-ai/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-03",
     "time": "11:25",
     "summary": "Big techs se unem por um mundo com criptografia pós-quântica",
     "source": "Tecnoblog",
     "url": "https://tecnoblog.net/noticias/big-techs-se-unem-por-um-mundo-com-criptografia-pos-quantica/",
     "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-03",
+    "time": "09:55",
+    "summary": "Instagram vai esconder conteúdo de IA não sinalizado",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/instagram-vai-esconder-conteudo-de-ia-nao-sinalizado/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-03",
+    "time": "09:10",
+    "summary": "Meta peita ChatGPT e libera agente 24×7 de graça no Brasil",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/meta-peita-chatgpt-e-libera-agente-24x7-de-graca-no-brasil/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-03",
+    "time": "09:06",
+    "summary": "GPT surpreende pesquisadores e resolve em horas desafio criado em meses",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/gpt-surpreende-pesquisadores-e-resolve-em-horas-desafio-criado-em-meses/",
+    "category": "ai"
   },
   {
     "date": "2026-12-03",
@@ -430,6 +1014,14 @@
     "source": "Tecnoblog",
     "url": "https://tecnoblog.net/noticias/malware-para-android-transmite-a-tela-do-celular-sem-que-a-vitima-perceba/",
     "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-02",
+    "time": "14:11",
+    "summary": "“Slopaganda” é eleita palavra do ano pelo Oxford",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/slopaganda-e-eleita-palavra-do-ano-pelo-oxford/",
+    "category": "ai"
   },
   {
     "date": "2026-12-02",
