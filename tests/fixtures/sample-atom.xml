@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Sample Atom</title>
+  <link href="https://example.org/" />
+  <entry>
+    <title type="html">Ransomware gang hits &#8220;Big Retailer&#8221;</title>
+    <link rel="alternate" href="https://example.org/ransomware#comments" />
+    <published>2026-12-25T02:10:00Z</published>
+    <updated>2026-12-25T03:00:00Z</updated>
+    <category term="Ransomware" />
+  </entry>
+</feed>
