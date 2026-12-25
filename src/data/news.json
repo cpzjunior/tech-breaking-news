@@ -1,5 +1,61 @@
 [
   {
+    "date": "2027-02-09",
+    "time": "13:00",
+    "summary": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+    "summary_pt": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+    "source": "Dark Reading",
+    "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats"
+  },
+  {
+    "date": "2026-12-25",
+    "time": "09:33",
+    "summary": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+    "summary_pt": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/"
+  },
+  {
+    "date": "2026-12-25",
+    "time": "07:01",
+    "summary": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+    "summary_pt": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+  },
+  {
+    "date": "2026-12-25",
+    "time": "06:15",
+    "summary": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+    "summary_pt": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
+  },
+  {
+    "date": "2026-12-25",
+    "time": "03:53",
+    "summary": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+    "summary_pt": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+  },
+  {
+    "date": "2026-12-25",
+    "time": "03:09",
+    "summary": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+    "summary_pt": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+  },
+  {
+    "date": "2026-12-25",
+    "time": "02:46",
+    "summary": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+    "summary_pt": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+  },
+  {
     "date": "2026-12-24",
     "time": "20:55",
     "summary": "Hackers plant card-skimming loaders on 300+ payment pages, including tax and Social Security portals, in a campaign Guardio Labs calls PartyLine.",
