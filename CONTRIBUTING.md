@@ -1,11 +1,8 @@
-| 🇺🇸 [en](CONTRIBUTING.md) | 🇧🇷 [pt-BR](CONTRIBUTING.pt-BR.md) |
-|---|---|
-
 # Contributing
 
 Thank you for your interest in contributing to Tech Breaking News!
 
-Corrections to summaries and translations, news suggestions, and fixes to the site are welcome.
+Corrections to news items, source suggestions, and fixes to the site are welcome.
 
 ## How to contribute
 
@@ -19,11 +16,10 @@ For larger changes to the site, open an Issue before starting work.
 
 ## Guidelines
 
-- **Suggest a news item:** open an Issue with the link to the original article. Prefer the outlet that broke the story or the company's own statement over a copy of it.
+- **Suggest a source:** open an Issue with the link to its RSS feed. The sources are in `SOURCES`, in [`scripts/fetch-news.js`](scripts/fetch-news.js).
 - **Correct a news item:** open an Issue or a Pull Request that changes the item in [`src/data/news.json`](src/data/news.json), and explain what was wrong, with the link that shows it.
-- Each item keeps one line in `summary` and in `summary_pt`, written in your own words, never copied from the article. State claims as the source's, not as facts.
+- Each item keeps one line in `summary`, in English. The workflow uses the headline from the source's feed.
 - Keep the list newest first, with Brasília time, and don't add a link or a story that is already there.
-- Update the interface texts and the documentation in both languages. If you don't speak one of them, say so in the Pull Request.
 - The page has no JavaScript and loads nothing from other sites. Do not loosen the Content Security Policy.
 - Avoid new dependencies. If one is essential, explain why in an Issue first.
 

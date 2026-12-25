@@ -3,11 +3,8 @@ export const CONFIG = {
   name: 'Tech Breaking News', // site name, in the page title and heading
   author: 'Carlos Zanoveli', // your name, in the footer and the back link
 
-  // Back link at the top of the page: one address, one per language, or null to remove it.
-  home: {
-    en: 'https://cpzjunior.github.io/',
-    'pt-BR': 'https://cpzjunior.github.io/pt-br/',
-  },
+  // Back link at the top of the page: one address, or null to remove it.
+  home: 'https://cpzjunior.github.io/',
 
   // With null, the address comes from the repository on GitHub Pages.
   site: null, // only for your own domain, like 'https://news.example.com'

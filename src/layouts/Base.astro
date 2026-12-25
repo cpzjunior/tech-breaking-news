@@ -1,6 +1,6 @@
 ---
 import { ADDRESS, CONFIG, ORIGIN } from '../config.js';
-import { DEFAULT_LANG, LANGS, T, homeUrl, pageUrl, withBase } from '../i18n.js';
+import { T, homeUrl, pageUrl, withBase } from '../i18n.js';
 
 const { lang, title, description } = Astro.props;
 const t = T[lang];
@@ -34,8 +34,6 @@ const csp = [
     <meta name="description" content={description} />
     <meta name="author" content={CONFIG.author} />
     <link rel="canonical" href={canonical} />
-    {LANGS.length > 1 && LANGS.map((l) => <link rel="alternate" hreflang={l} href={absolute(l)} />)}
-    {LANGS.length > 1 && <link rel="alternate" hreflang="x-default" href={absolute(DEFAULT_LANG)} />}
     <meta property="og:type" content="website" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
@@ -46,18 +44,6 @@ const csp = [
   <body>
     <header>
       {home ? <a href={home}>← {CONFIG.author}</a> : <span />}
-      {LANGS.length > 1 && <nav aria-label="Idioma / Language">
-        {LANGS.map((l, i) => (
-          <>
-            {i > 0 && <span class="sep">·</span>}
-            {l === lang ? (
-              <span class="current" aria-current="true">{l}</span>
-            ) : (
-              <a href={pageUrl(l)} hreflang={l} lang={l}>{l}</a>
-            )}
-          </>
-        ))}
-      </nav>}
     </header>
     <main>
       <slot />
@@ -112,9 +98,6 @@ const csp = [
     margin-bottom: 2rem;
   }
   .origin { margin: 0.25rem 0 0; }
-  nav { display: flex; gap: 0.4rem; color: var(--muted); }
-  .current { color: var(--fg); font-weight: 600; }
-  .sep { opacity: 0.5; }
   footer {
     margin-top: 3rem;
     padding-top: 1.5rem;

@@ -1,22 +1,19 @@
-| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
-|---|---|
-
 # tech-breaking-news
 
 Tech breaking news digest focused on cybersecurity and data breaches. One-line summaries, newest first, linked to the original source: [cpzjunior.github.io/tech-breaking-news](https://cpzjunior.github.io/tech-breaking-news/).
 
-Also in Brazilian Portuguese: [cpzjunior.github.io/tech-breaking-news/pt-br](https://cpzjunior.github.io/tech-breaking-news/pt-br/).
-
 ## How it works
 
-- The news lives in [`src/data/news.json`](src/data/news.json), shared by both pages, so the English and Portuguese pages always list the same items.
+- The news lives in [`src/data/news.json`](src/data/news.json).
 - The page groups items by date, newest first, and lists each day by time, newest first.
-- Times are Brasília time (UTC−3): the source's publish time, or the time the item was found when the source shows none.
+- Times are Brasília time (UTC−3): the time the source published the item.
 - Every push to `main` runs the tests, builds the site with [Astro](https://astro.build) and publishes it to GitHub Pages.
 
 ## How the news is updated
 
-Several times a day, an automated routine run by the author, outside this repository, searches for recent tech news, skips links and stories already listed, writes the summaries in both languages and commits the new items to `src/data/news.json` on `main`. The commit triggers a new deploy.
+Every 2 hours, the [Update news](.github/workflows/update-news.yml) workflow runs [`scripts/fetch-news.js`](scripts/fetch-news.js). The script reads the RSS feeds of The Hacker News, TechCrunch, Krebs on Security, SecurityWeek, The Record, Dark Reading and Help Net Security, and adds to `src/data/news.json` the items newer than the newest one already listed. It skips links already listed, sponsored items, events and webinars, and items dated in the future. A feed that fails is skipped and the others go on.
+
+If the file changed, the workflow runs the tests, commits to `main` and starts the Deploy workflow. To run it now, use **Actions → Update news → Run workflow**.
 
 Each item has these fields:
 
@@ -24,8 +21,7 @@ Each item has these fields:
 |---|---|
 | `date` | Date, as `YYYY-MM-DD`. |
 | `time` | Time, as `HH:MM`, in Brasília time. |
-| `summary` | One-line summary in English. |
-| `summary_pt` | One-line summary in Brazilian Portuguese. |
+| `summary` | One line in English: the headline from the source's feed. |
 | `source` | Name of the site that published the news. |
 | `url` | Link to the original article, with `https`. |
 
@@ -53,19 +49,18 @@ A fork publishes your own copy at `https://<your-user>.github.io/<repository>/`.
 |---|---|
 | `name` | Site name, in the page title and heading. |
 | `author` | Your name, in the footer and in the back link. |
-| `home` | Back link at the top of the page: one address, one per language, or `null` to remove it. |
+| `home` | Back link at the top of the page: one address, or `null` to remove it. |
 | `site`, `base`, `repo` | Leave `null`, except when using your own domain or another code repository. |
 
 If `author` or `home` still have the original values, the deploy shows a warning.
 
 ### The news in a fork
 
-A fork gets the page and the news listed at the time of the fork, but not the automatic updates: they run outside this repository. To keep your page current, add items to the top of `src/data/news.json` by hand or with a script of your own, following the fields in [How the news is updated](#how-the-news-is-updated), and commit to `main`. **Sync fork** on GitHub also brings in the news added here since your fork.
+A fork gets the news listed at the time of the fork and the Update news workflow, which runs once the workflows are enabled in the **Actions** tab. To choose other sources, edit `SOURCES` in [`scripts/fetch-news.js`](scripts/fetch-news.js). You can also add items to the top of `src/data/news.json` by hand, following the fields in [How the news is updated](#how-the-news-is-updated).
 
 ### Optional changes
 
 - **Own domain:** fill in `site`, such as `https://news.example.com`, and set up the domain in **Settings → Pages**.
-- **English only:** remove `pt-BR` from `LANGS` in [`src/i18n.js`](src/i18n.js) and `summary_pt` from `FIELDS` in [`tests/news.test.js`](tests/news.test.js). Then items need only the English summary.
 - **Updates:** use **Sync fork** on GitHub to receive fixes.
 
 ### Credit
@@ -88,15 +83,17 @@ npm run build    # output in dist/
 | Path | Description |
 |---|---|
 | `src/config.js` | Name, author, links, and address. |
-| `src/data/news.json` | The news, with the summaries in both languages. |
-| `src/i18n.js` | Languages, routes, and every text in the interface. |
-| `src/layouts/Base.astro` | Base HTML, metadata, language bar, security policy, and global styles. |
-| `src/pages/[...path].astro` | The news page, built once for each language. |
-| `tests/` | Tests of the news file and of the configuration. |
+| `src/data/news.json` | The news. |
+| `src/i18n.js` | Route and every text in the interface. |
+| `src/layouts/Base.astro` | Base HTML, metadata, security policy, and global styles. |
+| `src/pages/[...path].astro` | The news page. |
+| `scripts/fetch-news.js` | Reads the feeds and adds the new items to the news file. |
+| `.github/workflows/` | Deploy, and the Update news schedule. |
+| `tests/` | Tests of the news file, the feed script and the configuration. |
 
 ## Contributing
 
-Suggestions and fixes are welcome, especially corrections to a summary or a translation. See the [contribution guide](CONTRIBUTING.md).
+Suggestions and fixes are welcome, especially corrections to a news item. See the [contribution guide](CONTRIBUTING.md).
 
 ## License
 
