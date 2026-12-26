@@ -1,6 +1,30 @@
 [
   {
     "date": "2026-12-26",
+    "time": "20:30",
+    "summary": "The QR code iPhone and Android feature most people probably overlook",
+    "source": "Engadget",
+    "url": "https://www.engadget.com/2353159/wifi-sharing-qr-code-feature-android-iphone/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-26",
+    "time": "18:30",
+    "summary": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-26",
+    "time": "18:23",
+    "summary": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-26",
     "time": "17:00",
     "summary": "Microsoft Edge has a built-in feature that can read your articles out loud",
     "source": "Engadget",
