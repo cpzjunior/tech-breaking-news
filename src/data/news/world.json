@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-26",
+    "time": "11:45",
+    "summary": "What do your phone's service bars actually mean?",
+    "source": "Engadget",
+    "url": "https://www.engadget.com/2352529/what-phone-service-bars-actually-mean/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-26",
+    "time": "09:00",
+    "summary": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+    "source": "Cointelegraph",
+    "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-26",
+    "time": "06:00",
+    "summary": "Midnight Is Free, but the View Costs $20,000",
+    "source": "PYMNTS",
+    "url": "https://www.pymnts.com/transportation/travel-payments/2026/midnight-is-free-view-costs-20000-dollars/",
+    "category": "fintech"
+  },
+  {
+    "date": "2026-12-26",
+    "time": "05:47",
+    "summary": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-26",
+    "time": "03:46",
+    "summary": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+    "category": "cybersecurity"
+  },
+  {
     "date": "2026-12-25",
     "time": "20:45",
     "summary": "A look back at the European unicorns of 2026",
