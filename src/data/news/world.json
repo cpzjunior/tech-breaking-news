@@ -1,6 +1,38 @@
 [
   {
     "date": "2026-12-25",
+    "time": "20:45",
+    "summary": "A look back at the European unicorns of 2026",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-25",
+    "time": "20:25",
+    "summary": "2026 was the year AI pace-quitting became a thing",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-25",
+    "time": "19:10",
+    "summary": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-25",
+    "time": "18:50",
+    "summary": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+    "source": "Cointelegraph",
+    "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-25",
     "time": "18:00",
     "summary": "Your next set of power tools may include Bluetooth — here's why",
     "source": "Engadget",
@@ -38,6 +70,14 @@
     "source": "Cointelegraph",
     "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary",
     "category": "crypto"
+  },
+  {
+    "date": "2026-12-25",
+    "time": "14:45",
+    "summary": "Here's how much AppleCare cost in 2020 vs. 2026",
+    "source": "Engadget",
+    "url": "https://www.engadget.com/2356416/how-much-applecare-cost-2020-vs-2026/",
+    "category": "innovation"
   },
   {
     "date": "2026-12-25",

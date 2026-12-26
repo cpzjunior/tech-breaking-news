@@ -1,6 +1,30 @@
 [
   {
     "date": "2026-12-25",
+    "time": "18:50",
+    "summary": "Operadora de staking da Lido, Launchnodes deixará validadores da Ethereum após violação de segurança",
+    "source": "Cointelegraph Brasil",
+    "url": "https://cointelegraph.com.br/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-25",
+    "time": "18:41",
+    "summary": "Oracle depende da OpenAI para recuperar bilhões investidos em IA",
+    "source": "Olhar Digital",
+    "url": "https://olhardigital.com.br/2026/12/25/inteligencia-artificial/oracle-depende-da-openai-para-recuperar-bilhoes-investidos-em-ia/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-25",
+    "time": "18:07",
+    "summary": "Robôs de IA sobrecarregam sites e dificultam acesso a acervos",
+    "source": "Olhar Digital",
+    "url": "https://olhardigital.com.br/2026/12/25/inteligencia-artificial/robos-de-ia-sobrecarregam-sites-e-dificultam-acesso-a-acervos/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-25",
     "time": "15:32",
     "summary": "O dinheiro físico não está morrendo; ele só ficou mais inteligente",
     "source": "Finsiders Brasil",
