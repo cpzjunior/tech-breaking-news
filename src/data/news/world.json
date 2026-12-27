@@ -1,6 +1,62 @@
 [
   {
     "date": "2026-12-27",
+    "time": "17:00",
+    "summary": "How to access your Galaxy phone notifications by swiping anywhere",
+    "source": "Engadget",
+    "url": "https://www.engadget.com/2354114/how-change-home-screen-notification-gesture-galaxy-phone/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-27",
+    "time": "16:32",
+    "summary": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-27",
+    "time": "15:59",
+    "summary": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-27",
+    "time": "15:01",
+    "summary": "The Year in Gaming 2026: AI Changes the Game",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-27",
+    "time": "15:00",
+    "summary": "The $10B question: Where is crypto safe after 2026?",
+    "source": "Cointelegraph",
+    "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-27",
+    "time": "14:00",
+    "summary": "Asia-Pacific ends 2026 on high cyber alert",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-27",
+    "time": "13:00",
+    "summary": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-27",
     "time": "12:01",
     "summary": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
     "source": "Decrypt",
