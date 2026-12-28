@@ -1,6 +1,134 @@
 [
   {
     "date": "2026-12-28",
+    "time": "15:32",
+    "summary": "Retenção de 24 horas em transferências cripto é regra antifraude",
+    "source": "Finsiders Brasil",
+    "url": "https://finsidersbrasil.com.br/criptoativos/retencao-de-24-horas-em-transferencias-cripto-e-regra-antifraude/",
+    "category": "fintech"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "15:27",
+    "summary": "Medo de colapso na segurança leva Google a limitar alguns recursos do Gemini",
+    "source": "Canaltech",
+    "url": "https://canaltech.com.br/inteligencia-artificial/medo-de-colapso-na-seguranca-leva-google-a-limitar-alguns-recursos-do-gemini/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "15:27",
+    "summary": "BC muda regras para empréstimos, boletos e Pix Automático",
+    "source": "Finsiders Brasil",
+    "url": "https://finsidersbrasil.com.br/regulamentacao/bc-muda-regras-para-emprestimos-boletos-e-pix-automatico/",
+    "category": "fintech"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "14:50",
+    "summary": "Chatbots abandonam conselho médico seguro quando pacientes insistem",
+    "source": "Startups.com.br",
+    "url": "https://startups.com.br/negocios/inteligencia-artificial/chatbots-abandonam-conselho-medico-seguro-quando-pacientes-insistem/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "13:34",
+    "summary": "Cuba, Fed e Brasília: o que pode mexer com as fintechs basileiras nos EUA até a virada do ano",
+    "source": "Finsiders Brasil",
+    "url": "https://finsidersbrasil.com.br/noticias-sobre-fintechs/cuba-fed-e-brasilia-o-que-pode-mexer-com-as-fintechs-basileiras-nos-eua-ate-a-virada-do-ano/",
+    "category": "fintech"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "12:37",
+    "summary": "Bitcoin perde os US$ 50 mil com ataque dos EUA a Cuba",
+    "source": "Livecoins",
+    "url": "https://livecoins.com.br/bitcoin-perde-os-us-50-mil-com-ataque-dos-eua-a-cuba/",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "12:28",
+    "summary": "VibePhoto: Microsoft refez galeria do Windows com IA",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/vibephoto-microsoft-refez-galeria-do-windows-com-ia/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "11:35",
+    "summary": "Claude fazia varreduras secretas no PC dos usuários",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/claude-fazia-varreduras-secretas-no-pc-dos-usuarios/",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "11:17",
+    "summary": "A Strategy pausa compras de Bitcoin e recompra US$ 243 milhões em ações STRC",
+    "source": "Cointelegraph Brasil",
+    "url": "https://cointelegraph.com.br/news/strategy-skips-bitcoin-buy-243m-strc-repurchase",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "11:00",
+    "summary": "SumUp nomeia Gabriel Nóbrega como novo CFO para as Américas",
+    "source": "Startups.com.br",
+    "url": "https://startups.com.br/danca-das-cadeiras/sumup-nomeia-gabriel-nobrega-como-novo-cfo-para-as-americas/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "10:07",
+    "summary": "World encerra escaneamento de íris na Argentina e retira Orbs das ruas após quase 3 milhões de cadastros",
+    "source": "Livecoins",
+    "url": "https://livecoins.com.br/world-encerra-escaneamento-de-iris-na-argentina-e-retira-orbs-das-ruas-apos-quase-3-milhoes-de-cadastros/",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "09:30",
+    "summary": "Do seed ao bilhão: o que mudou no primeiro cheque dos unicórnios brasileiros",
+    "source": "Startups.com.br",
+    "url": "https://startups.com.br/negocios/do-seed-ao-bilhao-o-que-mudou-no-primeiro-cheque-dos-unicornios-brasileiros/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "09:08",
+    "summary": "Fintechs enfrentam aperto regulatório, crédito caro e corrida por IA em 2026",
+    "source": "Finsiders Brasil",
+    "url": "https://finsidersbrasil.com.br/noticias-sobre-fintechs/fintechs-enfrentam-aperto-regulatorio-credito-caro-e-corrida-por-ia-em-2026/",
+    "category": "fintech"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "08:00",
+    "summary": "Ataque dos Clones: 2026, o ano em que o fantasma trocou de máquina",
+    "source": "Canaltech",
+    "url": "https://canaltech.com.br/inteligencia-artificial/ataque-dos-clones-2026-o-ano-em-que-o-fantasma-trocou-de-maquina/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "08:00",
+    "summary": "Top3: Após triplicar receita, Runflow quer crescer seis vezes em 2027",
+    "source": "Startups.com.br",
+    "url": "https://startups.com.br/negocios/top3-apos-triplicar-receita-runflow-quer-crescer-seis-vezes-em-2027/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "03:45",
+    "summary": "Bitcoin tem pior dezembro em três anos com queda de 17,8% e pico de vendas de US$ 137,9 bilhões",
+    "source": "Livecoins",
+    "url": "https://livecoins.com.br/bitcoin-tem-pior-dezembro-em-tres-anos-com-queda-de-178-e-pico-de-vendas-de-us-1379-bilhoes/",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-28",
     "time": "00:28",
     "summary": "Bitcoin recua para US$ 48,5 mil à medida que a alta de Natal perde força novamente",
     "source": "Cointelegraph Brasil",

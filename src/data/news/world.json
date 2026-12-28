@@ -1,6 +1,350 @@
 [
   {
     "date": "2026-12-28",
+    "time": "15:45",
+    "summary": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "15:37",
+    "summary": "Fed Raises Check Processing Fees 5% as Usage Falls",
+    "source": "PYMNTS",
+    "url": "https://www.pymnts.com/news/payment-methods/2026/federal-reserve-raises-check-processing-fees-5percent-usage-falls/",
+    "category": "fintech"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "15:15",
+    "summary": "5 disadvantages of using an OLED monitor (other than burn-in)",
+    "source": "Engadget",
+    "url": "https://www.engadget.com/2343353/disadvantages-of-using-oled-monitor/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "14:50",
+    "summary": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "14:36",
+    "summary": "Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record",
+    "source": "Bitcoin Magazine",
+    "url": "https://bitcoinmagazine.com/news/bitcoin-mining-difficulty-falls-5-94-to",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "14:15",
+    "summary": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+    "source": "The Record",
+    "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "14:00",
+    "summary": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "13:58",
+    "summary": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "13:45",
+    "summary": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
+    "source": "The Record",
+    "url": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "13:43",
+    "summary": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
+    "source": "Cointelegraph",
+    "url": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "13:27",
+    "summary": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "13:22",
+    "summary": "Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "13:09",
+    "summary": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "13:04",
+    "summary": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "13:03",
+    "summary": "Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals",
+    "source": "Bitcoin Magazine",
+    "url": "https://bitcoinmagazine.com/news/coinbase-coin-confirms-christmas-exploit",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "13:00",
+    "summary": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "12:58",
+    "summary": "Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "12:47",
+    "summary": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "12:13",
+    "summary": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "12:01",
+    "summary": "The Year in Quantum Computing 2026: Forcing Crypto's Hand",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/385036/the-year-in-quantum-computing-2026-forcing-cryptos-hand",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "12:00",
+    "summary": "Brain-Like Computing Is Coming to Consumers in 2027",
+    "source": "IEEE Spectrum",
+    "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "12:00",
+    "summary": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "11:57",
+    "summary": "Strive (ASST) Buys 94 Bitcoin at $48,344, Lifting Holdings to 44,444 BTC",
+    "source": "Bitcoin Magazine",
+    "url": "https://bitcoinmagazine.com/news/strive-asst-buys-94-bitcoin-at-48344",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "11:45",
+    "summary": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+    "source": "The Record",
+    "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "11:04",
+    "summary": "Strategy (MSTR) Pauses Bitcoin Purchases, Spends $242.6 Million Buying Back STRC Preferred Stock",
+    "source": "Bitcoin Magazine",
+    "url": "https://bitcoinmagazine.com/news/strategy-mstr-pauses-bitcoin-purchases",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "11:00",
+    "summary": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
+    "source": "Dark Reading",
+    "url": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "10:00",
+    "summary": "Cyberattack on Krakow disrupts parking payments, municipal services",
+    "source": "The Record",
+    "url": "https://therecord.media/krakow-poland-cyberattack-outages",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "10:00",
+    "summary": "I’m ready to hand my inbox over to AI",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "10:00",
+    "summary": "2026 was the year that AI changed security forever",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "09:30",
+    "summary": "The year AI broke our faith in the written world",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "09:15",
+    "summary": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "09:01",
+    "summary": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "09:00",
+    "summary": "The AI race to where?",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "07:00",
+    "summary": "This invisible light could make indoor air safer",
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "07:00",
+    "summary": "What’s next in space for 2027",
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "06:57",
+    "summary": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "06:51",
+    "summary": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "06:45",
+    "summary": "Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "06:04",
+    "summary": "Blackboard Breach Triggers Global Learning Platform Outage",
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "04:50",
+    "summary": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "04:27",
+    "summary": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "04:01",
+    "summary": "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "02:46",
+    "summary": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-28",
     "time": "02:41",
     "summary": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
     "source": "SecurityWeek",
