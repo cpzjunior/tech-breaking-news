@@ -1,5 +1,93 @@
 [
   {
+    "date": "2026-12-28",
+    "time": "02:41",
+    "summary": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "01:50",
+    "summary": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
+    "source": "Cointelegraph",
+    "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "01:34",
+    "summary": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "01:16",
+    "summary": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "00:49",
+    "summary": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "00:04",
+    "summary": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-27",
+    "time": "23:15",
+    "summary": "The purpose of the four colored dots button on your Samsung remote",
+    "source": "Engadget",
+    "url": "https://www.engadget.com/2353332/samsung-remote-four-colored-dots-button-purpose/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-27",
+    "time": "23:09",
+    "summary": "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-27",
+    "time": "22:39",
+    "summary": "Retailers Placing More Restrictions on Consumer Returns",
+    "source": "PYMNTS",
+    "url": "https://www.pymnts.com/news/retail/2026/retailers-placing-more-restrictions-on-consumer-returns/",
+    "category": "fintech"
+  },
+  {
+    "date": "2026-12-27",
+    "time": "19:15",
+    "summary": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-27",
+    "time": "18:20",
+    "summary": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
+    "category": "crypto"
+  },
+  {
     "date": "2026-12-27",
     "time": "17:00",
     "summary": "How to access your Galaxy phone notifications by swiping anywhere",
