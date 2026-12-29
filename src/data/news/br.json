@@ -1,6 +1,174 @@
 [
   {
     "date": "2026-12-29",
+    "time": "18:25",
+    "summary": "Liquidantes da BitMart e fundador trocam acusações sobre transferências de criptomoedas não autorizadas",
+    "source": "Cointelegraph Brasil",
+    "url": "https://cointelegraph.com.br/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "17:25",
+    "summary": "Construí meu próprio Trello com IA. E daí?",
+    "source": "Startups.com.br",
+    "url": "https://startups.com.br/coluna/construi-meu-proprio-trello-com-ia-e-dai/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "17:11",
+    "summary": "CEO da Microsoft questiona se IA está realmente melhorando a vida das pessoas",
+    "source": "Olhar Digital",
+    "url": "https://olhardigital.com.br/2026/12/29/inteligencia-artificial/ceo-da-microsoft-questiona-se-ia-esta-realmente-melhorando-a-vida-das-pessoas/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "17:03",
+    "summary": "Google testa modo offline no Gemini para conversar com IA sem internet",
+    "source": "Canaltech",
+    "url": "https://canaltech.com.br/inteligencia-artificial/google-testa-modo-offline-no-gemini-para-conversar-com-ia-sem-internet/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "16:43",
+    "summary": "Cade arquiva inquérito contra iFood sobre vale-refeição em meio à análise da Caju",
+    "source": "Startups.com.br",
+    "url": "https://startups.com.br/negocios/cade-arquiva-inquerito-contra-ifood-sobre-vale-refeicao-em-meio-a-analise-da-caju/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "16:33",
+    "summary": "Onda de golpes usa nome da Nio e Vivo para cobrar “dívidas” falsas",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/onda-de-golpes-usa-o-nome-da-nio-e-vivo-para-cobrar-dividas-falsas/",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "16:27",
+    "summary": "Arte com IA e onda de calor: afinal, o que uma coisa tem a ver com a outra?",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/arte-com-ia-e-onda-de-calor-afinal-o-que-uma-coisa-tem-a-ver-com-a-outra/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "16:21",
+    "summary": "Senado libera até R$ 9,8 mil mensais para senadores contratarem serviços de IA",
+    "source": "Olhar Digital",
+    "url": "https://olhardigital.com.br/2026/12/29/inteligencia-artificial/senado-libera-ate-r-9-8-mil-mensais-para-senadores-contratarem-servicos-de-ia/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "15:25",
+    "summary": "Anthropic remove ferramenta que monitorava computadores de usuários do Claude",
+    "source": "Olhar Digital",
+    "url": "https://olhardigital.com.br/2026/12/29/inteligencia-artificial/anthropic-remove-ferramenta-que-monitorava-computadores-de-usuarios-do-claude/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "15:15",
+    "summary": "85% das startups brasileiras usam IA e 76% querem vender para setor público",
+    "source": "Startups.com.br",
+    "url": "https://startups.com.br/pesquisas/85-das-startups-brasileiras-usam-ia-e-76-querem-vender-para-setor-publico/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "14:08",
+    "summary": "Sindicato pede que Stone suspenda demissões feitas às vésperas do Natal",
+    "source": "Startups.com.br",
+    "url": "https://startups.com.br/negocios/fintech/sindicato-pede-que-stone-suspenda-demissoes-feitas-as-vesperas-do-natal/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "14:01",
+    "summary": "TCC de milhões: Estudantes hackeiam antena da Starlink e ganham recompensa",
+    "source": "Canaltech",
+    "url": "https://canaltech.com.br/seguranca/tcc-de-milhoes-estudantes-hackeiam-antena-da-starlink-e-ganham-recompensa/",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "13:48",
+    "summary": "Hackers roubam código de dois modelos de IA do Google durante o Natal",
+    "source": "Olhar Digital",
+    "url": "https://olhardigital.com.br/2026/12/29/seguranca/hackers-roubam-codigo-de-dois-modelos-de-ia-do-google-durante-o-natal/",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "13:46",
+    "summary": "Corretora de criptomoedas parceira do Mercado Livre, Ripio suspende serviços após invasão a computador de desenvolvedor e barra ataque com uso de IA",
+    "source": "Livecoins",
+    "url": "https://livecoins.com.br/corretora-de-criptomoedas-parceira-do-mercado-livre-ripio-suspende-servicos-apos-invasao-a-computador-de-desenvolvedor-e-barra-ataque-com-uso-de-ia/",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "12:19",
+    "summary": "ChatGPT permite testar apps para iPhone sem precisar de um Mac",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/chatgpt-permite-testar-apps-para-iphone-sem-precisar-de-um-mac/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "11:50",
+    "summary": "Encurralada, Ewally deve fechar as portas após receber R$ 88 milhões do Carrefour",
+    "source": "Finsiders Brasil",
+    "url": "https://finsidersbrasil.com.br/noticias-sobre-fintechs/encurralada-ewally-deve-fechar-as-portas-apos-receber-r-88-milhoes-do-carrefour/",
+    "category": "fintech"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "11:32",
+    "summary": "Possível ataque hacker contra corretora Brasil Bitcoin leva R$ 38 milhões em cripto da empresa",
+    "source": "Livecoins",
+    "url": "https://livecoins.com.br/possivel-ataque-hacker-contra-corretora-brasil-bitcoin-leva-r-38-milhoes-em-cripto-da-empresa/",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "11:20",
+    "summary": "SoftBank fecha 2026 com ações pela metade e sua aposta em IA em xeque",
+    "source": "Startups.com.br",
+    "url": "https://startups.com.br/negocios/venture-capital/softbank-fecha-2026-com-acoes-pela-metade-e-sua-aposta-em-ia-em-xeque/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "10:00",
+    "summary": "Renato Tocaxelli assume como Diretor de Cibersegurança na TIVIT",
+    "source": "Startups.com.br",
+    "url": "https://startups.com.br/danca-das-cadeiras/renato-tocaxelli-assume-como-diretor-de-ciberseguranca-na-tivit/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "09:49",
+    "summary": "Novas regras do BC para Pix prometem maior rigor na contratação de crédito",
+    "source": "Finsiders Brasil",
+    "url": "https://finsidersbrasil.com.br/pagamentos/pix/novas-regras-do-bc-para-pix-prometem-maior-rigor-na-contratacao-de-credito/",
+    "category": "fintech"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "09:34",
+    "summary": "App do Claude tinha ferramenta oculta que coletava dados do PC dos usuários",
+    "source": "Canaltech",
+    "url": "https://canaltech.com.br/inteligencia-artificial/app-do-claude-tinha-ferramenta-oculta-que-coletava-dados-do-pc-dos-usuarios/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-29",
     "time": "09:08",
     "summary": "Concurso do Banco Central paga R$ 20 mil e exige domínio de criptomoedas, stablecoins, RWA e Drex",
     "source": "Livecoins",
@@ -30,6 +198,14 @@
     "source": "Cointelegraph Brasil",
     "url": "https://cointelegraph.com.br/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts",
     "category": "crypto"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "06:00",
+    "summary": "Por que a Stripe pagou US$ 7 bilhões por um roteador de IA",
+    "source": "MIT Technology Review Brasil",
+    "url": "https://mittechreview.com.br/por-que-stripe-pagou-7-bilhoes-por-roteador-de-ia/",
+    "category": "innovation"
   },
   {
     "date": "2026-12-29",
