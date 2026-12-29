@@ -1,5 +1,189 @@
 [
   {
+    "date": "2026-12-29",
+    "time": "09:11",
+    "summary": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+    "source": "Cointelegraph",
+    "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "09:01",
+    "summary": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "09:01",
+    "summary": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "08:11",
+    "summary": "Anthropic removes Claude feature that silently scanned your devices",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "07:50",
+    "summary": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "07:25",
+    "summary": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "07:06",
+    "summary": "Google finally pledges to stop Gemini breaking widely used cryptography",
+    "source": "Engadget",
+    "url": "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "07:00",
+    "summary": "How will we know when we’ve found life beyond Earth?",
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "07:00",
+    "summary": "Four predictions for cybersecurity in 2027",
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "06:17",
+    "summary": "Artemis shuts down crypto business following acquisition by Token Terminal",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "06:03",
+    "summary": "Maverick Payments Says Merchants Still Need Someone to Call",
+    "source": "PYMNTS",
+    "url": "https://www.pymnts.com/partnerships/2026/maverick-payments-says-merchants-still-need-someone-to-call/",
+    "category": "fintech"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "05:42",
+    "summary": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "05:22",
+    "summary": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "05:12",
+    "summary": "South Korea to ease restrictions to promote blockchain adoption among financial institutions",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "04:50",
+    "summary": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "01:36",
+    "summary": "Putin signs law imposing up to five years in prison for illegal crypto mining",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "01:18",
+    "summary": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "01:07",
+    "summary": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "00:48",
+    "summary": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "00:36",
+    "summary": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "00:18",
+    "summary": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "00:17",
+    "summary": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "00:01",
+    "summary": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+    "category": "cybersecurity"
+  },
+  {
     "date": "2026-12-28",
     "time": "22:30",
     "summary": "Here's how much a cell phone plan cost in 2016 vs 2026",
