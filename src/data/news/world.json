@@ -1,6 +1,94 @@
 [
   {
     "date": "2026-12-28",
+    "time": "22:30",
+    "summary": "Here's how much a cell phone plan cost in 2016 vs 2026",
+    "source": "Engadget",
+    "url": "https://www.engadget.com/2354122/how-much-cell-phone-plan-cost-2016-vs-2026/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "21:53",
+    "summary": "Quantum Decryption Is Putting a New Price on Corporate Secrets",
+    "source": "PYMNTS",
+    "url": "https://www.pymnts.com/technology/2026/quantum-decryption-is-putting-a-new-price-on-corporate-secrets/",
+    "category": "fintech"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "21:20",
+    "summary": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+    "source": "Cointelegraph",
+    "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "19:30",
+    "summary": "AI’s gift to workers in 2027 could be more security holes to patch",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "19:12",
+    "summary": "Google Moves to Stop Gemini From Helping Users Break Encryption",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "18:27",
+    "summary": "Can a word-guessing game keep AI under control?",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "17:33",
+    "summary": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "17:29",
+    "summary": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "16:15",
+    "summary": "University of Arizona delays classes after cyberattack",
+    "source": "The Record",
+    "url": "https://therecord.media/arizona-cyberattack-university-ai",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "15:59",
+    "summary": "Cyberattack disrupts access to hundreds of scientific journals",
+    "source": "The Record",
+    "url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "15:56",
+    "summary": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-28",
     "time": "15:45",
     "summary": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
     "source": "The Block",
@@ -189,6 +277,14 @@
     "summary": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
     "source": "The Record",
     "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "11:30",
+    "summary": "A Tour of Hacktivism in the United States",
+    "source": "Dark Reading",
+    "url": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
     "category": "cybersecurity"
   },
   {

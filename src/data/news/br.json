@@ -1,6 +1,46 @@
 [
   {
     "date": "2026-12-28",
+    "time": "21:20",
+    "summary": "Proposta da Aave busca acelerar encerramento de empréstimos alavancados de ETH de US$ 477 milhões",
+    "source": "Cointelegraph Brasil",
+    "url": "https://cointelegraph.com.br/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "17:09",
+    "summary": "Maldades tributárias de fim de ano: o amargo presente de Natal ao empresariado",
+    "source": "Startups.com.br",
+    "url": "https://startups.com.br/coluna/maldades-tributarias-de-fim-de-ano-o-amargo-presente-de-natal-ao-empresariado/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "17:02",
+    "summary": "Brasileiro encontra vulnerabilidade da NASA e é reconhecido pela agência",
+    "source": "Canaltech",
+    "url": "https://canaltech.com.br/seguranca/brasileiro-encontra-vulnerabilidade-da-nasa-e-e-reconhecido-pela-agencia/",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "16:59",
+    "summary": "China avança para criar primeira lei nacional abrangente sobre IA",
+    "source": "Olhar Digital",
+    "url": "https://olhardigital.com.br/2026/12/28/inteligencia-artificial/china-avanca-para-criar-primeira-lei-nacional-abrangente-sobre-ia/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "16:14",
+    "summary": "Ex-funcionários denunciam pressão para reduzir segurança na OpenAI e Anthropic",
+    "source": "Olhar Digital",
+    "url": "https://olhardigital.com.br/2026/12/28/inteligencia-artificial/ex-funcionarios-denunciam-pressao-para-reduzir-seguranca-na-openai-e-anthropic/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-28",
     "time": "15:32",
     "summary": "Retenção de 24 horas em transferências cripto é regra antifraude",
     "source": "Finsiders Brasil",
