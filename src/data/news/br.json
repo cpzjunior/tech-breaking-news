@@ -1,6 +1,198 @@
 [
   {
     "date": "2026-12-30",
+    "time": "17:37",
+    "summary": "Reforma Tributária: Mudanças no Simples Nacional estão suspensas. Mas extinção do regime de caixa ficou mantida para janeiro",
+    "source": "Convergência Digital",
+    "url": "https://convergenciadigital.com.br/governo/reforma-tributaria-mudancas-no-simples-nacional-estao-suspensas-mas-extincao-do-regime-de-caixa-ficou-mantida-para-janeiro/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "17:26",
+    "summary": "Governo revê política e dá novas funções aos gestores de segurança da informação e aos encarregados de dados pessoais",
+    "source": "Convergência Digital",
+    "url": "https://convergenciadigital.com.br/governo/governo-reve-politica-e-da-novas-funcoes-aos-gestores-de-seguranca-da-informacao-e-aos-encarregados-de-dados-pessoais/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "17:16",
+    "summary": "A próxima fronteira da liderança: como gerir equipes de pessoas e agentes de IA",
+    "source": "Startups.com.br",
+    "url": "https://startups.com.br/artigo/a-proxima-fronteira-da-lideranca-como-gerir-equipes-de-pessoas-e-agentes-de-ia/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "17:14",
+    "summary": "Lula sanciona Lei do streaming com vetos e enfrentará novo Congresso Nacional",
+    "source": "Convergência Digital",
+    "url": "https://convergenciadigital.com.br/internet/lula-sanciona-lei-do-streaming-com-vetos-e-enfrentara-novo-congresso-nacional/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "16:38",
+    "summary": "Nova York reformula regras para stablecoins antes da implementação do GENIUS Act",
+    "source": "Cointelegraph Brasil",
+    "url": "https://cointelegraph.com.br/news/new-york-overhauls-stablecoin-rules-genius-act-rollout",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "16:18",
+    "summary": "Itália registra aumento de dez vezes em incidentes cibernéticos contra empresas",
+    "source": "Olhar Digital",
+    "url": "https://olhardigital.com.br/2026/12/30/seguranca/italia-registra-aumento-de-dez-vezes-em-incidentes-ciberneticos-contra-empresas/",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "16:05",
+    "summary": "Introdução",
+    "source": "MIT Technology Review Brasil",
+    "url": "https://mittechreview.com.br/introducao-what-why-next-2027/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "16:05",
+    "summary": "A economia da autonomia",
+    "source": "MIT Technology Review Brasil",
+    "url": "https://mittechreview.com.br/a-economia-da-autonomia/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "16:05",
+    "summary": "A empresa reinventada pela IA",
+    "source": "MIT Technology Review Brasil",
+    "url": "https://mittechreview.com.br/a-empresa-reinventada-pela-ia/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "16:05",
+    "summary": "A nova geopolítica da inteligência",
+    "source": "MIT Technology Review Brasil",
+    "url": "https://mittechreview.com.br/a-nova-geopolitica-da-inteligencia/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "16:05",
+    "summary": "Realidade sintética: como provar origem e autoria",
+    "source": "MIT Technology Review Brasil",
+    "url": "https://mittechreview.com.br/realidade-sintetica-como-provar-origem-e-autoria/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "16:04",
+    "summary": "A inteligência artificial como instrumento da ciência",
+    "source": "MIT Technology Review Brasil",
+    "url": "https://mittechreview.com.br/a-inteligencia-artificial-como-instrumento-da-ciencia/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "16:04",
+    "summary": "O corpo humano como fronteira tecnológica",
+    "source": "MIT Technology Review Brasil",
+    "url": "https://mittechreview.com.br/o-corpo-humano-como-fronteira-tecnologica/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "16:03",
+    "summary": "A inteligência artificial ganha corpo",
+    "source": "MIT Technology Review Brasil",
+    "url": "https://mittechreview.com.br/a-inteligencia-artificial-ganha-corpo/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "16:03",
+    "summary": "O dilema energético da inteligência",
+    "source": "MIT Technology Review Brasil",
+    "url": "https://mittechreview.com.br/o-dilema-energetico-da-inteligencia/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "16:03",
+    "summary": "Onde o quântico já faz diferença?",
+    "source": "MIT Technology Review Brasil",
+    "url": "https://mittechreview.com.br/onde-o-quantico-ja-faz-diferenca/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "15:30",
+    "summary": "7 incidentes cibernéticos que marcaram 2026",
+    "source": "Canaltech",
+    "url": "https://canaltech.com.br/seguranca/incidentes-ciberneticos-marcantes-2026/",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "15:04",
+    "summary": "Tá com tempo? Fundadores indicam livros, filmes e mais para conferir no fim de ano",
+    "source": "Startups.com.br",
+    "url": "https://startups.com.br/free-time/ta-com-tempo-fundadores-indicam-livros-filmes-e-mais-para-conferir-no-fim-de-ano/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "14:33",
+    "summary": "Elon Musk teria usado IA da Anthropic para treinar o Grok sem autorização",
+    "source": "Olhar Digital",
+    "url": "https://olhardigital.com.br/2026/12/30/inteligencia-artificial/elon-musk-teria-usado-ia-da-anthropic-para-treinar-o-grok-sem-autorizacao/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "14:22",
+    "summary": "Reforma tributária adiada o que as empresas devem manter no cronograma",
+    "source": "Livecoins",
+    "url": "https://livecoins.com.br/reforma-tributaria-adiada-o-que-as-empresas-devem-manter-no-cronograma/",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "14:06",
+    "summary": "FBI investiga roubo de código de dois modelos de IA do Google, diz site",
+    "source": "Olhar Digital",
+    "url": "https://olhardigital.com.br/2026/12/30/seguranca/fbi-investiga-roubo-de-codigo-de-dois-modelos-de-ia-do-google-diz-site/",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "14:02",
+    "summary": "Estudantes hackeiam antena da Starlink e ganham R$ 568 mil",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/estudantes-hackeiam-antena-da-starlink-e-ganham-r-568-mil/",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "13:45",
+    "summary": "Cibersegurança no BaaS e as responsabilidades de prestadoras e tomadoras",
+    "source": "Finsiders Brasil",
+    "url": "https://finsidersbrasil.com.br/noticias-sobre-fintechs/banking-as-a-service/ciberseguranca-no-baas-e-as-responsabilidades-de-prestadoras-e-tomadoras/",
+    "category": "fintech"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "13:21",
+    "summary": "Chefe da Meta chama humanos de “retardados” e diz que IA nos suplantará; depois, pede desculpas",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/chefe-da-meta-chama-humanos-de-retardados-e-diz-que-ia-nos-suplantara-depois-pede-desculpas/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-30",
     "time": "12:49",
     "summary": "Lei Maria da Penha pode ganhar regra para congelar criptomoedas e contas digitais de agressores",
     "source": "Livecoins",
