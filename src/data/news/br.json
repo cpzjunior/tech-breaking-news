@@ -1,6 +1,134 @@
 [
   {
     "date": "2026-12-30",
+    "time": "12:49",
+    "summary": "Lei Maria da Penha pode ganhar regra para congelar criptomoedas e contas digitais de agressores",
+    "source": "Livecoins",
+    "url": "https://livecoins.com.br/lei-maria-da-penha-pode-ganhar-regra-para-congelar-criptomoedas-e-contas-digitais-de-agressores/",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "12:26",
+    "summary": "Conheça os três vencedores do Startup Sprint, o hackathon de startups com IA",
+    "source": "Startups.com.br",
+    "url": "https://startups.com.br/negocios/conheca-os-tres-vencedores-do-startup-sprint-o-hackathon-de-startups-com-ia/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "12:09",
+    "summary": "IA em 2026: modelos poderosos, agentes autônomos e muita polêmica",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/ia-em-2026-modelos-poderosos-agentes-autonomos-e-muita-polemica/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "11:50",
+    "summary": "INSS exige adequação urgente da Dataprev às novas regras de Segurança Cibernética",
+    "source": "Convergência Digital",
+    "url": "https://convergenciadigital.com.br/governo/inss-exige-adequacao-urgente-da-dataprev-as-novas-regras-de-seguranca-cibernetica/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "11:43",
+    "summary": "Asus recomenda aposentar 239 notebooks antigos",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/asus-recomenda-aposentar-239-notebooks-antigos/",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "11:31",
+    "summary": "TIM terá de pagar R$ 1,33 milhão por publicidade enganosa sobre o 5G DSS",
+    "source": "Convergência Digital",
+    "url": "https://convergenciadigital.com.br/governo/tim-tera-de-pagar-r-133-milhao-por-publicidade-enganosa-sobre-o-5g-dss/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "11:19",
+    "summary": "Presidente da Anatel dá sobrevida à norma 4 ao atender de forma parcial pedido do NIC.br",
+    "source": "Convergência Digital",
+    "url": "https://convergenciadigital.com.br/governo/presidente-da-anatel-da-sobrevida-a-norma-4-ao-atender-de-forma-parcial-pedido-do-nic-br/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "10:48",
+    "summary": "Cofundador da Zcash pretende tornar as provas de privacidade resistentes à computação quântica em semanas",
+    "source": "Cointelegraph Brasil",
+    "url": "https://cointelegraph.com.br/news/zcash-co-founder-quantum-proof-private-transactions-weeks",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "10:00",
+    "summary": "Marvee contrata Bruno Silva como CTO",
+    "source": "Startups.com.br",
+    "url": "https://startups.com.br/danca-das-cadeiras/marvee-contrata-bruno-silva-como-cto/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "09:26",
+    "summary": "Hackers invadem Google no Natal e roubam código de modelos do Gemini",
+    "source": "Canaltech",
+    "url": "https://canaltech.com.br/inteligencia-artificial/hackers-invadem-google-no-natal-e-roubam-codigo-de-modelos-do-gemini/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "09:16",
+    "summary": "Anthropic admite que Claude também coletava dados de celulares",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/anthropic-admite-que-claude-tambem-coletava-dados-de-celulares/",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "08:50",
+    "summary": "Surpresa natalina: hacker invade Google e rouba código do Gemini",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/surpresa-natalina-hacker-invade-google-e-rouba-codigo-do-gemini/",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "08:29",
+    "summary": "Ex-jogador do Avaí vê negócio melar no Uruguai porque clube quis pagar com criptomoedas",
+    "source": "Livecoins",
+    "url": "https://livecoins.com.br/ex-jogador-do-avai-ve-negocio-melar-no-uruguai-porque-clube-quis-pagar-com-criptomoedas/",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "08:25",
+    "summary": "Uma nova “Avanade”? AWS e Accenture levam ao Cade negócio societário",
+    "source": "Startups.com.br",
+    "url": "https://startups.com.br/negocios/estrategia/uma-nova-avanade-aws-e-accenture-levam-ao-cade-negocio-societario/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "07:00",
+    "summary": "Estratégia nacional orienta a implantação da criptografia pós-quântica",
+    "source": "MIT Technology Review Brasil",
+    "url": "https://mittechreview.com.br/estrategia-nacional-criptografia-pos-quantica/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "06:00",
+    "summary": "Veja os dados por trás da nossa investigação sobre mortes na fronteira",
+    "source": "MIT Technology Review Brasil",
+    "url": "https://mittechreview.com.br/veja-os-dados-por-tras-da-investigacao-sobre-mortes-na-fronteira/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-30",
     "time": "00:58",
     "summary": "Coinbase confirma perda de US$ 87,5 milhões em exploração no dia de Natal",
     "source": "Cointelegraph Brasil",

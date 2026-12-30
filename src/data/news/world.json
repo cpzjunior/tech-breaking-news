@@ -1,6 +1,238 @@
 [
   {
     "date": "2026-12-30",
+    "time": "12:49",
+    "summary": "FBI Wants to Know Whole Stole Google’s AI Models",
+    "source": "PYMNTS",
+    "url": "https://www.pymnts.com/cybersecurity/2026/fbi-wants-to-know-whole-stole-googles-ai-models/",
+    "category": "fintech"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "12:45",
+    "summary": "Why some of your sent emails keep going to spam",
+    "source": "Engadget",
+    "url": "https://www.engadget.com/2350226/why-sent-emails-go-to-spam/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "12:40",
+    "summary": "Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "12:27",
+    "summary": "How to get the AI pop-ups in your Google Docs to go away",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "12:18",
+    "summary": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "12:07",
+    "summary": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "12:00",
+    "summary": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "12:00",
+    "summary": "CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline",
+    "source": "Bitcoin Magazine",
+    "url": "https://bitcoinmagazine.com/news/cftc-chairman-michael-selig-vows-to-appeal",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "11:46",
+    "summary": "Satoshi’s estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-458033",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "11:25",
+    "summary": "South Korea’s Fair Trade Commission Blocks Naver’s $11.4 Billion Takeover of Dunamu, Citing Competition Risks",
+    "source": "Bitcoin Magazine",
+    "url": "https://bitcoinmagazine.com/news/south-koreas-fair-commission-naver-dunamu",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "11:00",
+    "summary": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
+    "source": "Dark Reading",
+    "url": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "10:51",
+    "summary": "Top Tech 2027",
+    "source": "IEEE Spectrum",
+    "url": "https://spectrum.ieee.org/special-reports/top-tech-2027/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "10:48",
+    "summary": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
+    "source": "Cointelegraph",
+    "url": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "10:15",
+    "summary": "Slovakia confirms cyberattack on government systems",
+    "source": "The Record",
+    "url": "https://therecord.media/slovakia-cyberattack-government-office",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "10:00",
+    "summary": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+    "source": "The Record",
+    "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "10:00",
+    "summary": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "09:00",
+    "summary": "The year AI hacked it all",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "08:42",
+    "summary": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "08:01",
+    "summary": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "08:00",
+    "summary": "Google pulls yet another Pixel AI feature that it hyped at launch",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "07:00",
+    "summary": "Job titles of the future: Neural implant trainer",
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "07:00",
+    "summary": "Here are the climate highs and lows of 2026",
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "07:00",
+    "summary": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "06:06",
+    "summary": "Oscar Health Data Breaches Impact 8.1 Million People",
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "06:03",
+    "summary": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "06:01",
+    "summary": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "05:22",
+    "summary": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:57",
+    "summary": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "04:23",
+    "summary": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-30",
     "time": "02:18",
     "summary": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
     "source": "The Hacker News",
@@ -70,6 +302,14 @@
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
     "category": "ai"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "20:09",
+    "summary": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
+    "source": "IEEE Spectrum",
+    "url": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
+    "category": "innovation"
   },
   {
     "date": "2026-12-29",
