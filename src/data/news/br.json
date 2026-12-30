@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-30",
+    "time": "00:58",
+    "summary": "Coinbase confirma perda de US$ 87,5 milhões em exploração no dia de Natal",
+    "source": "Cointelegraph Brasil",
+    "url": "https://cointelegraph.com.br/news/coinbase-confirms-875m-loss-from-christmas-day-exploit",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "20:28",
+    "summary": "Chefe de IA da Meta diz que tecnologia vai tornar humanos obsoletos",
+    "source": "Olhar Digital",
+    "url": "https://olhardigital.com.br/2026/12/29/inteligencia-artificial/chefe-de-ia-da-meta-diz-que-tecnologia-vai-tornar-humanos-obsoletos/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "20:07",
+    "summary": "Laboratórios da China adotam “No Claude” e se posicionam contra Anthropic",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/laboratorios-da-china-adotam-no-claude-e-se-posicionam-contra-anthropic/",
+    "category": "ai"
+  },
+  {
     "date": "2026-12-29",
     "time": "18:25",
     "summary": "Liquidantes da BitMart e fundador trocam acusações sobre transferências de criptomoedas não autorizadas",

@@ -1,5 +1,85 @@
 [
   {
+    "date": "2026-12-30",
+    "time": "02:18",
+    "summary": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "00:58",
+    "summary": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+    "source": "Cointelegraph",
+    "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "23:38",
+    "summary": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "23:00",
+    "summary": "Why One-Size-Fits-All AI Governance Fails in APAC",
+    "source": "Dark Reading",
+    "url": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "22:07",
+    "summary": "Massachusetts judge holds firm, denies Kalshi’s bid to dismiss state’s sports betting lawsuit",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "22:00",
+    "summary": "How to block any website on Chrome",
+    "source": "Engadget",
+    "url": "https://www.engadget.com/2355973/how-to-block-websites-on-chrome/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "21:22",
+    "summary": "Card Issuers Rank Real-Time Wallet Issuance as Top Factor in Choosing Processor",
+    "source": "PYMNTS",
+    "url": "https://www.pymnts.com/news/payment-methods/mobile-payments/2026/card-issuers-rank-real-time-wallet-issuance-as-top-factor-in-choosing-processor/",
+    "category": "fintech"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "21:02",
+    "summary": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "20:23",
+    "summary": "We dug, we pestered, we published: our favorite scoops of 2026",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "19:44",
+    "summary": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+    "category": "ai"
+  },
+  {
     "date": "2026-12-29",
     "time": "18:59",
     "summary": "Solana lender Save to shut down after exploit, citing AI security risks",
@@ -94,6 +174,14 @@
     "source": "Decrypt",
     "url": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
     "category": "crypto"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "16:00",
+    "summary": "Teen Mentors Open the Door to STEM Research",
+    "source": "IEEE Spectrum",
+    "url": "https://spectrum.ieee.org/teen-mentors-stem-research",
+    "category": "innovation"
   },
   {
     "date": "2026-12-29",
