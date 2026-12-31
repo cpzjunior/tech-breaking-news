@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-31",
+    "time": "02:58",
+    "summary": "Grok teria sido treinado indevidamente com IA da Anthropic",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/grok-teria-sido-treinado-indevidamente-com-ia-da-anthropic/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "02:09",
+    "summary": "Desenvolvedor do Bitcoin mantém apoio ao Waystone apesar de alerta da NSA",
+    "source": "Cointelegraph Brasil",
+    "url": "https://cointelegraph.com.br/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "21:44",
+    "summary": "Chefe de IA da Microsoft prevê incidente grave envolvendo IA fora de controle em 2027",
+    "source": "Olhar Digital",
+    "url": "https://olhardigital.com.br/2026/12/30/inteligencia-artificial/chefe-de-ia-da-microsoft-preve-incidente-grave-envolvendo-ia-fora-de-controle-em-2027/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "21:16",
+    "summary": "EUA identificam algoritmos de criptografia vulneráveis e alertam para riscos à segurança digital",
+    "source": "Olhar Digital",
+    "url": "https://olhardigital.com.br/2026/12/30/seguranca/eua-identificam-algoritmos-de-criptografia-vulneraveis-e-alertam-para-riscos-a-seguranca-digital/",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "18:39",
+    "summary": "Após ataque ao Google, Anthropic barra tentativas de invasão",
+    "source": "Olhar Digital",
+    "url": "https://olhardigital.com.br/2026/12/30/seguranca/apos-ataque-ao-google-anthropic-barra-tentativas-de-invasao/",
+    "category": "cybersecurity"
+  },
+  {
     "date": "2026-12-30",
     "time": "17:37",
     "summary": "Reforma Tributária: Mudanças no Simples Nacional estão suspensas. Mas extinção do regime de caixa ficou mantida para janeiro",

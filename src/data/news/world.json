@@ -1,5 +1,93 @@
 [
   {
+    "date": "2026-12-31",
+    "time": "02:09",
+    "summary": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+    "source": "Cointelegraph",
+    "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "02:06",
+    "summary": "Trump signs Death Bets Act banning prediction market wagers on wars and death",
+    "source": "Engadget",
+    "url": "https://www.engadget.com/2360764/trump-signs-death-bets-act/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "23:17",
+    "summary": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "22:18",
+    "summary": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "22:14",
+    "summary": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "22:03",
+    "summary": "Prediction Markets Eye Idle Users, Data Business for 2027 Growth",
+    "source": "PYMNTS",
+    "url": "https://www.pymnts.com/economy/markets/2026/prediction-markets-eye-idle-users-data-business-for-2027-growth/",
+    "category": "fintech"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "19:34",
+    "summary": "Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade",
+    "source": "Bitcoin Magazine",
+    "url": "https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "19:32",
+    "summary": "NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin’s",
+    "source": "Bitcoin Magazine",
+    "url": "https://bitcoinmagazine.com/news/nsa-urges-faster-post-quantum-migration",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "19:31",
+    "summary": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "19:00",
+    "summary": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+    "source": "The Record",
+    "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "19:00",
+    "summary": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
+    "category": "crypto"
+  },
+  {
     "date": "2026-12-30",
     "time": "18:46",
     "summary": "Fed officials float larger rate hikes as inflation progress stalls",
