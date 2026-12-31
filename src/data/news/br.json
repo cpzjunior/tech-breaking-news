@@ -1,6 +1,70 @@
 [
   {
     "date": "2026-12-31",
+    "time": "12:59",
+    "summary": "Bitcoin derrete 43% em 2026, apaga US$ 783 bilhões e vive primeiro ano de fuga nos ETFs",
+    "source": "Livecoins",
+    "url": "https://livecoins.com.br/bitcoin-derrete-43-em-2026-apaga-us-783-bilhoes-e-vive-primeiro-ano-de-fuga-nos-etfs/",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "12:31",
+    "summary": "Noventiq lança SOC no Brasil com tecnologia Microsoft e monitoramento de ameaças 24 horas por dia",
+    "source": "Tecnoblog",
+    "url": "https://tecnoblog.net/publieditoriais/noventiq-lanca-soc-no-brasil-com-tecnologia-microsoft-e-monitoramento-de-ameacas-24-horas-por-dia/",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "11:58",
+    "summary": "Cobrar mais ou cobrar melhor? O que o recorde de endividamento exige das empresas",
+    "source": "Finsiders Brasil",
+    "url": "https://finsidersbrasil.com.br/credito-digital/cobrar-mais-ou-cobrar-melhor-o-que-o-recorde-de-endividamento-exige-das-empresas/",
+    "category": "fintech"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "11:24",
+    "summary": "Bancos da Europa e Ásia reforçam segurança digital após onda de ataques cibernéticos",
+    "source": "Olhar Digital",
+    "url": "https://olhardigital.com.br/2026/12/31/inteligencia-artificial/bancos-buscam-seguranca-digital/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "11:00",
+    "summary": "7 motivos para usar o agente de IA Muse",
+    "source": "Canaltech",
+    "url": "https://canaltech.com.br/inteligencia-artificial/motivos-para-usar-muse/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "09:55",
+    "summary": "Regras do Banco Central do Brasil mudam a rotina de quem tem ativos virtuais em corretora a partir de 1 de janeiro",
+    "source": "Livecoins",
+    "url": "https://livecoins.com.br/regras-do-banco-central-do-brasil-mudam-a-rotina-de-quem-tem-ativos-virtuais-em-corretora-a-partir-de-1-de-janeiro/",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "09:30",
+    "summary": "Letônia atrai empresas polonesas em busca de licenças de cripto em meio ao impasse do MiCA",
+    "source": "Cointelegraph Brasil",
+    "url": "https://cointelegraph.com.br/news/latvia-crypto-license-hub-poland-mica-deadlock",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "08:34",
+    "summary": "Brasil quer ampliar cerco no Mercosul para rastrear, custodiar e confiscar criptomoedas do crime",
+    "source": "Livecoins",
+    "url": "https://livecoins.com.br/brasil-quer-ampliar-cerco-no-mercosul-para-rastrear-custodiar-e-confiscar-criptomoedas-do-crime/",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-31",
     "time": "02:58",
     "summary": "Grok teria sido treinado indevidamente com IA da Anthropic",
     "source": "Tecnoblog",

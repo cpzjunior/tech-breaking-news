@@ -1,6 +1,230 @@
 [
   {
     "date": "2026-12-31",
+    "time": "13:01",
+    "summary": "How AI and Quantum Fears Crashed Bitcoin in 2026",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "13:00",
+    "summary": "Nearly 190 new unicorns were minted in 2026 — here they are",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "12:45",
+    "summary": "This Hollywood actress helped pave the way for Wi-Fi and Bluetooth",
+    "source": "Engadget",
+    "url": "https://www.engadget.com/2356528/hedy-lamarr-hollywood-actress-invented-wifi-bluetooth/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "12:17",
+    "summary": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "12:00",
+    "summary": "112 Million Consumers Would Ask AI to Find BNPL for Essentials",
+    "source": "PYMNTS",
+    "url": "https://www.pymnts.com/bnpl/2026/112-million-consumers-would-ask-ai-shopping-agents-to-find-bnpl-for-everyday-essentials/",
+    "category": "fintech"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "11:54",
+    "summary": "Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "11:37",
+    "summary": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+    "source": "The Record",
+    "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "11:37",
+    "summary": "Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "11:30",
+    "summary": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+    "source": "Dark Reading",
+    "url": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "11:15",
+    "summary": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+    "source": "The Record",
+    "url": "https://therecord.media/france-cyberattacks-website-offline",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "11:01",
+    "summary": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "11:00",
+    "summary": "The Good News: Cybersecurity's Bright Spots in 2026",
+    "source": "Dark Reading",
+    "url": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "11:00",
+    "summary": "Here’s to a Year of Innovating Interestingly",
+    "source": "IEEE Spectrum",
+    "url": "https://spectrum.ieee.org/weird-times-in-tech",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "10:15",
+    "summary": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+    "source": "The Record",
+    "url": "https://therecord.media/spain-football-rfef-cyberattack",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "09:40",
+    "summary": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
+    "source": "Cointelegraph",
+    "url": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "09:00",
+    "summary": "2026’s biggest power play",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "08:54",
+    "summary": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "08:00",
+    "summary": "European banks shut off online services as cyberattacks surge",
+    "source": "The Record",
+    "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "07:47",
+    "summary": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "07:30",
+    "summary": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "07:11",
+    "summary": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "07:00",
+    "summary": "How Copenhagen charts a path forward for clean shipping",
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "06:13",
+    "summary": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "05:51",
+    "summary": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "05:48",
+    "summary": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "05:34",
+    "summary": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "05:33",
+    "summary": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "04:42",
+    "summary": "NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-31",
     "time": "02:09",
     "summary": "Bitcoin dev stands by Waystone compromise despite NSA warning",
     "source": "Cointelegraph",
