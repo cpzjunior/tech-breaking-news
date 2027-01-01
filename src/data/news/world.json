@@ -1,5 +1,101 @@
 [
   {
+    "date": "2027-01-01",
+    "time": "09:20",
+    "summary": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+    "source": "Cointelegraph",
+    "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks",
+    "category": "crypto"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "09:00",
+    "summary": "Physical AI’s big year came with warning signs of a possible slowdown",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+    "category": "ai"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "08:30",
+    "summary": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "08:20",
+    "summary": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "07:32",
+    "summary": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "07:00",
+    "summary": "Until breathing feels good",
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+    "category": "innovation"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "06:03",
+    "summary": "Businesses Look to Turn Everyday Payments Into New Revenue in 2027",
+    "source": "PYMNTS",
+    "url": "https://www.pymnts.com/news/payments-innovation/2027/businesses-look-to-turn-everyday-payments-into-new-revenue-in-2027/",
+    "category": "fintech"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "04:02",
+    "summary": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "03:54",
+    "summary": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "02:47",
+    "summary": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "00:39",
+    "summary": "FCC grants second approval for an orbital AI data center",
+    "source": "Engadget",
+    "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "23:03",
+    "summary": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+    "category": "cybersecurity"
+  },
+  {
     "date": "2026-12-31",
     "time": "19:32",
     "summary": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
