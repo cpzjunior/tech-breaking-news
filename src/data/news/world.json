@@ -1,6 +1,102 @@
 [
   {
     "date": "2026-12-31",
+    "time": "19:32",
+    "summary": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "19:20",
+    "summary": "Florida Tells Local Governments to Accept Electronic Payments",
+    "source": "PYMNTS",
+    "url": "https://www.pymnts.com/digital-payments/2026/florida-tells-local-governments-to-accept-electronic-payments/",
+    "category": "fintech"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "18:00",
+    "summary": "Are Googlebooks powerful enough to replace your daily laptop?",
+    "source": "Engadget",
+    "url": "https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop/",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "16:31",
+    "summary": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "16:27",
+    "summary": "AI is coming up with math that even experts find strange",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "16:01",
+    "summary": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "16:00",
+    "summary": "Engineer Turns Basic Computer Science Into a Family Board Game",
+    "source": "IEEE Spectrum",
+    "url": "https://spectrum.ieee.org/computer-science-board-game",
+    "category": "innovation"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "15:30",
+    "summary": "The AI graveyard: a running list of projects and startups that didn’t make it",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "category": "ai"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "15:01",
+    "summary": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "15:00",
+    "summary": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+    "source": "Cointelegraph",
+    "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "14:41",
+    "summary": "Sen. Blumenthal presses Polymarket CEO over suspicious bets ahead of US strikes on Cuba",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "14:00",
+    "summary": "Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It",
+    "source": "The Block",
+    "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979",
+    "category": "crypto"
+  },
+  {
+    "date": "2026-12-31",
     "time": "13:01",
     "summary": "How AI and Quantum Fears Crashed Bitcoin in 2026",
     "source": "Decrypt",
