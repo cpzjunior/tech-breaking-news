@@ -1,6 +1,86 @@
 [
   {
     "date": "2027-01-01",
+    "time": "18:08",
+    "summary": "Plaud says a hacker may have accessed your private recordings and conversations",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "category": "ai"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "16:00",
+    "summary": "Gen X Shoppers Follow Google to the Store, Then Look for Deals",
+    "source": "PYMNTS",
+    "url": "https://www.pymnts.com/consumer-insights/2027/gen-x-shoppers-follow-google-to-the-store-then-look-for-deals/",
+    "category": "fintech"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "15:01",
+    "summary": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+    "category": "crypto"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "15:00",
+    "summary": "How to regain control of your feed if you’re sticking with social media",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+    "category": "ai"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "14:13",
+    "summary": "Where crypto’s biggest predictions went wrong in 2026",
+    "source": "Cointelegraph",
+    "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026",
+    "category": "crypto"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "13:56",
+    "summary": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "category": "ai"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "13:50",
+    "summary": "Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach",
+    "source": "Engadget",
+    "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+    "category": "innovation"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "13:01",
+    "summary": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
+    "category": "crypto"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "11:01",
+    "summary": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
+    "category": "crypto"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "10:00",
+    "summary": "Meet the new tech laws of 2027",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+    "category": "ai"
+  },
+  {
+    "date": "2027-01-01",
     "time": "09:20",
     "summary": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
     "source": "Cointelegraph",

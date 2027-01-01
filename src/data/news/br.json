@@ -1,6 +1,62 @@
 [
   {
     "date": "2027-01-01",
+    "time": "18:14",
+    "summary": "Alerta do ChatGPT sobre possível ameaça a mulher leva polícia a investigar homem em MT",
+    "source": "Olhar Digital",
+    "url": "https://olhardigital.com.br/2027/01/01/inteligencia-artificial/alerta-do-chatgpt-sobre-possivel-ameaca-a-mulher-leva-policia-a-investigar-homem-em-mt/",
+    "category": "ai"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "15:58",
+    "summary": "Papa Leão XIV pede limites para IA e proibição de armas autônomas",
+    "source": "Olhar Digital",
+    "url": "https://olhardigital.com.br/2027/01/01/inteligencia-artificial/papa-leao-xiv-pede-limites-para-ia-e-proibicao-de-armas-autonomas/",
+    "category": "ai"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "15:15",
+    "summary": "IA deixou engenharia de software em grande parte inútil, diz desenvolvedor da Microsoft",
+    "source": "Olhar Digital",
+    "url": "https://olhardigital.com.br/2027/01/01/inteligencia-artificial/ia-deixou-engenharia-de-software-em-grande-parte-inutil-diz-desenvolvedor-da-microsoft/",
+    "category": "ai"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "13:23",
+    "summary": "China propõe lei para controlar riscos extremos da IA",
+    "source": "Olhar Digital",
+    "url": "https://olhardigital.com.br/2027/01/01/inteligencia-artificial/china-propoe-lei-para-controlar-riscos-extremos-da-ia/",
+    "category": "ai"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "11:00",
+    "summary": "O que o Muse pode fazer pelo WhatsApp?",
+    "source": "Canaltech",
+    "url": "https://canaltech.com.br/inteligencia-artificial/o-que-muse-pode-fazer-whatsapp/",
+    "category": "ai"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "10:33",
+    "summary": "ETFs de Bitcoin dos EUA registram primeira saída líquida anual, com investidores retirando US$ 7,3 bilhões",
+    "source": "Cointelegraph Brasil",
+    "url": "https://cointelegraph.com.br/news/bitcoin-etfs-2026-first-year-net-sales",
+    "category": "crypto"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "10:04",
+    "summary": "Atualizações do Ethereum podem travar 317 mil ETH de validadores antigos em preparo contra risco quântico",
+    "source": "Livecoins",
+    "url": "https://livecoins.com.br/atualizacoes-do-ethereum-podem-travar-317-mil-eth-de-validadores-antigos-em-preparo-contra-risco-quantico/",
+    "category": "crypto"
+  },
+  {
+    "date": "2027-01-01",
     "time": "08:43",
     "summary": "Relay interrompe serviços enquanto 2027 começa com suspeita de exploração de US$ 11 milhões",
     "source": "Cointelegraph Brasil",
