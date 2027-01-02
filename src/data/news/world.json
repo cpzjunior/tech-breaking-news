@@ -1,6 +1,30 @@
 [
   {
     "date": "2027-01-01",
+    "time": "22:52",
+    "summary": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+    "category": "cybersecurity"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "22:39",
+    "summary": "Snap's $350 million settlement includes increased protections from online predators",
+    "source": "Engadget",
+    "url": "https://www.engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators/",
+    "category": "innovation"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "20:01",
+    "summary": "South Korea’s landmark crypto bill stuck in limbo over two major sticking points",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105",
+    "category": "crypto"
+  },
+  {
+    "date": "2027-01-01",
     "time": "18:08",
     "summary": "Plaud says a hacker may have accessed your private recordings and conversations",
     "source": "The Verge",
@@ -9,11 +33,27 @@
   },
   {
     "date": "2027-01-01",
+    "time": "17:04",
+    "summary": "How crypto VC changed in 2026 and how liquid funds traded in a bear market",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126",
+    "category": "crypto"
+  },
+  {
+    "date": "2027-01-01",
     "time": "16:00",
     "summary": "Gen X Shoppers Follow Google to the Store, Then Look for Deals",
     "source": "PYMNTS",
     "url": "https://www.pymnts.com/consumer-insights/2027/gen-x-shoppers-follow-google-to-the-store-then-look-for-deals/",
     "category": "fintech"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "15:01",
+    "summary": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
+    "category": "crypto"
   },
   {
     "date": "2027-01-01",
@@ -57,6 +97,14 @@
   },
   {
     "date": "2027-01-01",
+    "time": "13:14",
+    "summary": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+    "source": "Cointelegraph",
+    "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry",
+    "category": "crypto"
+  },
+  {
+    "date": "2027-01-01",
     "time": "13:01",
     "summary": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
     "source": "Decrypt",
@@ -65,11 +113,35 @@
   },
   {
     "date": "2027-01-01",
+    "time": "12:01",
+    "summary": "Prediction market mania: Where do they go from here?",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911",
+    "category": "crypto"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "12:00",
+    "summary": "Deep AI Rollouts Expose Readiness Gaps Locked in Before 2022",
+    "source": "PYMNTS",
+    "url": "https://www.pymnts.com/news/artificial-intelligence/2027/deep-ai-rollouts-expose-readiness-gaps-locked-in-before-2022/",
+    "category": "fintech"
+  },
+  {
+    "date": "2027-01-01",
     "time": "11:01",
     "summary": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
     "source": "Decrypt",
     "url": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
     "category": "crypto"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "11:00",
+    "summary": "The Trillion-Dollar Dead Heat in R&D Spending",
+    "source": "IEEE Spectrum",
+    "url": "https://spectrum.ieee.org/rd-spending",
+    "category": "innovation"
   },
   {
     "date": "2027-01-01",
